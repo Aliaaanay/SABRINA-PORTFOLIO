@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Playfair Display', Georgia, Cambria, 'Times New Roman', Times, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: #FAF7F2;
+    color: #241E2B;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom font utility classes */
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Editorial styling details */
+.bg-canvas {
+  background-color: #FAF7F2;
+}
+
+.bg-canvas-card {
+  background-color: #FFFFFF;
+}
+
+.border-canvas {
+  border-color: #EDE8E0;
+}
+
+.border-lavender-subtle {
+  border-color: rgba(181, 140, 255, 0.25);
+}
+
+/* Subtle glow effects */
+.glow-lavender {
+  box-shadow: 0 0 40px -10px rgba(181, 140, 255, 0.25);
+}
+
+.glow-subtle {
+  box-shadow: 0 4px 30px -4px rgba(36, 30, 43, 0.05);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #D8CEE3;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B58CFF;
+}
+
+/* Rich Architectural Background System (The Eras Visual Identity) */
+.bg-canvas-pattern {
+  background-color: #FAF7F2;
+  background-image: 
+    radial-gradient(circle at 50% 50%, rgba(139, 92, 246, 0.05) 1px, transparent 1px),
+    linear-gradient(to right, rgba(139, 92, 246, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(139, 92, 246, 0.035) 1px, transparent 1px);
+  background-size: 24px 24px, 48px 48px, 48px 48px;
+  background-position: 0 0, 0 0, 0 0;
+}
+
+/* Atmospheric Glow Mesh */
+.bg-mesh-aurora {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+/* Watermark typography behind sections */
+.watermark-era {
+  font-family: var(--font-serif);
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  user-select: none;
+  pointer-events: none;
+  color: rgba(36, 30, 43, 0.028);
+  line-height: 0.85;
+}
+
+/* Keyframe for floating background stars */
+@keyframes twinkleStar {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(0.8) translateY(0);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.2) translateY(-4px);
+  }
+}
+
+.animate-twinkle {
+  animation: twinkleStar 4s ease-in-out infinite;
+}
