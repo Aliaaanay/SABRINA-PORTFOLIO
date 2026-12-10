@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="142" viewBox="0 0 420 142" fill="none">
+  <rect x="1" y="1" width="418" height="140" rx="14" fill="#0E0A16" stroke="#2F2447" stroke-width="1.5"/>
+  <rect x="1" y="1" width="418" height="4" rx="2" fill="#8B5CF6"/>
+  <path d="M24 26c0-1.1.9-2 2-2h11v15H26a2 2 0 0 0-2 2V26zm0 13a2 2 0 0 1 2-2h11v2H26a1 1 0 0 0 0 2h12v1H26a2 2 0 0 1-2-2v-1z" fill="#A855F7"/>
+  <text x="46" y="36" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">belajar-laravel</text>
+  <rect x="260" y="21" width="142" height="22" rx="11" fill="#8B5CF6" fill-opacity="0.18" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="331" y="35.5" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#FAF5FF">MVC • Auth • REST API</text>
+  <text x="24" y="67" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" fill="#E4E4E7">Portal Praktikum Laravel — Keamanan &amp; Modul 13–19</text>
+  <text x="24" y="87" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" fill="#A1A1AA">Bcrypt, CekRole Middleware, PDF/Excel &amp; Anti-XSS/SQLi</text>
+  <circle cx="30" cy="118" r="5" fill="#A855F7"/>
+  <text x="41" y="122" font-family="ui-monospace, monospace" font-size="11" fill="#E4E4E7">PHP • Laravel MVC</text>
+  <text x="398" y="122" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#C084FC">github.com/Aliaaanay ↗</text>
+</svg>
