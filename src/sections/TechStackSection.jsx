@@ -1,152 +1,333 @@
 import { useState } from 'react';
-import { Server, Database, Cpu, Layout, Smartphone, Gauge, GitBranch, Code, Sparkles } from 'lucide-react';
+import {
+  Server,
+  Database,
+  Cpu,
+  Layout,
+  Code2,
+  Sparkles,
+  Wrench,
+  Network,
+  Terminal,
+  ShieldCheck,
+  Copy,
+  Check,
+  CheckCircle2
+} from 'lucide-react';
 import { SectionHeader } from '../components/SectionHeader';
 import { Card } from '../components/Card';
 import { techStackData } from '../data/portfolioData';
 
 export const TechStackSection = () => {
-  const [selectedCategory, setSelectedCategory] = useState(null);
+  const [activeFilter, setActiveFilter] = useState('all');
+  const [activeSnippetId, setActiveSnippetId] = useState(
+    techStackData.productionCodeShowcase.snippets[0].id
+  );
+  const [copiedCode, setCopiedCode] = useState(false);
 
-  const getPillarIcon = (iconName) => {
-    switch (iconName) {
-      case 'Layout':
-        return <Layout className="w-5 h-5 text-[#8B5CF6]" />;
-      case 'Cpu':
-        return <Cpu className="w-5 h-5 text-[#8B5CF6]" />;
-      case 'Smartphone':
-        return <Smartphone className="w-5 h-5 text-[#8B5CF6]" />;
-      case 'Server':
-        return <Server className="w-5 h-5 text-[#8B5CF6]" />;
-      default:
-        return <Code className="w-5 h-5 text-[#8B5CF6]" />;
+  const filteredTechs = techStackData.techItems.filter((item) => {
+    if (activeFilter === 'all') return true;
+    return item.categories.includes(activeFilter);
+  });
+
+  const activeSnippet =
+    techStackData.productionCodeShowcase.snippets.find(
+      (s) => s.id === activeSnippetId
+    ) || techStackData.productionCodeShowcase.snippets[0];
+
+  const handleCopySnippet = async () => {
+    try {
+      await navigator.clipboard.writeText(activeSnippet.code);
+      setCopiedCode(true);
+      setTimeout(() => setCopiedCode(false), 1800);
+    } catch {
+      // Ignore clipboard permission errors in restricted contexts
     }
   };
 
-  const getSkillIcon = (iconName) => {
-    switch (iconName) {
-      case 'React':
-        return <Layout className="w-4 h-4 text-[#8B5CF6]" />;
-      case 'Code':
-        return <Code className="w-4 h-4 text-[#8B5CF6]" />;
-      case 'Smartphone':
-        return <Smartphone className="w-4 h-4 text-[#8B5CF6]" />;
-      case 'Gauge':
-        return <Gauge className="w-4 h-4 text-[#8B5CF6]" />;
-      case 'Database':
-        return <Database className="w-4 h-4 text-[#8B5CF6]" />;
-      case 'GitBranch':
-        return <GitBranch className="w-4 h-4 text-[#8B5CF6]" />;
-      default:
-        return <Sparkles className="w-4 h-4 text-[#8B5CF6]" />;
+  const getCategoryIcon = (categories) => {
+    if (categories.includes('database')) {
+      return <Database className="w-4 h-4 text-[#7E42D6]" />;
     }
+    if (categories.includes('ai-network')) {
+      return categories.includes('tools') || categories.includes('programming') ? (
+        <Cpu className="w-4 h-4 text-[#7E42D6]" />
+      ) : (
+        <Network className="w-4 h-4 text-[#7E42D6]" />
+      );
+    }
+    if (categories.includes('backend')) {
+      return <Server className="w-4 h-4 text-[#7E42D6]" />;
+    }
+    if (categories.includes('frontend')) {
+      return <Layout className="w-4 h-4 text-[#7E42D6]" />;
+    }
+    if (categories.includes('tools')) {
+      return <Wrench className="w-4 h-4 text-[#7E42D6]" />;
+    }
+    return <Code2 className="w-4 h-4 text-[#7E42D6]" />;
   };
 
   return (
     <section id="tech" className="relative py-12 sm:py-16 scroll-mt-24 overflow-hidden">
       {/* Era Editorial Watermark Background Stamp */}
-      <div className="absolute right-[-3%] top-[10%] watermark-era text-[110px] sm:text-[180px] lg:text-[230px] select-none pointer-events-none -z-10">
+      <div className="absolute right-[-3%] top-[8%] watermark-era text-[110px] sm:text-[180px] lg:text-[230px] select-none pointer-events-none -z-10">
         MIDNIGHTS
       </div>
+
       <div className="max-w-7xl mx-auto px-4 sm:px-8">
         <SectionHeader
           number="MIDNIGHTS"
           label="TECH ARSENAL"
           actionText={techStackData.actionText}
-          actionHref="#projects"
+          actionHref="#credentials"
         />
 
-        {/* Section Title */}
-        <div className="text-center max-w-2xl mx-auto mb-10">
+        {/* Section Title & Description */}
+        <div className="text-center max-w-3xl mx-auto mb-8">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono uppercase bg-[#FAF5FF] text-[#7E42D6] border border-[#DDD6FE] mb-3">
             <Sparkles className="w-3.5 h-3.5" />
             {techStackData.subtitle}
           </span>
-          <h2 className="font-serif font-bold text-3xl sm:text-4xl text-[#191424]">
+          <h2 className="font-serif font-bold text-3xl sm:text-4xl lg:text-5xl text-[#191424] mb-3">
             {techStackData.title}
           </h2>
+          <p className="text-sm sm:text-base text-[#60576B] leading-relaxed">
+            {techStackData.description}
+          </p>
         </div>
 
-        {/* Core Percentage Skills Grid (From user's tentang.html) */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4 mb-10">
-          {techStackData.skillsPercentage.map((skill, idx) => (
-            <div
-              key={idx}
-              className="bg-white rounded-2xl p-4 border border-[#EDE8E0] shadow-xs hover:border-[#D8B4FE] hover:shadow-md transition-all duration-200 flex flex-col justify-between"
-            >
-              <div className="flex items-center justify-between mb-2">
-                <div className="p-2 rounded-xl bg-[#FAF5FF] border border-[#E9D5FF]">
-                  {getSkillIcon(skill.icon)}
-                </div>
-                <span className="font-mono text-xs font-bold text-[#8B5CF6]">
-                  {skill.level}%
+        {/* Category Filter Tabs */}
+        <div className="flex flex-wrap items-center justify-center gap-2 mb-8">
+          {techStackData.filterTabs.map((tab) => {
+            const isActive = activeFilter === tab.id;
+            const count =
+              tab.id === 'all'
+                ? techStackData.techItems.length
+                : techStackData.techItems.filter((item) =>
+                    item.categories.includes(tab.id)
+                  ).length;
+
+            return (
+              <button
+                key={tab.id}
+                onClick={() => setActiveFilter(tab.id)}
+                className={`px-4 py-2 rounded-full font-mono text-xs font-semibold transition-all duration-200 cursor-pointer flex items-center gap-1.5 ${
+                  isActive
+                    ? 'bg-[#191424] text-white shadow-md scale-[1.02]'
+                    : 'bg-white text-[#60576B] border border-[#EDE8E0] hover:border-[#D8B4FE] hover:text-[#7E42D6] hover:bg-[#FAF5FF]'
+                }`}
+              >
+                <span>{tab.label}</span>
+                <span
+                  className={`text-[10px] px-1.5 py-0.2 rounded-full ${
+                    isActive
+                      ? 'bg-[#8B5CF6] text-white'
+                      : 'bg-[#FAF7F2] text-[#8E8597]'
+                  }`}
+                >
+                  {count}
                 </span>
-              </div>
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Tech Stack Interactive Grid (All 22 Technologies) */}
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3 sm:gap-4 mb-12">
+          {filteredTechs.map((tech) => (
+            <div
+              key={tech.name}
+              className="group bg-white rounded-2xl p-4 border border-[#EDE8E0] shadow-xs hover:border-[#8B5CF6]/60 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between"
+            >
               <div>
-                <h4 className="font-medium text-xs text-[#191424] mb-2 truncate">
-                  {skill.name}
-                </h4>
-                <div className="w-full bg-[#FAF5FF] h-1.5 rounded-full overflow-hidden border border-[#E9D5FF]/60">
-                  <div
-                    className="bg-gradient-to-r from-[#8B5CF6] to-[#A855F7] h-full rounded-full transition-all duration-1000"
-                    style={{ width: `${skill.level}%` }}
-                  ></div>
+                <div className="flex items-center justify-between gap-2 mb-2.5">
+                  <div className="w-8 h-8 rounded-xl bg-[#FAF5FF] border border-[#E9D5FF] flex items-center justify-center group-hover:bg-[#F3E8FF] transition-colors">
+                    {getCategoryIcon(tech.categories)}
+                  </div>
+                  <span className="text-[9px] font-mono uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#FAF7F2] text-[#7E42D6] border border-[#EDE8E0] truncate max-w-[110px]">
+                    {tech.categories[0]}
+                  </span>
+                </div>
+                <h3 className="font-serif font-bold text-sm sm:text-base text-[#191424] mb-1 group-hover:text-[#7E42D6] transition-colors">
+                  {tech.name}
+                </h3>
+                <div className="text-[10px] font-mono text-[#7E42D6] font-medium mb-1.5">
+                  {tech.tag}
                 </div>
               </div>
+              <p className="text-[11px] text-[#60576B] leading-snug line-clamp-2">
+                {tech.detail}
+              </p>
             </div>
           ))}
         </div>
 
-        {/* 4 Pillars of Tech Stack */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {techStackData.categories.map((category) => (
-            <Card
-              key={category.id}
-              className={`flex flex-col justify-between p-6 transition-all duration-300 ${
-                selectedCategory === category.id
-                  ? 'border-[#8B5CF6] shadow-lg shadow-[#B58CFF]/10'
-                  : ''
-              }`}
-              onClick={() =>
-                setSelectedCategory(
-                  selectedCategory === category.id ? null : category.id
-                )
-              }
-            >
+        {/* Implementasi Logika Kode Produksi Nyata (Clean Architecture) */}
+        <Card className="p-0 overflow-hidden border-[#2F2642] bg-[#161121] text-white shadow-xl shadow-[#161121]/10 mb-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12">
+            {/* Left Info & Architecture Pillars */}
+            <div className="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-[#2F2642] bg-gradient-to-br from-[#1B152A] to-[#140F20]">
               <div>
-                {/* Icon header */}
-                <div className="w-11 h-11 rounded-2xl bg-[#FAF5FF] border border-[#E9D5FF] flex items-center justify-center mb-5 shadow-xs">
-                  {getPillarIcon(category.icon)}
+                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] font-mono uppercase bg-[#8B5CF6]/20 text-[#D8B4FE] border border-[#A855F7]/30 mb-4">
+                  <Terminal className="w-3.5 h-3.5 text-[#C084FC]" />
+                  <span>{techStackData.productionCodeShowcase.heading}</span>
                 </div>
 
-                {/* Title */}
-                <h3 className="font-serif font-bold text-xl text-[#191424] mb-2">
-                  {category.title}
+                <h3 className="font-serif font-bold text-2xl sm:text-3xl text-white mb-3 leading-snug">
+                  {techStackData.productionCodeShowcase.subheading}
                 </h3>
 
-                {/* Description */}
-                <p className="text-xs sm:text-sm text-[#60576B] leading-relaxed mb-6">
-                  {category.description}
+                <p className="text-xs sm:text-sm text-[#C4B5FD]/85 leading-relaxed mb-6">
+                  {techStackData.productionCodeShowcase.description}
                 </p>
-              </div>
 
-              {/* Badges list */}
-              <div className="pt-4 border-t border-[#EDE8E0]">
-                <div className="text-[10px] font-mono uppercase text-[#8E8597] tracking-wider mb-2.5">
-                  Core Toolchains
-                </div>
-                <div className="flex flex-wrap gap-1.5">
-                  {category.skills.map((skill, idx) => (
-                    <span
+                {/* Active Snippet Security & Best Practice Highlights */}
+                <div className="space-y-2.5 mb-6">
+                  <div className="text-[10px] font-mono uppercase text-[#9E94B2] tracking-wider">
+                    Applied Principles
+                  </div>
+                  {activeSnippet.highlights.map((item, idx) => (
+                    <div
                       key={idx}
-                      className="px-2.5 py-1 bg-[#FAF7F2] hover:bg-[#F5F0FF] hover:border-[#D8B4FE] text-[#241E2B] hover:text-[#7E42D6] text-[11px] font-mono rounded-md border border-[#EDE8E0] transition-colors"
+                      className="flex items-center gap-2 text-xs text-[#E9D5FF] bg-[#221A34]/70 px-3 py-2 rounded-xl border border-[#32264D]"
                     >
-                      {skill}
-                    </span>
+                      <ShieldCheck className="w-4 h-4 text-[#10B981] shrink-0" />
+                      <span>{item}</span>
+                    </div>
                   ))}
                 </div>
               </div>
-            </Card>
-          ))}
+
+              {/* Language Switch Tabs */}
+              <div className="pt-4 border-t border-[#2F2642]">
+                <div className="text-[10px] font-mono uppercase text-[#9E94B2] mb-2">
+                  Pilih Modul Produksi:
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  {techStackData.productionCodeShowcase.snippets.map((snippet) => {
+                    const active = snippet.id === activeSnippetId;
+                    return (
+                      <button
+                        key={snippet.id}
+                        onClick={() => setActiveSnippetId(snippet.id)}
+                        className={`px-3 py-1.5 rounded-full text-[11px] font-mono transition-all cursor-pointer ${
+                          active
+                            ? 'bg-[#8B5CF6] text-white shadow-sm'
+                            : 'bg-[#231B36] text-[#C4B5FD] hover:bg-[#2E2447] border border-[#3A2E57]'
+                        }`}
+                      >
+                        {snippet.label}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            </div>
+
+            {/* Right Interactive Code Editor Window */}
+            <div className="lg:col-span-7 flex flex-col bg-[#0F0B17]">
+              {/* Window Top Chrome */}
+              <div className="flex items-center justify-between px-4 py-3 bg-[#151021] border-b border-[#271F3A]">
+                <div className="flex items-center gap-2">
+                  <span className="w-2.5 h-2.5 rounded-full bg-[#EF4444]"></span>
+                  <span className="w-2.5 h-2.5 rounded-full bg-[#F59E0B]"></span>
+                  <span className="w-2.5 h-2.5 rounded-full bg-[#10B981]"></span>
+                  <span className="ml-2 text-[11px] font-mono text-[#D8B4FE]">
+                    {activeSnippet.label}
+                  </span>
+                </div>
+
+                <div className="flex items-center gap-2">
+                  <span className="hidden sm:inline-block px-2 py-0.5 rounded text-[10px] font-mono bg-[#10B981]/15 text-[#34D399] border border-[#10B981]/30">
+                    {activeSnippet.badge}
+                  </span>
+                  <button
+                    onClick={handleCopySnippet}
+                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-[#231B36] hover:bg-[#31264A] text-[10px] font-mono text-[#E9D5FF] border border-[#3B2E59] transition-colors cursor-pointer"
+                  >
+                    {copiedCode ? (
+                      <>
+                        <Check className="w-3 h-3 text-[#34D399]" />
+                        <span>Tersalin</span>
+                      </>
+                    ) : (
+                      <>
+                        <Copy className="w-3 h-3" />
+                        <span>Salin</span>
+                      </>
+                    )}
+                  </button>
+                </div>
+              </div>
+
+              {/* Code Content */}
+              <div className="p-4 sm:p-6 overflow-x-auto flex-1">
+                <pre className="text-[11px] sm:text-xs font-mono leading-relaxed text-[#E2DCEE]">
+                  <code>{activeSnippet.code}</code>
+                </pre>
+              </div>
+            </div>
+          </div>
+        </Card>
+
+        {/* CV Competencies & Soft Skills Bar */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
+          {/* Hard Skills Groups */}
+          <Card className="lg:col-span-8 p-6 border-[#EDE8E0]">
+            <div className="text-[11px] font-mono uppercase text-[#7E42D6] font-semibold tracking-wider mb-3">
+              KOMPETENSI INTI (HARD SKILLS)
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              {techStackData.cvCompetencies.hardSkills.map((item, idx) => (
+                <div
+                  key={idx}
+                  className="bg-[#FAF7F2] p-3.5 rounded-xl border border-[#EDE8E0]"
+                >
+                  <div className="text-xs font-bold text-[#191424] mb-1">
+                    {item.category}
+                  </div>
+                  <p className="text-[11px] text-[#60576B] leading-relaxed">
+                    {item.items}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </Card>
+
+          {/* Soft Skills & Languages */}
+          <Card className="lg:col-span-4 p-6 border-[#EDE8E0] flex flex-col justify-between">
+            <div className="mb-4">
+              <div className="text-[11px] font-mono uppercase text-[#7E42D6] font-semibold tracking-wider mb-3">
+                SOFT SKILLS & KARAKTER KERJA
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {techStackData.cvCompetencies.softSkills.map((skill, idx) => (
+                  <span
+                    key={idx}
+                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-mono bg-[#FAF5FF] text-[#4B2E83] border border-[#E9D5FF]"
+                  >
+                    <CheckCircle2 className="w-3 h-3 text-[#8B5CF6]" />
+                    {skill}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            <div className="pt-4 border-t border-[#EDE8E0]">
+              <div className="text-[10px] font-mono uppercase text-[#8E8597] tracking-wider mb-2">
+                Kemampuan Bahasa
+              </div>
+              <div className="space-y-1.5">
+                {techStackData.cvCompetencies.languages.map((lang, idx) => (
+                  <div key={idx} className="text-xs text-[#241E2B] font-medium flex items-center gap-1.5">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#8B5CF6]"></span>
+                    <span>{lang}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </Card>
         </div>
       </div>
     </section>

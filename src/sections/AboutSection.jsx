@@ -122,7 +122,7 @@ export const AboutSection = () => {
             </Card>
           </div>
 
-          {/* Right Card: Academic Foundation */}
+          {/* Right Card: Academic Foundation (UNPAM + SMKN 8) */}
           <div className="lg:col-span-5 flex flex-col">
             <Card className="h-full flex flex-col justify-between bg-gradient-to-b from-white to-[#FAF5FF]/30 border-[#E9D5FF]/80">
               <div>
@@ -137,37 +137,64 @@ export const AboutSection = () => {
                   </div>
                 </div>
 
-                <h3 className="font-serif font-bold text-2xl text-[#191424] mb-1">
-                  {education.degree}
-                </h3>
-                <p className="text-sm font-medium text-[#7E42D6] mb-3">
-                  {education.institution}
-                </p>
-
-                <div className="inline-block px-3 py-1 rounded-full bg-[#FAF5FF] border border-[#E9D5FF] text-xs font-mono text-[#7E42D6] font-semibold mb-6">
-                  Periode: {education.period}
-                </div>
-
-                <p className="text-xs sm:text-sm text-[#60576B] leading-relaxed mb-6">
-                  {education.description}
-                </p>
-
-                {/* Specializations List */}
-                <div className="space-y-3 mb-6">
-                  <div className="text-[11px] font-mono uppercase text-[#8E8597] tracking-wider">
-                    Fokus Pembelajaran & Riset
+                {/* S1 Teknik Informatika - Universitas Pamulang */}
+                <div className="mb-5 pb-5 border-b border-[#EDE8E0]">
+                  <div className="flex flex-wrap items-center gap-2 mb-2">
+                    <span className="px-2.5 py-0.5 rounded-full bg-[#FAF5FF] border border-[#E9D5FF] text-[10px] font-mono text-[#7E42D6] font-semibold">
+                      {education.period}
+                    </span>
+                    <span className="px-2.5 py-0.5 rounded-full bg-[#F0FDF4] border border-[#BBF7D0] text-[10px] font-mono text-[#16A34A] font-semibold">
+                      {education.statusBadge}
+                    </span>
                   </div>
-                  {education.specializations.map((spec, idx) => (
-                    <div key={idx} className="bg-white/80 p-3 rounded-xl border border-[#EDE8E0] text-xs">
-                      <div className="font-semibold text-[#191424] mb-0.5">
-                        • {spec.title}
+
+                  <h3 className="font-serif font-bold text-2xl text-[#191424] mb-0.5">
+                    {education.degree}
+                  </h3>
+                  <p className="text-sm font-medium text-[#7E42D6] mb-2.5">
+                    {education.institution}
+                  </p>
+
+                  <p className="text-xs text-[#60576B] leading-relaxed mb-3.5">
+                    {education.description}
+                  </p>
+
+                  <div className="space-y-2">
+                    {education.specializations.map((spec, idx) => (
+                      <div key={idx} className="bg-white/80 p-2.5 rounded-xl border border-[#EDE8E0] text-xs">
+                        <div className="font-semibold text-[#191424] mb-0.5">
+                          • {spec.title}
+                        </div>
+                        <p className="text-[#60576B] text-[11px] leading-relaxed">
+                          {spec.desc}
+                        </p>
                       </div>
-                      <p className="text-[#60576B] text-[11px] leading-relaxed">
-                        {spec.desc}
-                      </p>
-                    </div>
-                  ))}
+                    ))}
+                  </div>
                 </div>
+
+                {/* SMK Teknik Komputer & Jaringan - SMKN 8 Kab. Tangerang */}
+                {education.vocational && (
+                  <div className="bg-[#FAF7F2] p-3.5 rounded-2xl border border-[#EDE8E0] mb-4">
+                    <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                      <span className="text-[10px] font-mono font-semibold text-[#7E42D6] uppercase tracking-wider">
+                        {education.vocational.period} • SMK
+                      </span>
+                      <span className="px-2 py-0.5 rounded-full bg-white border border-[#E9D5FF] text-[10px] font-mono font-semibold text-[#191424]">
+                        {education.vocational.gpa}
+                      </span>
+                    </div>
+                    <h4 className="font-serif font-bold text-sm text-[#191424]">
+                      {education.vocational.school}
+                    </h4>
+                    <div className="text-xs font-medium text-[#7E42D6] mb-1.5">
+                      {education.vocational.major}
+                    </div>
+                    <p className="text-[11px] text-[#60576B] leading-relaxed">
+                      {education.vocational.subjects}
+                    </p>
+                  </div>
+                )}
               </div>
 
               {/* Bottom Location Badge */}
@@ -177,7 +204,7 @@ export const AboutSection = () => {
                   {education.locationFooter}
                 </span>
                 <span className="text-[10px] bg-[#8B5CF6]/10 px-2 py-0.5 rounded text-[#7E42D6]">
-                  Active Student
+                  Semester 7 • Active
                 </span>
               </div>
             </Card>

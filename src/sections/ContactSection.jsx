@@ -5,7 +5,8 @@ import {
   Clock,
   ArrowUpRight,
   CheckCircle,
-  Sparkles
+  Sparkles,
+  FileText
 } from 'lucide-react';
 import { GithubIcon, LinkedinIcon, InstagramIcon } from '../components/SocialIcons';
 import { SectionHeader } from '../components/SectionHeader';
@@ -152,6 +153,15 @@ export const ContactSection = () => {
             >
               <LinkedinIcon className="w-4 h-4 text-[#8B5CF6]" />
               <span>Lihat LinkedIn</span>
+            </a>
+            <a
+              href={contactData.cvUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#FAF5FF] text-[#7E42D6] hover:bg-[#8B5CF6] hover:text-white border border-[#DDD6FE] text-xs sm:text-sm font-medium shadow-2xs transition-all"
+            >
+              <FileText className="w-4 h-4" />
+              <span>{contactData.cvDownloadText}</span>
             </a>
           </div>
         </div>

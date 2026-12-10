@@ -17,6 +17,7 @@ import projectZullstore from '../assets/project_zullstore.jpg';
 import projectSmartStudent from '../assets/project_smartstudent.png';
 import projectFlappyBird from '../assets/project_flappybird.png';
 import projectTutoWeb from '../assets/project_tutoweb.jpg';
+import ciscoBadge from '../assets/cisco_ccna_badge.png';
 
 export const personalInfo = {
   name: "Sabrina Luna Apsari Faizah",
@@ -25,7 +26,7 @@ export const personalInfo = {
   poeticQuote: '"Curiosity is my framework. Code is my language."',
   role: "Fullstack Developer & Data Analyst",
   badgeRole: "FULLSTACK DEVELOPER & DATA ANALYST",
-  academicPill: "S1 TEKNOLOGI INFORMASI • UNIVERSITAS PAMULANG",
+  academicPill: "S1 TEKNOLOGI INFORMASI • SEMESTER 7 • UNIVERSITAS PAMULANG",
   subTag: "LOVER ERA • DIGITAL PORTFOLIO • 2026",
   bio: "Bagi saya, setiap proyek adalah ruang untuk bereksperimen, memecahkan masalah, dan mengubah ide menjadi sesuatu yang dapat digunakan. Dari baris kode hingga kecerdasan buatan, saya terus mengeksplorasi kemungkinan baru dalam teknologi.",
   visionTitle: "Berpikir dengan Logika. Berkarya dengan Kreativitas.",
@@ -46,24 +47,25 @@ export const personalInfo = {
   mapsFullUrl: "https://www.google.com/maps/search/?api=1&query=Kedai+LUNNA,+Jambe,+Kabupaten+Tangerang",
   mapsAddress: "Kedai LUNNA, Jl. Flamboyan Garden 1 No.15 Blk A7, Kutruk, Kec. Jambe, Kabupaten Tangerang, Banten 15720, Indonesia",
   copyright: "© 2026 Created by Sabrina Luna Apsari Faizah. All rights reserved.",
-  resumeUrl: "#resume",
+  resumeUrl: "/docs/CV_Sabrina_Luna_AF.pdf",
+  cvFileName: "CV_Sabrina_Luna_AF.pdf",
 };
 
 export const heroMetrics = [
   {
-    value: "3+",
-    label: "TAHUN PENGALAMAN",
-    description: "Digital, Web & Interface Development",
+    value: "Sem. 7",
+    label: "S1 TEKNIK INFORMATIKA",
+    description: "Universitas Pamulang & Lulusan TKJ SMKN 8 (83,7)",
   },
   {
-    value: "20+",
-    label: "PROYEK SELESAI",
-    description: "Frontend, Data Analytics & Mobile Applications",
+    value: "4+",
+    label: "PROYEK NYATA",
+    description: "Full-Stack Web, Android Java, & Game Logic",
   },
   {
-    value: "100%",
-    label: "KEPUASAN KLIEN",
-    description: "Akurasi eksekusi, performa tinggi & desain intuitif",
+    value: "CCNA",
+    label: "CISCO & GRADE A",
+    description: "Sertifikasi SRWE Resmi & Magang Industri",
   },
 ];
 
@@ -79,7 +81,7 @@ export const academicData = {
   sectionTag: "1989 — ABOUT THE ARCHITECT",
   title: "Siapa Sabrina Luna?",
   subtitle: "Modern • Professional • 2026",
-  intro: "Mahasiswa Teknologi Informasi dengan dedikasi tinggi pada web architecture, backend, mobile application, serta eksplorasi Artificial Intelligence.",
+  intro: "Lulusan SMK Teknik Komputer dan Jaringan dengan fondasi infrastruktur IT yang kuat, saat ini aktif menempuh Semester 7 S1 Teknik Informatika di Universitas Pamulang.",
   philosophy: {
     title: "Visi & Filosofi: Berpikir dengan Logika, Berkarya dengan Kreativitas",
     greeting: "Halo, saya Sabrina Luna Apsari Faizah.",
@@ -89,102 +91,320 @@ export const academicData = {
     creedHeading: "Kreativitas dalam Desain. Logika dalam Pengembangan. Inovasi dalam Teknologi.",
     pillars: [
       {
-        title: "Frontend Development & Interactivity",
+        title: "Full-Stack Web Development",
         icon: "Code2",
-        description: "Fokus pada React.js, Tailwind CSS, dan animasi modern untuk menciptakan antarmuka responsif dan interaktif."
+        description: "Membangun antarmuka responsif (React, Tailwind, Bootstrap) hingga backend Laravel & PHP."
       },
       {
-        title: "Integrasi Data & Machine Learning",
-        icon: "Cpu",
-        description: "Membangun API efisien untuk menyajikan prediksi atau wawasan data secara real-time ke aplikasi web."
-      },
-      {
-        title: "Data Analyst & Visualization",
+        title: "Database & System Architecture",
         icon: "BarChart3",
-        description: "Menganalisis data kompleks dan menyajikannya dalam dashboard visual untuk mendukung keputusan strategis."
+        description: "Merancang basis data relasional MySQL terstruktur, integrasi API, dan alur sistem operasional."
       },
       {
-        title: "IT Project Management & Strategy",
+        title: "Machine Learning & Data Analytics",
+        icon: "Cpu",
+        description: "Eksplorasi Python, Google Colab, dan Jupyter Notebook untuk pemodelan cerdas & wawasan data."
+      },
+      {
+        title: "IT Infrastructure & Networking",
         icon: "Layers",
-        description: "Memimpin siklus hidup proyek dari perencanaan hingga peluncuran guna memastikan keselarasan teknis dan bisnis."
+        description: "Konfigurasi jaringan Cisco (CCNA SRWE Certified), troubleshooting OS/Hardware, & manajemen proyek."
       }
     ],
-    checklist: [
-      "Frontend Development",
-      "Machine Learning Integration",
-      "Data Analytics & Visuals",
-      "UI/UX Design Systems",
-      "RESTful API & Backend",
-      "IT Project Management"
-    ]
   },
   education: {
     badge: "RIWAYAT PENDIDIKAN",
-    degree: "Sarjana Teknologi Informasi",
-    institution: "Universitas Pamulang (S1 Teknik Informatika)",
-    period: "2023 - 2027 (Expected)",
-    description: "Saat ini aktif mendalami mata kuliah Algoritma, Struktur Data, Arsitektur Web Modern, dan Machine Learning sebagai persiapan karir profesional.",
+    statusBadge: "Mahasiswa Aktif (Semester 7)",
+    degree: "Teknik Informatika (S1)",
+    institution: "Universitas Pamulang — Tangerang Selatan",
+    period: "2023 — Sekarang (Expected 2027)",
+    description: "Jurusan ini mempelajari pengembangan perangkat lunak dan sistem informasi, meliputi pemrograman, pengembangan website, database, serta dasar-dasar analisis dan perancangan sistem.",
     specializations: [
       {
-        title: "Algoritma & Struktur Data",
-        desc: "Optimasi efisiensi komputasi, algoritma pencarian, dan kompleksitas kode."
+        title: "Software & Modern Web Development",
+        desc: "Pengembangan perangkat lunak & website modern (Frontend, Backend, dan Full-Stack)."
       },
       {
-        title: "Arsitektur Web Modern",
-        desc: "Fullstack development dengan React, Tailwind CSS, API endpoints, dan sistem modular."
+        title: "Basis Data & Arsitektur Sistem",
+        desc: "Rekayasa basis data relasional (MySQL) dan perancangan arsitektur sistem informasi."
       },
       {
-        title: "Machine Learning & AI",
-        desc: "Penerapan model analitik dan computer vision untuk automasi dan wawasan cerdas."
+        title: "Machine Learning & Networking Engineering",
+        desc: "Eksplorasi model Machine Learning, Data Analytics, serta rekayasa jaringan berstandar Cisco."
       }
     ],
-    locationFooter: "Tangerang • S1 Teknik Informatika"
+    vocational: {
+      school: "SMKN 8 Kabupaten Tangerang, Banten",
+      major: "Teknik Komputer & Jaringan (TKJ)",
+      period: "2020 — 2023",
+      gpa: "Nilai Rata-rata: 83,7",
+      subjects: "Materi Relevan: Desain Grafis, Instalasi dan Konfigurasi Jaringan Komputer, Software & Hardware"
+    },
+    locationFooter: "Tangerang, Banten • S1 Teknik Informatika"
   }
 };
 
 export const techStackData = {
   sectionTag: "MIDNIGHTS — TECH ARSENAL",
-  title: "Keahlian Teknis & Alat Kerja",
-  subtitle: "Modern Toolchains & Keahlian Inti",
-  actionText: "Interactive Playground",
-  skillsPercentage: [
-    { name: "React / Vue", level: 90, icon: "React", category: "frontend" },
-    { name: "HTML / Tailwind CSS", level: 95, icon: "Code", category: "frontend" },
-    { name: "Android Studio & Mobile", level: 88, icon: "Smartphone", category: "mobile" },
-    { name: "Performance & SEO", level: 80, icon: "Gauge", category: "optimization" },
-    { name: "Node.js & Database (MySQL/PostgreSQL)", level: 75, icon: "Database", category: "backend" },
-    { name: "Git CI/CD & Deployments", level: 85, icon: "GitBranch", category: "devops" },
+  title: "Keahlian & Teknologi",
+  subtitle: "MIDNIGHTS • TECH STACK & CLEAN ARCHITECTURE",
+  description: "Teknologi, framework, dan tools yang saya gunakan dalam merancang antarmuka, membangun arsitektur backend, serta mengelola basis data secara efisien.",
+  actionText: "22 Tech Stacks ↗",
+  filterTabs: [
+    { id: "all", label: "Semua" },
+    { id: "programming", label: "Programming" },
+    { id: "frontend", label: "Frontend" },
+    { id: "backend", label: "Backend" },
+    { id: "database", label: "Database" },
+    { id: "ai-network", label: "AI & Networking" },
+    { id: "tools", label: "Tools" },
   ],
-  categories: [
+  techItems: [
     {
-      id: "frontend",
-      title: "Frontend Development",
-      icon: "Layout",
-      description: "Menciptakan antarmuka yang cepat, intuitif, dan kaya interaksi menggunakan stack modern.",
-      skills: ["React.js", "Tailwind CSS", "JavaScript ES6+", "Motion & GSAP", "Responsive UI", "Vite"]
+      name: "PHP",
+      categories: ["programming", "backend"],
+      tag: "Backend & Server",
+      detail: "Server-side logic, autentikasi, & pengolahan form dinamis."
     },
     {
-      id: "ml-data",
-      title: "Data & Machine Learning",
-      icon: "Cpu",
-      description: "Eksplorasi model deep learning, computer vision, serta analisis data statistik strategis.",
-      skills: ["Python", "TensorFlow", "OpenCV", "Data Visualization", "CNN Architecture", "Pandas"]
+      name: "JavaScript",
+      categories: ["programming", "frontend"],
+      tag: "ES6+ Core",
+      detail: "Manipulasi DOM interaktif, async API calls, & logika UI modern."
     },
     {
-      id: "mobile-apps",
-      title: "Mobile Development",
-      icon: "Smartphone",
-      description: "Pengembangan aplikasi mobile native berbasis Android untuk solusi mobilitas pengguna.",
-      skills: ["Android Studio", "Java", "Mobile UI Design", "Local Storage", "Android SDK", "Gradle"]
+      name: "TypeScript",
+      categories: ["programming", "frontend"],
+      tag: "Type-Safe Code",
+      detail: "Struktur data ketat & pengamanan kontrak API di aplikasi web."
     },
     {
-      id: "backend-ops",
-      title: "Backend & IT Strategy",
-      icon: "Server",
-      description: "Arsitektur API, manajemen database, integrasi server, dan siklus proyek menyeluruh.",
-      skills: ["Node.js", "MySQL", "RESTful APIs", "Git & GitHub", "Project Management", "Vercel / Netlify"]
+      name: "Java",
+      categories: ["programming", "backend"],
+      tag: "OOP & Mobile",
+      detail: "Pengembangan aplikasi Android native & pemrograman berorientasi objek."
+    },
+    {
+      name: "C++",
+      categories: ["programming"],
+      tag: "Algorithms & Logic",
+      detail: "Fondasi struktur data, efisiensi memori, & logika komputasi dasar."
+    },
+    {
+      name: "Python",
+      categories: ["programming", "ai-network"],
+      tag: "AI & Data Science",
+      detail: "Pengolahan dataset, skrip automasi, & eksperimen Machine Learning."
+    },
+    {
+      name: "HTML5",
+      categories: ["frontend"],
+      tag: "Semantic Web",
+      detail: "Struktur dokumen web semantik yang ramah aksesibilitas & SEO."
+    },
+    {
+      name: "CSS3",
+      categories: ["frontend"],
+      tag: "Modern Layout",
+      detail: "Flexbox, Grid responsif, animasi transisi, & desain adaptif."
+    },
+    {
+      name: "React.js",
+      categories: ["frontend"],
+      tag: "UI Component Library",
+      detail: "Arsitektur komponen SPA interaktif dengan state management modern."
+    },
+    {
+      name: "Bootstrap",
+      categories: ["frontend"],
+      tag: "UI Framework",
+      detail: "Prototyping cepat komponen antarmuka responsif & grid terstandar."
+    },
+    {
+      name: "Tailwind CSS",
+      categories: ["frontend"],
+      tag: "Utility-First CSS",
+      detail: "Design system presisi, tema kustom, & styling UI berskala produksi."
+    },
+    {
+      name: "Laravel",
+      categories: ["backend"],
+      tag: "PHP MVC Framework",
+      detail: "Arsitektur REST API, Eloquent ORM, validasi request, & sistem bisnis."
+    },
+    {
+      name: "MySQL",
+      categories: ["database", "backend"],
+      tag: "Relational DB",
+      detail: "Perancangan skema 3NF, relasi tabel transaksi/inventory, & query optimal."
+    },
+    {
+      name: "Machine Learning",
+      categories: ["ai-network"],
+      tag: "Intelligent Systems",
+      detail: "Pelatihan model prediktif, klasifikasi data, & eksplorasi AI terapan."
+    },
+    {
+      name: "Google Colab",
+      categories: ["ai-network", "tools"],
+      tag: "Cloud ML Workspace",
+      detail: "Eksekusi notebook Python & akselerasi training model berbasis cloud."
+    },
+    {
+      name: "Jupyter Notebook",
+      categories: ["ai-network", "tools"],
+      tag: "Data Exploration",
+      detail: "Eksperimen analisis data interaktif, visualisasi, & dokumentasi riset."
+    },
+    {
+      name: "Networking",
+      categories: ["ai-network"],
+      tag: "IT Infrastructure",
+      detail: "Konfigurasi IP, VLAN, Routing, Troubleshooting jaringan, & administrasi OS."
+    },
+    {
+      name: "Cisco",
+      categories: ["ai-network", "tools"],
+      tag: "CCNA SRWE Certified",
+      detail: "Cisco Packet Tracer, Switching, Static Routing, & Wireless Essentials."
+    },
+    {
+      name: "Git",
+      categories: ["tools"],
+      tag: "Version Control",
+      detail: "Branching workflow, riwayat commit rapi, & kolaborasi perubahan kode."
+    },
+    {
+      name: "GitHub",
+      categories: ["tools"],
+      tag: "Dev Collaboration",
+      detail: "Hosting repositori, rilis APK/proyek, & integrasi deploy CI/CD."
+    },
+    {
+      name: "Visual Studio Code",
+      categories: ["tools"],
+      tag: "Code Editor",
+      detail: "IDE utama untuk pengembangan Full-Stack Web, debugging, & linting."
+    },
+    {
+      name: "Antigravity",
+      categories: ["tools"],
+      tag: "AI Agentic Workspace",
+      detail: "Pengembangan perangkat lunak modern berbantuan agentik AI & arsitektur terukur."
     }
-  ]
+  ],
+  productionCodeShowcase: {
+    heading: "Implementasi Logika Kode Produksi Nyata",
+    subheading: "Cuplikan Kode Produksi (Clean Architecture)",
+    description: "Implementasi nyata best practices, penanganan error, dan keamanan sistem",
+    snippets: [
+      {
+        id: "laravel-inventory",
+        label: "Laravel • Inventory Service",
+        badge: "DB Transaction & Validation",
+        highlights: ["Atomic DB Transaction", "Race-Condition Lock", "Structured Error Logging"],
+        code: `<?php
+namespace App\\Services;
+
+use App\\Models\\InventoryItem;
+use Illuminate\\Support\\Facades\\DB;
+use Illuminate\\Support\\Facades\\Log;
+use DomainException;
+
+class InventoryTransactionService
+{
+    public function recordStockMovement(int $itemId, int $qty, string $type): InventoryItem
+    {
+        return DB::transaction(function () use ($itemId, $qty, $type) {
+            $item = InventoryItem::lockForUpdate()->findOrFail($itemId);
+
+            if ($type === 'OUT' && $item->stock < $qty) {
+                Log::warning('Insufficient stock attempt', ['item_id' => $itemId, 'requested' => $qty]);
+                throw new DomainException('Stok bahan baku tidak mencukupi untuk transaksi.');
+            }
+
+            $item->stock = $type === 'IN' ? $item->stock + $qty : $item->stock - $qty;
+            $item->save();
+
+            return $item;
+        });
+    }
+}`
+      },
+      {
+        id: "react-ts-guard",
+        label: "React + TypeScript • Safe Fetch",
+        badge: "Timeout & Input Guard",
+        highlights: ["Type-Safe State", "AbortController Timeout", "XSS Safe Payload"],
+        code: `interface ContactPayload {
+  name: string;
+  email: string;
+  message: string;
+}
+
+export async function submitInquirySafely(payload: ContactPayload): Promise<{ ok: boolean }> {
+  if (!payload.name.trim() || !payload.email.includes('@')) {
+    throw new Error('Validasi gagal: lengkapi nama dan alamat email aktif.');
+  }
+
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 8000);
+
+  try {
+    const response = await fetch('https://formsubmit.co/ajax/43cce0ffb7124891d68a7581bf660b03', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      signal: controller.signal,
+      body: JSON.stringify(payload),
+    });
+
+    if (!response.ok) throw new Error('Server gagal merespons pengiriman pesan.');
+    return { ok: true };
+  } finally {
+    clearTimeout(timeout);
+  }
+}`
+      },
+      {
+        id: "python-ml-pipeline",
+        label: "Python • ML Pipeline",
+        badge: "Clean Preprocessing",
+        highlights: ["Data Leakage Guard", "Reproducible Split", "Missing Value Imputation"],
+        code: `from sklearn.model_selection import train_test_split
+from sklearn.pipeline import Pipeline
+from sklearn.impute import SimpleImputer
+from sklearn.preprocessing import StandardScaler
+from sklearn.ensemble import RandomForestClassifier
+
+def build_and_train_pipeline(features, target, test_size: float = 0.2):
+    if features.empty or len(features) != len(target):
+        raise ValueError("Dataset tidak valid atau dimensi fitur tidak sesuai target.")
+
+    X_train, X_test, y_train, y_test = train_test_split(
+        features, target, test_size=test_size, random_state=42, stratify=target
+    )
+
+    pipeline = Pipeline([
+        ("imputer", SimpleImputer(strategy="median")),
+        ("scaler", StandardScaler()),
+        ("classifier", RandomForestClassifier(n_estimators=150, random_state=42)),
+    ])
+
+    pipeline.fit(X_train, y_train)
+    return pipeline, pipeline.score(X_test, y_test)`
+      }
+    ]
+  },
+  cvCompetencies: {
+    hardSkills: [
+      { category: "Software Development", items: "Full-Stack Development, Mobile App Development, Pemrograman Dasar (OOP)" },
+      { category: "Data & Artificial Intelligence", items: "Data Analytics, Machine Learning (Python, Google Colab, Jupyter Notebook)" },
+      { category: "IT & Networking", items: "Administrasi Sistem Operasi, Troubleshooting Jaringan, Cisco Packet Tracer (CCNA SRWE)" },
+      { category: "Administration & Data", items: "Data Entry & Reporting, Administrasi Perkantoran, Pengelolaan Dokumen, Microsoft Office" },
+    ],
+    softSkills: ["Problem Solving", "Teamwork", "Time Management", "Public Speaking", "Ketelitian & Kerapian"],
+    languages: ["Bahasa Indonesia (Aktif)", "Bahasa Inggris (Pasif • TOEFL Prediction LBU UNPAM)"]
+  }
 };
 
 export const projectsData = {
@@ -283,79 +503,161 @@ export const projectsData = {
 };
 
 export const credentialsData = {
-  sectionTag: "CREDENTIALS & SPECIALIZATIONS",
-  badgeCount: "4 Pilar Kompetensi",
+  sectionTag: "CERTIFICATIONS & CREDENTIALS",
+  title: "Sertifikasi & Lisensi Kompetensi",
+  subtitle: "Kredensial resmi terverifikasi dari Cisco Networking Academy, Lembaga Pengembangan Kompetensi Universitas Pamulang (FILKOM & LPKKS), serta Lembaga Bahasa UNPAM.",
+  badgeCount: "3 Sertifikat Terverifikasi",
   credentials: [
     {
-      id: "frontend",
-      title: "Frontend Development & Interactivity",
-      issuer: "React.js • Tailwind CSS • Modern Animations",
-      icon: "Code",
-      status: "Verified",
-      description: "Keahlian membangun antarmuka responsif, interaktif, aksesibel, dan berorientasi pada pengalaman pengguna.",
-      verifyUrl: "#tech"
+      id: "ccna-srwe",
+      title: "CCNA: Switching, Routing, and Wireless Essentials",
+      issuer: "Cisco Networking Academy • Universitas Pamulang",
+      date: "20 September 2026",
+      credentialId: "27bdafa8-5a48-4574-839f-76fa5652018f",
+      instructor: "Nurhasanah . (Instructor UNPAM)",
+      icon: "Network",
+      status: "Verified Official",
+      badgeImage: ciscoBadge,
+      pdfUrl: "/docs/Cisco_CCNA_SRWE_Certificate.pdf",
+      description: "Sertifikasi kompetensi jaringan internasional dari Cisco Networking Academy atas keberhasilan menyelesaikan kurikulum CCNA Switching, Routing, and Wireless Essentials.",
+      highlights: [
+        "VLANs, Inter-VLAN Routing & STP Concepts",
+        "Static Routing & Dynamic Network Redundancy (FHRP)",
+        "LAN, Switch Security & Wireless Configuration"
+      ]
     },
     {
-      id: "ml-ai",
-      title: "Integrasi Data & Machine Learning",
-      issuer: "Python • TensorFlow • Computer Vision",
-      icon: "Brain",
-      status: "Verified",
-      description: "Membangun API efisien dan menyajikan prediksi atau wawasan model ke antarmuka aplikasi web.",
-      verifyUrl: "#tech"
+      id: "kredensial-mikro-srwe",
+      title: "Sertifikat Pelatihan Kredensial Mikro — SRWE (Grade A)",
+      issuer: "LPKKS & FILKOM Universitas Pamulang • Cisco",
+      date: "10 — 16 Agustus 2026 • 70 JP",
+      credentialId: "RIN-SRWE-26-0003-0584 • Kode: 8QHTXJUT85KCDBX8",
+      instructor: "Nurhasanah, S.Kom., M.Kom.",
+      scoreHighlight: "Nilai: 87 • Grade A (16 Modul)",
+      icon: "Award",
+      status: "Grade A • 70 JP",
+      pdfUrl: "/docs/Kredensial_Mikro_SRWE_Unpam_Transkrip.pdf",
+      description: "Pelatihan intensif Kredensial Mikro Switching, Routing, and Wireless Essentials selama 70 Jam Pelajaran dengan hasil memuaskan Nilai 87 (Grade A) pada seluruh 16 unit modul.",
+      transcriptModules: [
+        { code: "Module 1", name: "Basic Device Configuration", jp: 4, score: 87, grade: "A" },
+        { code: "Module 2", name: "Switching Concepts", jp: 5, score: 87, grade: "A" },
+        { code: "Module 3", name: "VLANs", jp: 5, score: 87, grade: "A" },
+        { code: "Module 4", name: "Inter-VLAN Routing", jp: 5, score: 87, grade: "A" },
+        { code: "Module 5", name: "STP Concepts", jp: 5, score: 87, grade: "A" },
+        { code: "Module 6", name: "EtherChannel", jp: 4, score: 87, grade: "A" },
+        { code: "Module 7", name: "DHCPv4", jp: 4, score: 87, grade: "A" },
+        { code: "Module 8", name: "SLAAC and DHCPv6", jp: 4, score: 87, grade: "A" },
+        { code: "Module 9", name: "FHRP Concepts", jp: 4, score: 87, grade: "A" },
+        { code: "Module 10", name: "LAN Security Concepts", jp: 4, score: 87, grade: "A" },
+        { code: "Module 11", name: "Switch Security Configuration", jp: 5, score: 87, grade: "A" },
+        { code: "Module 12", name: "WLAN Concepts", jp: 4, score: 87, grade: "A" },
+        { code: "Module 13", name: "WLAN Configuration", jp: 5, score: 87, grade: "A" },
+        { code: "Module 14", name: "Routing Concepts", jp: 4, score: 87, grade: "A" },
+        { code: "Module 15", name: "IP Static Routing", jp: 5, score: 87, grade: "A" },
+        { code: "Module 16", name: "Troubleshoot Static & Default Routes", jp: 3, score: 87, grade: "A" }
+      ]
     },
     {
-      id: "analytics",
-      title: "Data Analyst & Visualization",
-      issuer: "SQL • Complex Data • Strategic Dashboards",
-      icon: "Database",
-      status: "Verified",
-      description: "Menganalisis dataset dan menyajikannya dalam dashboard visual untuk mendukung keputusan bisnis yang tepat.",
-      verifyUrl: "#tech"
-    },
-    {
-      id: "management",
-      title: "IT Project Management & Strategy",
-      issuer: "Agile • Sprint • End-to-End Delivery",
-      icon: "Server",
-      status: "Verified",
-      description: "Memimpin siklus hidup proyek dari perencanaan, arsitektur, hingga peluncuran produksi yang sukses.",
-      verifyUrl: "#tech"
+      id: "toefl-lbu-unpam",
+      title: "TOEFL Prediction Test — Certificate of Achievement",
+      issuer: "Lembaga Bahasa Universitas Pamulang (LBU)",
+      date: "Berlaku s.d. 23 November 2028",
+      credentialId: "NO: 0684 / LBU / XI / 2026 • NIM: 231011401822",
+      instructor: "Sri Nitta Crissiana W. A., S.S., M.M. (Head of LBU)",
+      scoreHighlight: "Total Score: 313 • Level: Beginner",
+      icon: "GraduationCap",
+      status: "Valid s.d. 2028",
+      pdfUrl: "/docs/TOEFL_Prediction_LBU_Unpam.pdf",
+      description: "Sertifikat resmi capaian tes TOEFL Prediction yang diselenggarakan di bawah naungan Lembaga Bahasa Universitas Pamulang (LBU), Tangerang Selatan.",
+      scoreBreakdown: [
+        { label: "Listening Comprehension", value: 32 },
+        { label: "Structure & Written Exp.", value: 33 },
+        { label: "Reading Comprehension", value: 29 },
+        { label: "Total Score", value: 313 }
+      ]
     }
   ]
 };
 
 export const erasTimelineData = {
   sectionTag: "FOLKLORE — JOURNEY & CAREER",
-  subtitle: "Riwayat Pendidikan & Karir",
-  title: "Riwayat Pendidikan & Perjalanan Karir",
-  intro: "Dedikasi berkesinambungan antara eksplorasi akademik di Universitas Pamulang, pengalaman industri, dan riset mandiri di bidang teknologi web dan machine learning.",
+  subtitle: "Pengalaman Kerja & Pendidikan",
+  title: "Riwayat Pendidikan & Pengalaman Kerja",
+  intro: "Rekam jejak profesional dari dunia industri manufaktur, pemasaran digital, dan administrasi keuangan yang dipadukan dengan pendidikan Teknik Komputer & Jaringan serta S1 Teknik Informatika Universitas Pamulang.",
   eras: [
     {
-      eraName: "The Independent Era",
-      period: "2023 - Sekarang",
-      tagline: "Eksplorasi Teknologi & Machine Learning",
-      title: "Independent Learner & Tech Enthusiast",
-      description: "Berfokus pada pengembangan portofolio mandiri dan mendalami integrasi Machine Learning dalam ekosistem Frontend Development.",
-      tags: ["React.js", "Machine Learning", "Data Analytics", "Portofolio Mandiri"],
+      eraName: "Magang Industri",
+      category: "experience",
+      period: "20 April 2026 — 20 Agustus 2026",
+      tagline: "PT. Bintang Plastik Sempurna • Tangerang, Banten",
+      title: "Magang — Full-Stack Web Developer",
+      description: "Terlibat aktif dalam pengembangan website internal perusahaan untuk mendukung proses transaksi bisnis, pengelolaan inventory bahan baku & barang jadi manufaktur secara terstruktur, serta pengolahan data perusahaan.",
+      highlights: [
+        "Pengembangan modul website internal perusahaan untuk transaksi bisnis dan pergerakan stok.",
+        "Pengelolaan inventory bahan baku dan barang jadi manufaktur secara terstruktur.",
+        "Merancang arsitektur aplikasi web end-to-end, membangun frontend responsif, logika server (backend), basis data relasional, serta integrasi API.",
+        "Melakukan uji coba sistem (debugging), optimasi performa, dan menyusun dokumentasi alur kerja untuk kelancaran maintenance & serah terima."
+      ],
+      tags: ["Full-Stack Web", "Inventory System", "Frontend & Backend", "Relational DB & API", "Testing & Docs"],
+      icon: "Briefcase"
+    },
+    {
+      eraName: "Digital Marketing",
+      category: "experience",
+      period: "Februari 2026 — Juni 2026",
+      tagline: "Restoran Ayam Cabe Ijo Gegeh • Tangerang Selatan, Banten",
+      title: "Digital Marketing",
+      description: "Merencanakan strategi komunikasi visual, mengarahkan produksi konten media sosial, serta meningkatkan interaksi audiens dan brand awareness secara kreatif.",
+      highlights: [
+        "Merencanakan, mengarahkan, dan memproduksi konten visual kreatif (video dan foto) untuk platform media sosial (TikTok dan Instagram) guna meningkatkan interaksi audiens dan brand awareness.",
+        "Mendesain materi promosi grafis yang menarik, termasuk flyer kampanye produk makanan dan flyer ucapan perayaan hari besar."
+      ],
+      tags: ["Content Production", "TikTok & Instagram", "Graphic Design", "Campaign Flyer", "Brand Awareness"],
       icon: "Sparkles"
     },
     {
-      eraName: "The Industry Era",
-      period: "2023 - 2026",
-      tagline: "Peningkatan Pengalaman Pengguna & Aksesibilitas",
-      title: "Junior Web Designer",
-      description: "Mengimplementasikan desain UI/UX aplikasi internal dan berhasil meningkatkan skor aksesibilitas sebesar 30%.",
-      tags: ["UI/UX Design", "Skor Aksesibilitas +30%", "Aplikasi Internal", "Design System"],
+      eraName: "Pendidikan Tinggi",
+      category: "education",
+      period: "2023 — Sekarang (Expected 2027)",
+      tagline: "Universitas Pamulang • Tangerang Selatan",
+      title: "Mahasiswa Aktif (Semester 7) — Teknik Informatika",
+      description: "Jurusan ini mempelajari pengembangan perangkat lunak dan sistem informasi, meliputi pemrograman, pengembangan website, database, serta dasar-dasar analisis dan perancangan sistem.",
+      highlights: [
+        "Pengembangan perangkat lunak & website modern (Frontend, Backend, dan Full-Stack).",
+        "Rekayasa basis data relasional (MySQL) dan perancangan arsitektur sistem informasi.",
+        "Machine Learning & Networking Engineering (CCNA Switching, Routing, and Wireless Essentials)."
+      ],
+      tags: ["Universitas Pamulang", "Semester 7", "Full-Stack & MySQL", "Machine Learning", "Networking Engineering"],
+      icon: "GraduationCap"
+    },
+    {
+      eraName: "Pengalaman Magang",
+      category: "experience",
+      period: "April 2022 — Juli 2022",
+      tagline: "RS. Harapan Mulia • Tangerang, Banten",
+      title: "Staff Administrasi & Billing (Magang)",
+      description: "Bertanggung jawab atas akurasi pengelolaan keluar-masuk stok obat gudang farmasi, penyusunan faktur pesanan, serta pelaporan transaksi keuangan rumah sakit.",
+      highlights: [
+        "Memastikan kelancaran dan ketersediaan stok obat serta memastikan faktur dibuat sesuai pesanan.",
+        "Mengelola keluar masuknya stok obat di gudang farmasi secara akurat.",
+        "Mengurus pembuatan faktur, tagihan, dan dokumen transaksi keuangan terkait obat atau layanan farmasi.",
+        "Menyusun laporan transaksi harian, mingguan, atau bulanan untuk bagian keuangan."
+      ],
+      tags: ["Administrasi & Billing", "Gudang Farmasi", "Faktur & Tagihan", "Laporan Keuangan"],
       icon: "Layers"
     },
     {
-      eraName: "The Academic Era",
-      period: "2023 - 2027 (Expected)",
-      tagline: "Fondasi Ilmu Komputer & Rekayasa Perangkat Lunak",
-      title: "Sarjana Teknologi Informasi",
-      description: "Universitas Pamulang. Saat ini aktif mendalami mata kuliah Algoritma, Struktur Data, dan Arsitektur Web Modern sebagai persiapan karir profesional.",
-      tags: ["Universitas Pamulang", "Algoritma & Struktur Data", "Arsitektur Web Modern", "Basis Data"],
+      eraName: "Pendidikan Menengah",
+      category: "education",
+      period: "2020 — 2023",
+      tagline: "SMKN 8 Kabupaten Tangerang, Banten",
+      title: "Teknik Komputer & Jaringan (TKJ)",
+      description: "Membangun fondasi infrastruktur IT, instalasi jaringan komputer, desain grafis, serta pemeliharaan software dan hardware dengan capaian nilai rata-rata 83,7.",
+      highlights: [
+        "Nilai rata-rata kelulusan: 83,7.",
+        "Materi Relevan: Desain Grafis, Instalasi dan Konfigurasi Jaringan Komputer, Software & Hardware."
+      ],
+      tags: ["SMKN 8 Kab. Tangerang", "TKJ", "Nilai Rata-rata: 83,7", "Networking & Hardware", "Desain Grafis"],
       icon: "Compass"
     }
   ]
@@ -388,5 +690,6 @@ export const contactData = {
   locationAddress: "Jl. Flamboyan Garden 1 No.15 Blk A7, Kutruk, Kec. Jambe, Kabupaten Tangerang, Banten 15720, Indonesia",
   mapsEmbedSrc: "https://maps.google.com/maps?q=Kedai+LUNNA,+Jambe,+Kabupaten+Tangerang&t=&z=15&ie=UTF8&iwloc=&output=embed",
   mapsDirectLink: "https://www.google.com/maps/search/?api=1&query=Kedai+LUNNA,+Jambe,+Kabupaten+Tangerang",
-  cvDownloadText: "Download Full Curriculum Vitae ↗"
+  cvDownloadText: "Lihat & Unduh Full CV (PDF) ↗",
+  cvUrl: "/docs/CV_Sabrina_Luna_AF.pdf"
 };
