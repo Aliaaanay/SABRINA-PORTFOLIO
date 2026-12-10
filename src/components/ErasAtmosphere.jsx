@@ -294,7 +294,7 @@ const ErasParticleCanvas = () => {
   return (
     <canvas
       ref={canvasRef}
-      className="fixed inset-0 pointer-events-none z-[5]"
+      className="fixed inset-0 pointer-events-none z-[2]"
       aria-hidden="true"
     />
   );
@@ -337,11 +337,11 @@ export const ErasFixedOverlay = () => {
 
   return (
     <>
-      {/* Layer 1: Background Glow Blobs & Atmospheric Sparkles (Balanced Pink, Blush, Peach, Sky & Soft Lilac) */}
+      {/* Layer 1: Background Glow Blobs & Atmospheric Sparkles (Refined Silk Blush, Champagne & Soft Lilac) */}
       <div className="bg-mesh-aurora">
-        <div className="absolute -top-24 -right-24 w-[620px] h-[620px] bg-gradient-to-br from-[#F472B6]/40 via-[#FDA4AF]/35 to-[#FDE68A]/30 rounded-full blur-[95px] animate-pulse"></div>
-        <div className="absolute top-[25%] -left-24 w-[580px] h-[580px] bg-gradient-to-tr from-[#FBCFE8]/45 via-[#BAE6FD]/35 to-[#E9D5FF]/35 rounded-full blur-[100px]"></div>
-        <div className="absolute bottom-[-8%] right-[-8%] w-[640px] h-[640px] bg-gradient-to-tl from-[#FDBA74]/38 via-[#F472B6]/38 to-[#F5D0FE]/35 rounded-full blur-[100px]"></div>
+        <div className="absolute -top-24 -right-24 w-[620px] h-[620px] bg-gradient-to-br from-[#F472B6]/22 via-[#FDA4AF]/20 to-[#FDE68A]/18 rounded-full blur-[100px] animate-pulse"></div>
+        <div className="absolute top-[25%] -left-24 w-[580px] h-[580px] bg-gradient-to-tr from-[#FBCFE8]/25 via-[#BAE6FD]/22 to-[#E9D5FF]/22 rounded-full blur-[110px]"></div>
+        <div className="absolute bottom-[-8%] right-[-8%] w-[640px] h-[640px] bg-gradient-to-tl from-[#FDBA74]/22 via-[#F472B6]/20 to-[#F5D0FE]/22 rounded-full blur-[110px]"></div>
 
         {ambientParticles.map((p, idx) => (
           <span
@@ -362,8 +362,8 @@ export const ErasFixedOverlay = () => {
       {/* Layer 2: 60fps Falling Petals, Luminous Bokeh & Stars Canvas */}
       <ErasParticleCanvas />
 
-      {/* Layer 3: Real Animated Butterflies Fluttering & Flying Across Screen */}
-      <div className="fixed inset-0 pointer-events-none z-[15] overflow-hidden">
+      {/* Layer 3: Real Animated Butterflies Fluttering & Flying Behind Main Content Layer (Never blocking text) */}
+      <div className="fixed inset-0 pointer-events-none z-[4] overflow-hidden">
         {flyingButterflies.map((bf) => (
           <div
             key={bf.id}
@@ -411,18 +411,18 @@ export const ErasFixedOverlay = () => {
 // Full-document Scroll Backdrop: Rich Watercolor Bands, Celestial Rings, & Decorative Butterflies Down Every Section
 export const ErasScrollBackdrop = () => {
   const eraBands = [
-    { pos: 'top-[2%] left-[-8%]', size: 'w-[560px] h-[560px]', grad: 'from-[#F472B6]/42 via-[#FBCFE8]/45 to-transparent' },
-    { pos: 'top-[8%] right-[-6%]', size: 'w-[520px] h-[520px]', grad: 'from-[#D8B4FE]/38 via-[#FDA4AF]/38 to-transparent' },
-    { pos: 'top-[19%] right-[-10%]', size: 'w-[580px] h-[580px]', grad: 'from-[#7DD3FC]/35 via-[#FBCFE8]/45 to-transparent' },
-    { pos: 'top-[24%] left-[-8%]', size: 'w-[500px] h-[500px]', grad: 'from-[#F472B6]/35 via-[#BAE6FD]/35 to-transparent' },
-    { pos: 'top-[36%] left-[-6%]', size: 'w-[600px] h-[600px]', grad: 'from-[#F9A8D4]/45 via-[#E9D5FF]/38 to-transparent' },
-    { pos: 'top-[42%] right-[-8%]', size: 'w-[560px] h-[560px]', grad: 'from-[#C084FC]/32 via-[#F472B6]/42 to-transparent' },
-    { pos: 'top-[54%] right-[-6%]', size: 'w-[620px] h-[620px]', grad: 'from-[#FBCFE8]/50 via-[#FDE68A]/35 to-transparent' },
-    { pos: 'top-[62%] left-[-10%]', size: 'w-[540px] h-[540px]', grad: 'from-[#F5D0FE]/45 via-[#BAE6FD]/35 to-transparent' },
-    { pos: 'top-[72%] left-[-6%]', size: 'w-[580px] h-[580px]', grad: 'from-[#FDA4AF]/38 via-[#A7F3D0]/30 to-transparent' },
-    { pos: 'top-[79%] right-[-8%]', size: 'w-[560px] h-[560px]', grad: 'from-[#FDBA74]/38 via-[#FBCFE8]/45 to-transparent' },
-    { pos: 'top-[88%] left-[-6%]', size: 'w-[600px] h-[600px]', grad: 'from-[#FBBF24]/36 via-[#F472B6]/42 to-transparent' },
-    { pos: 'bottom-0 right-[-6%]', size: 'w-[640px] h-[540px]', grad: 'from-[#F472B6]/45 via-[#D8B4FE]/38 to-transparent' },
+    { pos: 'top-[2%] left-[-8%]', size: 'w-[560px] h-[560px]', grad: 'from-[#F472B6]/24 via-[#FBCFE8]/26 to-transparent' },
+    { pos: 'top-[8%] right-[-6%]', size: 'w-[520px] h-[520px]', grad: 'from-[#D8B4FE]/22 via-[#FDA4AF]/22 to-transparent' },
+    { pos: 'top-[19%] right-[-10%]', size: 'w-[580px] h-[580px]', grad: 'from-[#7DD3FC]/22 via-[#FBCFE8]/24 to-transparent' },
+    { pos: 'top-[24%] left-[-8%]', size: 'w-[500px] h-[500px]', grad: 'from-[#F472B6]/20 via-[#BAE6FD]/22 to-transparent' },
+    { pos: 'top-[36%] left-[-6%]', size: 'w-[600px] h-[600px]', grad: 'from-[#F9A8D4]/24 via-[#E9D5FF]/22 to-transparent' },
+    { pos: 'top-[42%] right-[-8%]', size: 'w-[560px] h-[560px]', grad: 'from-[#C084FC]/18 via-[#F472B6]/22 to-transparent' },
+    { pos: 'top-[54%] right-[-6%]', size: 'w-[620px] h-[620px]', grad: 'from-[#FBCFE8]/26 via-[#FDE68A]/20 to-transparent' },
+    { pos: 'top-[62%] left-[-10%]', size: 'w-[540px] h-[540px]', grad: 'from-[#F5D0FE]/24 via-[#BAE6FD]/20 to-transparent' },
+    { pos: 'top-[72%] left-[-6%]', size: 'w-[580px] h-[580px]', grad: 'from-[#FDA4AF]/22 via-[#A7F3D0]/20 to-transparent' },
+    { pos: 'top-[79%] right-[-8%]', size: 'w-[560px] h-[560px]', grad: 'from-[#FDBA74]/22 via-[#FBCFE8]/24 to-transparent' },
+    { pos: 'top-[88%] left-[-6%]', size: 'w-[600px] h-[600px]', grad: 'from-[#FBBF24]/20 via-[#F472B6]/22 to-transparent' },
+    { pos: 'bottom-0 right-[-6%]', size: 'w-[640px] h-[540px]', grad: 'from-[#F472B6]/24 via-[#D8B4FE]/22 to-transparent' },
   ];
 
   return (

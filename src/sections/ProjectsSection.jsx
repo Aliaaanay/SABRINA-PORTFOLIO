@@ -11,6 +11,7 @@ import {
 import { SectionHeader } from '../components/SectionHeader';
 import { Card } from '../components/Card';
 import { GithubIcon } from '../components/SocialIcons';
+import { EraWatermark } from '../components/EraWatermark';
 import { projectsData } from '../data/portfolioData';
 import { ProjectModal } from '../components/ProjectModal';
 
@@ -33,11 +34,9 @@ export const ProjectsSection = () => {
   return (
     <section id="projects" className="relative py-12 sm:py-16 scroll-mt-24 overflow-hidden">
       {/* Era Editorial Watermark Background Stamp */}
-      <div className="absolute left-[-2%] top-[6%] watermark-era text-[110px] sm:text-[180px] lg:text-[230px] select-none pointer-events-none -z-10">
-        REPUTATION
-      </div>
+      <EraWatermark era="Reputation" align="left" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
         <SectionHeader
           number="REPUTATION"
           label="PROJECTS & SHOWCASE"

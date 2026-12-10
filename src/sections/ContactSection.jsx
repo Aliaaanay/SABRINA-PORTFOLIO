@@ -11,6 +11,7 @@ import {
 import { GithubIcon, LinkedinIcon, InstagramIcon } from '../components/SocialIcons';
 import { SectionHeader } from '../components/SectionHeader';
 import { Card } from '../components/Card';
+import { EraWatermark } from '../components/EraWatermark';
 import { contactData } from '../data/portfolioData';
 
 export const ContactSection = () => {
@@ -111,10 +112,8 @@ export const ContactSection = () => {
   return (
     <section id="contact" className="relative py-12 sm:py-20 scroll-mt-24 overflow-hidden">
       {/* Era Editorial Watermark Background Stamp */}
-      <div className="absolute right-[-2%] top-[6%] watermark-era text-[110px] sm:text-[180px] lg:text-[240px] select-none pointer-events-none -z-10">
-        FEARLESS
-      </div>
-      <div className="max-w-7xl mx-auto px-4 sm:px-8">
+      <EraWatermark era="Fearless" align="right" />
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
         <SectionHeader
           number="FEARLESS"
           label="CONTACT & COLLABORATION"

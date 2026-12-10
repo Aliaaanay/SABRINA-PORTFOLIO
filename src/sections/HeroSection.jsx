@@ -8,20 +8,15 @@ import {
 } from 'lucide-react';
 import { personalInfo, heroMetrics, featuredPublication } from '../data/portfolioData';
 import { ErasHeroPass } from '../components/ErasHeroPass';
+import { EraWatermark } from '../components/EraWatermark';
 
 export const HeroSection = () => {
   return (
     <section id="hero" className="relative pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-24 overflow-hidden">
       {/* Era Editorial Watermark Background Stamp */}
-      <div className="absolute right-[-4%] top-[12%] watermark-era text-[120px] sm:text-[200px] lg:text-[260px] select-none pointer-events-none -z-10">
-        LOVER
-      </div>
-      {/* Ambient background soft light radial gradient */}
-      <div className="absolute top-16 right-1/4 w-[450px] h-[450px] bg-[#B58CFF]/15 rounded-full blur-3xl pointer-events-none -z-10 animate-pulse duration-1000"></div>
-      <div className="absolute top-36 left-12 w-80 h-80 bg-[#F3E8FF]/50 rounded-full blur-3xl pointer-events-none -z-10"></div>
-      <div className="absolute bottom-10 right-10 w-96 h-96 bg-[#FFE4E6]/25 rounded-full blur-3xl pointer-events-none -z-10"></div>
+      <EraWatermark era="Lover" align="right" topClass="top-20 sm:top-24" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           {/* Left Column: Personal Introduction & Metrics */}
           <div className="lg:col-span-7 flex flex-col justify-center">

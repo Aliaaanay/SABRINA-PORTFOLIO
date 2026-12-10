@@ -73,30 +73,28 @@
   background: #8B5CF6;
 }
 
-/* Rich Multi-Era Pretty Pink, Blush & Soft Lilac Canvas Background (Full Document Depth) */
+/* Luxury Editorial The Eras Silk Pearl & Watercolor Canvas */
 .bg-canvas-pattern {
-  background-color: #FFF0F6;
+  background-color: #FAF6F3;
   background-image:
-    radial-gradient(circle at 15% 12%, rgba(244, 114, 182, 0.20) 0%, transparent 42%),
-    radial-gradient(circle at 85% 18%, rgba(192, 132, 252, 0.16) 0%, transparent 44%),
-    radial-gradient(circle at 20% 48%, rgba(251, 113, 133, 0.14) 0%, transparent 45%),
-    radial-gradient(circle at 82% 65%, rgba(125, 211, 252, 0.18) 0%, transparent 44%),
-    radial-gradient(circle at 25% 88%, rgba(253, 186, 116, 0.18) 0%, transparent 44%),
-    radial-gradient(circle at 50% 50%, rgba(236, 72, 153, 0.10) 1.3px, transparent 1.3px),
-    linear-gradient(to right, rgba(236, 72, 153, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(168, 85, 247, 0.04) 1px, transparent 1px),
+    radial-gradient(circle at 12% 10%, rgba(236, 72, 153, 0.11) 0%, transparent 38%),
+    radial-gradient(circle at 88% 16%, rgba(168, 85, 247, 0.09) 0%, transparent 40%),
+    radial-gradient(circle at 18% 44%, rgba(14, 165, 233, 0.08) 0%, transparent 42%),
+    radial-gradient(circle at 84% 64%, rgba(244, 114, 182, 0.10) 0%, transparent 42%),
+    radial-gradient(circle at 22% 88%, rgba(245, 158, 11, 0.09) 0%, transparent 42%),
+    radial-gradient(circle at 50% 50%, rgba(157, 23, 77, 0.075) 1.2px, transparent 1.2px),
+    linear-gradient(to right, rgba(168, 85, 247, 0.032) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(236, 72, 153, 0.032) 1px, transparent 1px),
     linear-gradient(
       180deg,
-      #FFE4EF 0%,
-      #FCE7F3 12%,
-      #F3E8FF 24%,
-      #E4F2FE 36%,
-      #FFE5F1 49%,
-      #F5E8FF 62%,
-      #FFECE5 74%,
-      #FCE7F3 86%,
-      #FFF1DE 94%,
-      #FFE4EF 100%
+      #FDF4F7 0%,
+      #FAF5FA 14%,
+      #F3F7FC 29%,
+      #F6F3FB 46%,
+      #FCF4F7 62%,
+      #F4F9F6 78%,
+      #FDF6EE 91%,
+      #FBF2F6 100%
     );
   background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 28px 28px, 56px 56px, 56px 56px, 100% 100%;
   background-position: 0 0;
@@ -111,15 +109,16 @@
   overflow: hidden;
 }
 
-/* Watermark typography behind sections */
+/* Crisp, Clearly Visible Editorial Era Watermark Typography */
 .watermark-era {
   font-family: var(--font-serif);
   font-weight: 900;
-  letter-spacing: -0.05em;
+  letter-spacing: -0.04em;
   user-select: none;
   pointer-events: none;
-  color: rgba(109, 40, 217, 0.045);
-  line-height: 0.85;
+  color: rgba(157, 23, 77, 0.085);
+  -webkit-text-stroke: 1.5px rgba(126, 34, 206, 0.18);
+  line-height: 0.9;
 }
 
 /* Twinkle Star Keyframes */

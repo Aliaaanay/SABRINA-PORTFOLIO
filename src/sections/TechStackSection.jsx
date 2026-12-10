@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import { SectionHeader } from '../components/SectionHeader';
 import { Card } from '../components/Card';
+import { EraWatermark } from '../components/EraWatermark';
 import { techStackData } from '../data/portfolioData';
 
 export const TechStackSection = () => {
@@ -71,11 +72,9 @@ export const TechStackSection = () => {
   return (
     <section id="tech" className="relative py-12 sm:py-16 scroll-mt-24 overflow-hidden">
       {/* Era Editorial Watermark Background Stamp */}
-      <div className="absolute right-[-3%] top-[8%] watermark-era text-[110px] sm:text-[180px] lg:text-[230px] select-none pointer-events-none -z-10">
-        MIDNIGHTS
-      </div>
+      <EraWatermark era="Midnights" align="right" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
         <SectionHeader
           number="MIDNIGHTS"
           label="TECH ARSENAL"

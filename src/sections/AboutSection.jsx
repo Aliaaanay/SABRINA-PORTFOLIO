@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { SectionHeader } from '../components/SectionHeader';
 import { Card } from '../components/Card';
+import { EraWatermark } from '../components/EraWatermark';
 import { academicData } from '../data/portfolioData';
 
 export const AboutSection = () => {
@@ -34,10 +35,8 @@ export const AboutSection = () => {
   return (
     <section id="about" className="relative py-12 sm:py-16 scroll-mt-24 overflow-hidden">
       {/* Era Editorial Watermark Background Stamp */}
-      <div className="absolute left-[-3%] top-[8%] watermark-era text-[130px] sm:text-[220px] lg:text-[280px] select-none pointer-events-none -z-10">
-        1989
-      </div>
-      <div className="max-w-7xl mx-auto px-4 sm:px-8">
+      <EraWatermark era="1989" align="left" />
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
         <SectionHeader number="1989" label="ABOUT THE ARCHITECT" />
 
         {/* Section Intro Tag & Title */}

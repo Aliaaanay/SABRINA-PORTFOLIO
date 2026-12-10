@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { SectionHeader } from '../components/SectionHeader';
 import { Card } from '../components/Card';
+import { EraWatermark } from '../components/EraWatermark';
 import { erasTimelineData, personalInfo } from '../data/portfolioData';
 
 export const ErasTimelineSection = () => {
@@ -41,9 +42,7 @@ export const ErasTimelineSection = () => {
   return (
     <section id="eras" className="relative py-12 sm:py-20 scroll-mt-24 overflow-hidden">
       {/* Background Watermark */}
-      <div className="absolute right-[-2%] top-[8%] watermark-era text-[110px] sm:text-[180px] lg:text-[230px] select-none pointer-events-none -z-10">
-        FOLKLORE
-      </div>
+      <EraWatermark era="Folklore" align="right" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
         <SectionHeader

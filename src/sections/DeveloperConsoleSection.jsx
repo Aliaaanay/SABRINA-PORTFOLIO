@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Terminal, Maximize2 } from 'lucide-react';
 import { SectionHeader } from '../components/SectionHeader';
+import { EraWatermark } from '../components/EraWatermark';
 import { DeveloperConsole, DeveloperConsoleModal } from '../components/DeveloperConsole';
 
 export const DeveloperConsoleSection = () => {
@@ -8,7 +9,8 @@ export const DeveloperConsoleSection = () => {
 
   return (
     <section id="console" className="relative py-10 sm:py-14 scroll-mt-24 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-8">
+      <EraWatermark era="Red" subtitle="TAYLOR SWIFT • CLI EDITION" align="left" />
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
         <SectionHeader
           number="CLI CONSOLE"
           label="INTERACTIVE DEVELOPER TERMINAL"

@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { SectionHeader } from '../components/SectionHeader';
 import { Card } from '../components/Card';
+import { EraWatermark } from '../components/EraWatermark';
 import { credentialsData } from '../data/portfolioData';
 
 export const CertificationsSection = () => {
@@ -33,7 +34,8 @@ export const CertificationsSection = () => {
 
   return (
     <section id="credentials" className="relative py-12 sm:py-16 scroll-mt-24 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-8">
+      <EraWatermark era="Speak Now" subtitle="TAYLOR SWIFT • VERIFIED EDITION" align="left" />
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
         <SectionHeader
           number="CERTIFIED"
           label="LICENSES & CREDENTIALS"
