@@ -73,29 +73,32 @@
   background: #8B5CF6;
 }
 
-/* Rich Multi-Era Flowing Watercolor Canvas Background (Full Document Depth) */
+/* Rich Multi-Era Pretty Pink, Blush & Soft Lilac Canvas Background (Full Document Depth) */
 .bg-canvas-pattern {
-  background-color: #F6F0FF;
+  background-color: #FFF0F6;
   background-image:
-    radial-gradient(circle at 20% 20%, rgba(236, 72, 153, 0.14) 0%, transparent 40%),
-    radial-gradient(circle at 80% 15%, rgba(139, 92, 246, 0.16) 0%, transparent 45%),
-    radial-gradient(circle at 15% 55%, rgba(56, 189, 248, 0.14) 0%, transparent 42%),
-    radial-gradient(circle at 85% 75%, rgba(251, 191, 36, 0.14) 0%, transparent 45%),
-    radial-gradient(circle at 50% 50%, rgba(139, 92, 246, 0.12) 1.4px, transparent 1.4px),
-    linear-gradient(to right, rgba(139, 92, 246, 0.065) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(139, 92, 246, 0.065) 1px, transparent 1px),
+    radial-gradient(circle at 15% 12%, rgba(244, 114, 182, 0.20) 0%, transparent 42%),
+    radial-gradient(circle at 85% 18%, rgba(192, 132, 252, 0.16) 0%, transparent 44%),
+    radial-gradient(circle at 20% 48%, rgba(251, 113, 133, 0.14) 0%, transparent 45%),
+    radial-gradient(circle at 82% 65%, rgba(125, 211, 252, 0.18) 0%, transparent 44%),
+    radial-gradient(circle at 25% 88%, rgba(253, 186, 116, 0.18) 0%, transparent 44%),
+    radial-gradient(circle at 50% 50%, rgba(236, 72, 153, 0.10) 1.3px, transparent 1.3px),
+    linear-gradient(to right, rgba(236, 72, 153, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(168, 85, 247, 0.04) 1px, transparent 1px),
     linear-gradient(
       180deg,
-      #FCE7F3 0%,
-      #EFE6FF 14%,
-      #E0F2FE 29%,
-      #E6E4FF 45%,
-      #F2E4FF 62%,
-      #E3F7ED 78%,
-      #FEF3C7 91%,
-      #FCE7F3 100%
+      #FFE4EF 0%,
+      #FCE7F3 12%,
+      #F3E8FF 24%,
+      #E4F2FE 36%,
+      #FFE5F1 49%,
+      #F5E8FF 62%,
+      #FFECE5 74%,
+      #FCE7F3 86%,
+      #FFF1DE 94%,
+      #FFE4EF 100%
     );
-  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 28px 28px, 56px 56px, 56px 56px, 100% 100%;
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 28px 28px, 56px 56px, 56px 56px, 100% 100%;
   background-position: 0 0;
 }
 

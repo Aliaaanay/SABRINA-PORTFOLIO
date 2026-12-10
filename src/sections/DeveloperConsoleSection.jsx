@@ -26,8 +26,8 @@ export const DeveloperConsoleSection = () => {
               <h2 className="font-serif font-bold text-2xl sm:text-3xl text-[#191424]">
                 Eksplorasi Portofolio Lewat Developer Console
               </h2>
-              <p className="text-xs sm:text-sm text-[#60576B] mt-1">
-                Klik chip perintah (seperti <code className="font-mono text-[#7E42D6] font-semibold">cat socialcare</code>, <code className="font-mono text-[#7E42D6] font-semibold">projects</code>, <code className="font-mono text-[#7E42D6] font-semibold">certs</code>, <code className="font-mono text-[#7E42D6] font-semibold">cv</code>) atau ketik langsung perintah CLI.
+              <p className="text-xs sm:text-sm text-[#241E2B] font-medium mt-1.5 bg-white/75 backdrop-blur-sm px-4 py-2 rounded-xl border border-white/80 shadow-2xs inline-block">
+                Klik chip perintah (seperti <code className="font-mono text-[#9D174D] font-semibold">cat socialcare</code>, <code className="font-mono text-[#9D174D] font-semibold">projects</code>, <code className="font-mono text-[#9D174D] font-semibold">certs</code>, <code className="font-mono text-[#9D174D] font-semibold">cv</code>) atau ketik langsung perintah CLI.
               </p>
             </div>
 

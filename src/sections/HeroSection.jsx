@@ -37,30 +37,30 @@ export const HeroSection = () => {
               </span>
             </div>
 
-            <div className="text-[11px] font-mono tracking-widest uppercase text-[#8E8597] mb-3">
+            <div className="inline-flex items-center px-3 py-1 rounded-full bg-white/80 backdrop-blur-sm border border-[#FBCFE8] text-[11px] font-mono tracking-widest uppercase text-[#9D174D] font-semibold shadow-2xs w-fit mb-3">
               {personalInfo.subTag}
             </div>
 
             {/* Main Headline */}
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-[#191424] leading-[1.1] mb-4">
               {personalInfo.name.split(' ').slice(0, 2).join(' ')} <br />
-              <span className="font-normal italic text-[#60576B]">
+              <span className="font-normal italic text-[#3F3552]">
                 {personalInfo.name.split(' ').slice(2).join(' ')}
               </span>
             </h1>
 
             {/* Poetic & Architectural Subheading */}
             <div className="mb-5">
-              <p className="font-serif italic text-lg sm:text-xl text-[#7E42D6] font-medium leading-snug">
+              <p className="font-serif italic text-lg sm:text-xl text-[#9D174D] font-semibold leading-snug">
                 {personalInfo.poeticQuote} —
               </p>
-              <p className="font-serif text-lg sm:text-xl text-[#191424] font-semibold mt-0.5">
+              <p className="font-serif text-lg sm:text-xl text-[#191424] font-bold mt-0.5">
                 {personalInfo.tagline}
               </p>
             </div>
 
             {/* Bio paragraph */}
-            <p className="text-sm sm:text-base text-[#60576B] leading-relaxed max-w-2xl mb-6">
+            <p className="text-sm sm:text-base text-[#2D243B] font-medium leading-relaxed max-w-2xl mb-6 bg-white/55 backdrop-blur-xs rounded-2xl p-3.5 border border-white/70 shadow-2xs">
               {personalInfo.bio}
             </p>
 
@@ -90,7 +90,7 @@ export const HeroSection = () => {
                   <div className="text-[10px] font-mono uppercase tracking-wider text-[#7E42D6] mt-0.5 font-semibold">
                     {metric.label}
                   </div>
-                  <div className="hidden sm:block text-[10px] text-[#8E8597] mt-1 leading-tight">
+                  <div className="hidden sm:block text-[10px] text-[#4B3F5E] font-medium mt-1 leading-tight">
                     {metric.description}
                   </div>
                 </div>
@@ -118,18 +118,18 @@ export const HeroSection = () => {
               </a>
             </div>
 
-            {/* Email & Footnote info */}
-            <div className="flex flex-col gap-1.5 text-xs text-[#8E8597]">
+            {/* Email & Footnote info — Crisp Frosted Container for Maximum Readability */}
+            <div className="inline-flex flex-col gap-1.5 bg-white/85 backdrop-blur-md border border-[#FBCFE8] rounded-2xl px-4 py-3 shadow-sm max-w-xl">
               <div className="flex items-center gap-2">
-                <Mail className="w-3.5 h-3.5 text-[#7E42D6]" />
+                <Mail className="w-3.5 h-3.5 text-[#DB2777] shrink-0" />
                 <a
                   href={`mailto:${personalInfo.email}`}
-                  className="font-mono text-[#60576B] hover:text-[#7E42D6] transition-colors"
+                  className="font-mono text-xs font-semibold text-[#191424] hover:text-[#DB2777] transition-colors"
                 >
                   {personalInfo.email}
                 </a>
               </div>
-              <p className="font-mono text-[10px] text-[#A39CAE]">
+              <p className="font-mono text-[11px] text-[#3F3552] leading-snug">
                 *Fokus pada pengalaman pengguna yang halus, visual modern, dan eksekusi produksi siap pakai 2026.
               </p>
             </div>

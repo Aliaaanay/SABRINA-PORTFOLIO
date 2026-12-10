@@ -50,7 +50,7 @@ export const CertificationsSection = () => {
           <h2 className="font-serif font-bold text-3xl sm:text-4xl lg:text-5xl text-[#191424] mb-3">
             {credentialsData.title}
           </h2>
-          <p className="text-sm sm:text-base text-[#60576B] leading-relaxed">
+          <p className="text-sm sm:text-base text-[#241E2B] font-medium leading-relaxed bg-white/75 backdrop-blur-sm px-5 py-2.5 rounded-2xl border border-white/80 shadow-2xs inline-block">
             {credentialsData.subtitle}
           </p>
         </div>

@@ -11,7 +11,7 @@ export const Footer = () => {
   };
 
   return (
-    <footer className="relative z-10 w-full bg-white/75 backdrop-blur-md border-t border-[#EDE8E0] mt-20 pt-16 pb-12 px-4 sm:px-8">
+    <footer className="relative z-10 w-full bg-white/85 backdrop-blur-md border-t border-[#FBCFE8] mt-20 pt-16 pb-12 px-4 sm:px-8">
       <div className="max-w-7xl mx-auto">
         {/* Main Footer Row */}
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-8 pb-12 border-b border-[#EDE8E0]">
@@ -65,7 +65,7 @@ export const Footer = () => {
         </div>
 
         {/* Bottom Sub-row */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-[#8E8597]">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-[#3F3552]">
           <div>
             {personalInfo.copyright}
           </div>
