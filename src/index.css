@@ -51,11 +51,11 @@
 
 /* Subtle glow effects */
 .glow-lavender {
-  box-shadow: 0 0 40px -10px rgba(181, 140, 255, 0.25);
+  box-shadow: 0 0 40px -10px rgba(181, 140, 255, 0.35);
 }
 
 .glow-subtle {
-  box-shadow: 0 4px 30px -4px rgba(36, 30, 43, 0.05);
+  box-shadow: 0 4px 30px -4px rgba(36, 30, 43, 0.06);
 }
 
 /* Custom scrollbar */
@@ -63,28 +63,39 @@
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #FAF7F2;
+  background: #FAF5FF;
 }
 ::-webkit-scrollbar-thumb {
-  background: #D8CEE3;
+  background: #C4B5FD;
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #B58CFF;
+  background: #8B5CF6;
 }
 
-/* Rich Architectural Background System (The Eras Visual Identity) */
+/* Rich Multi-Era Flowing Watercolor Canvas Background (Full Document Depth) */
 .bg-canvas-pattern {
   background-color: #FAF7F2;
-  background-image: 
-    radial-gradient(circle at 50% 50%, rgba(139, 92, 246, 0.05) 1px, transparent 1px),
-    linear-gradient(to right, rgba(139, 92, 246, 0.035) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(139, 92, 246, 0.035) 1px, transparent 1px);
-  background-size: 24px 24px, 48px 48px, 48px 48px;
-  background-position: 0 0, 0 0, 0 0;
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(139, 92, 246, 0.085) 1.2px, transparent 1.2px),
+    linear-gradient(to right, rgba(139, 92, 246, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(139, 92, 246, 0.045) 1px, transparent 1px),
+    linear-gradient(
+      180deg,
+      #FFF5FA 0%,
+      #F7F0FF 14%,
+      #EDF8FF 29%,
+      #F2F0FF 45%,
+      #F7EFFC 62%,
+      #F1FAF5 78%,
+      #FFF9EB 91%,
+      #FCEEF7 100%
+    );
+  background-size: 28px 28px, 56px 56px, 56px 56px, 100% 100%;
+  background-position: 0 0, 0 0, 0 0, 0 0;
 }
 
-/* Atmospheric Glow Mesh */
+/* Atmospheric Glow Mesh Layers */
 .bg-mesh-aurora {
   position: fixed;
   inset: 0;
@@ -100,22 +111,150 @@
   letter-spacing: -0.05em;
   user-select: none;
   pointer-events: none;
-  color: rgba(36, 30, 43, 0.028);
+  color: rgba(109, 40, 217, 0.045);
   line-height: 0.85;
 }
 
-/* Keyframe for floating background stars */
+/* Twinkle Star Keyframes */
 @keyframes twinkleStar {
   0%, 100% {
-    opacity: 0.2;
-    transform: scale(0.8) translateY(0);
+    opacity: 0.35;
+    transform: scale(0.85) translateY(0px) rotate(0deg);
   }
   50% {
-    opacity: 0.8;
-    transform: scale(1.2) translateY(-4px);
+    opacity: 1;
+    transform: scale(1.25) translateY(-6px) rotate(12deg);
   }
 }
 
 .animate-twinkle {
-  animation: twinkleStar 4s ease-in-out infinite;
+  animation: twinkleStar 3.8s ease-in-out infinite;
+}
+
+/* Soft Floating Bokeh / Petals / Music Notes */
+@keyframes floatDream {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  33% {
+    transform: translate3d(12px, -18px, 0) rotate(6deg);
+  }
+  66% {
+    transform: translate3d(-10px, -9px, 0) rotate(-5deg);
+  }
+}
+
+.animate-float-dream {
+  animation: floatDream 8s ease-in-out infinite;
+}
+
+/* Realistic Butterfly Wing Flapping Keyframes */
+@keyframes butterflyWingLeft {
+  0%, 100% {
+    transform: scaleX(1) skewY(0deg);
+  }
+  50% {
+    transform: scaleX(0.28) skewY(-8deg);
+  }
+}
+
+@keyframes butterflyWingRight {
+  0%, 100% {
+    transform: scaleX(1) skewY(0deg);
+  }
+  50% {
+    transform: scaleX(0.28) skewY(8deg);
+  }
+}
+
+.butterfly-wing-left {
+  transform-box: fill-box;
+  transform-origin: right center;
+  animation: butterflyWingLeft var(--flap-speed, 0.48s) ease-in-out infinite;
+}
+
+.butterfly-wing-right {
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: butterflyWingRight var(--flap-speed, 0.48s) ease-in-out infinite;
+}
+
+/* Continuous Diagonal Butterfly Flight Across Screen (Left-to-Right) */
+@keyframes flyAcrossLTR {
+  0% {
+    transform: translate3d(-12vw, 18vh, 0) rotate(16deg) scale(0.9);
+    opacity: 0;
+  }
+  8% {
+    opacity: 0.92;
+  }
+  25% {
+    transform: translate3d(20vw, 4vh, 0) rotate(8deg) scale(1);
+  }
+  50% {
+    transform: translate3d(52vw, 15vh, 0) rotate(22deg) scale(1.06);
+  }
+  75% {
+    transform: translate3d(84vw, -4vh, 0) rotate(10deg) scale(0.95);
+    opacity: 0.92;
+  }
+  95% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(112vw, -18vh, 0) rotate(18deg) scale(0.9);
+    opacity: 0;
+  }
+}
+
+/* Continuous Butterfly Flight Right-to-Left */
+@keyframes flyAcrossRTL {
+  0% {
+    transform: translate3d(110vw, -8vh, 0) rotate(-16deg) scaleX(-1) scale(0.9);
+    opacity: 0;
+  }
+  8% {
+    opacity: 0.88;
+  }
+  30% {
+    transform: translate3d(76vw, 10vh, 0) rotate(-10deg) scaleX(-1) scale(1.04);
+  }
+  60% {
+    transform: translate3d(38vw, -5vh, 0) rotate(-20deg) scaleX(-1) scale(0.98);
+  }
+  88% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(-14vw, 14vh, 0) rotate(-12deg) scaleX(-1) scale(0.9);
+    opacity: 0;
+  }
+}
+
+/* Rising Graceful Figure-8 Flutter Along Margins */
+@keyframes butterflyOrbitFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-8deg);
+  }
+  25% {
+    transform: translate3d(26px, -32px, 0) rotate(12deg);
+  }
+  50% {
+    transform: translate3d(-12px, -54px, 0) rotate(-14deg);
+  }
+  75% {
+    transform: translate3d(-32px, -22px, 0) rotate(8deg);
+  }
+}
+
+.animate-fly-ltr {
+  animation: flyAcrossLTR var(--flight-duration, 24s) linear infinite;
+}
+
+.animate-fly-rtl {
+  animation: flyAcrossRTL var(--flight-duration, 28s) linear infinite;
+}
+
+.animate-butterfly-orbit {
+  animation: butterflyOrbitFloat var(--orbit-duration, 10s) ease-in-out infinite;
 }
