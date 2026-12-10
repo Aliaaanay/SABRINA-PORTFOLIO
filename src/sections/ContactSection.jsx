@@ -14,6 +14,13 @@ import { Card } from '../components/Card';
 import { EraWatermark } from '../components/EraWatermark';
 import { contactData } from '../data/portfolioData';
 
+const QUICK_TOPICS = [
+  'Rekrutmen / Lowongan IT',
+  'Pembuatan Website / Laravel',
+  'Aplikasi Mobile (Flutter / Android)',
+  'Kolaborasi & Kerjasama',
+];
+
 export const ContactSection = () => {
   const [formData, setFormData] = useState({
     name: '',
@@ -55,6 +62,17 @@ export const ContactSection = () => {
     const controller = new AbortController();
     const timeoutId = setTimeout(() => controller.abort(), 8000);
 
+    const resolvedTopic = formData.subject || 'Inquiry Proyek / Kolaborasi';
+    const wibTimestamp = `${new Intl.DateTimeFormat('id-ID', {
+      weekday: 'long',
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit',
+      timeZone: 'Asia/Jakarta',
+    }).format(new Date())} WIB`;
+
     try {
       const res = await fetch(`https://formsubmit.co/ajax/${FORMSUBMIT_TOKEN}`, {
         method: 'POST',
@@ -65,11 +83,14 @@ export const ContactSection = () => {
         signal: controller.signal,
         body: JSON.stringify({
           Nama: formData.name,
-          Email: formData.email,
-          Topik: formData.subject || 'Inquiry Proyek / Kolaborasi',
+          email: formData.email,
+          Topik: resolvedTopic,
           Pesan: formData.message,
+          Waktu_WIB: wibTimestamp,
+          _replyto: formData.email,
           _subject: `[Portofolio Sabrina Luna] Pesan Baru dari ${formData.name}`,
-          _template: 'box',
+          _template: 'table',
+          _autoresponse: `Halo ${formData.name}, terima kasih telah menghubungi Sabrina Luna Apsari Faizah. Pesan Anda terkait "${resolvedTopic}" telah diterima dan akan segera direspons maksimal 1x24 jam.`,
           _captcha: 'false',
         }),
       });
@@ -449,15 +470,47 @@ export const ContactSection = () => {
                   </div>
 
                   <div>
-                    <label className="block text-[11px] font-mono uppercase text-[#60576B] mb-1">
-                      Subjek / Topik Kolaborasi
-                    </label>
+                    <div className="flex items-center justify-between mb-1.5">
+                      <label className="block text-[11px] font-mono uppercase text-[#60576B]">
+                        Subjek / Topik Kolaborasi
+                      </label>
+                      <span className="text-[10px] font-mono text-[#7E42D6]">
+                        Pilihan Topik Cepat (Opsional)
+                      </span>
+                    </div>
+
+                    {/* Quick Topic Selection Chips */}
+                    <div className="flex flex-wrap gap-1.5 mb-2.5">
+                      {QUICK_TOPICS.map((topic) => {
+                        const isSelected = formData.subject === topic;
+                        return (
+                          <button
+                            key={topic}
+                            type="button"
+                            onClick={() =>
+                              setFormData((prev) => ({
+                                ...prev,
+                                subject: prev.subject === topic ? '' : topic,
+                              }))
+                            }
+                            className={`px-2.5 py-1 rounded-full text-[11px] font-mono transition-all cursor-pointer border ${
+                              isSelected
+                                ? 'bg-[#191424] text-white border-[#191424] shadow-2xs'
+                                : 'bg-white text-[#60576B] border-[#EDE8E0] hover:border-[#8B5CF6] hover:text-[#7E42D6]'
+                            }`}
+                          >
+                            {topic}
+                          </button>
+                        );
+                      })}
+                    </div>
+
                     <input
                       type="text"
                       name="subject"
                       value={formData.subject}
                       onChange={handleChange}
-                      placeholder="Contoh: Pengembangan Website / Desain UI / Machine Learning"
+                      placeholder="Pilih topik di atas atau ketik topik khusus Anda..."
                       className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#EDE8E0] text-xs sm:text-sm text-[#191424] placeholder-[#A39CAE] focus:outline-hidden focus:border-[#8B5CF6] transition-all"
                     />
                   </div>
