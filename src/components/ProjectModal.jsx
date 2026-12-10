@@ -1,11 +1,36 @@
-import { X, CheckCircle2, Layers, ExternalLink } from 'lucide-react';
+import { useState } from 'react';
+import { X, CheckCircle2, Layers, ExternalLink, Play, Image as ImageIcon } from 'lucide-react';
 import { GithubIcon } from './SocialIcons';
 
+const getYoutubeEmbedUrl = (url) => {
+  if (!url) return null;
+  try {
+    const parsed = new URL(url);
+    if (parsed.hostname.includes('youtu.be')) {
+      return `https://www.youtube-nocookie.com/embed/${parsed.pathname.replace('/', '')}`;
+    }
+    const vParam = parsed.searchParams.get('v');
+    if (vParam) {
+      return `https://www.youtube-nocookie.com/embed/${vParam}`;
+    }
+    return null;
+  } catch {
+    return null;
+  }
+};
+
 export const ProjectModal = ({ project, onClose }) => {
+  const [viewMode, setViewMode] = useState('image');
+
   if (!project) return null;
 
+  const embedUrl = getYoutubeEmbedUrl(project.videoUrl);
+
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-black/60 backdrop-blur-sm animate-in fade-in duration-200">
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-black/60 backdrop-blur-sm animate-in fade-in duration-200"
+      onClick={onClose}
+    >
       <div
         className="relative w-full max-w-3xl bg-white rounded-3xl shadow-2xl border border-[#EDE8E0] max-h-[90vh] overflow-y-auto p-6 sm:p-8 text-[#241E2B]"
         onClick={(e) => e.stopPropagation()}
@@ -20,7 +45,7 @@ export const ProjectModal = ({ project, onClose }) => {
         </button>
 
         {/* Modal Header */}
-        <div className="mb-6">
+        <div className="mb-5 pr-8">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono uppercase bg-[#F5F0FF] text-[#7E42D6] border border-[#E9D5FF] mb-3">
             {project.badge || project.category}
           </div>
@@ -32,8 +57,46 @@ export const ProjectModal = ({ project, onClose }) => {
           </p>
         </div>
 
-        {/* Real Screenshot Preview Inside Modal */}
-        {project.image && (
+        {/* Media Switcher if YouTube Video Demo exists */}
+        {embedUrl && (
+          <div className="flex items-center gap-2 mb-3">
+            <button
+              onClick={() => setViewMode('image')}
+              className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-mono font-medium transition-colors cursor-pointer ${
+                viewMode === 'image'
+                  ? 'bg-[#191424] text-white'
+                  : 'bg-[#FAF7F2] text-[#60576B] border border-[#EDE8E0] hover:text-[#191424]'
+              }`}
+            >
+              <ImageIcon className="w-3.5 h-3.5" />
+              <span>Preview Aplikasi</span>
+            </button>
+            <button
+              onClick={() => setViewMode('video')}
+              className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-mono font-medium transition-colors cursor-pointer ${
+                viewMode === 'video'
+                  ? 'bg-[#DC2626] text-white shadow-xs'
+                  : 'bg-[#FEF2F2] text-[#DC2626] border border-[#FECACA] hover:bg-[#FEE2E2]'
+              }`}
+            >
+              <Play className="w-3.5 h-3.5 fill-current" />
+              <span>Video Demo YouTube</span>
+            </button>
+          </div>
+        )}
+
+        {/* Real Screenshot or Video Preview Inside Modal */}
+        {viewMode === 'video' && embedUrl ? (
+          <div className="mb-6 rounded-2xl overflow-hidden border border-[#EDE8E0] shadow-sm bg-black aspect-video">
+            <iframe
+              src={embedUrl}
+              title={`Video Demo - ${project.title}`}
+              className="w-full h-full"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+            />
+          </div>
+        ) : project.image ? (
           <div className="mb-6 rounded-2xl overflow-hidden border border-[#EDE8E0] shadow-sm bg-[#FAF7F2] flex items-center justify-center">
             <img
               src={project.image}
@@ -43,7 +106,7 @@ export const ProjectModal = ({ project, onClose }) => {
               }`}
             />
           </div>
-        )}
+        ) : null}
 
         {/* Architecture & Contribution */}
         <div className="space-y-4 mb-6">
@@ -85,8 +148,19 @@ export const ProjectModal = ({ project, onClose }) => {
 
         {/* Action Links */}
         <div className="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-[#EDE8E0]">
-          <div className="flex items-center gap-2">
-            {project.demoUrl && (
+          <div className="flex flex-wrap items-center gap-2">
+            {project.videoUrl && (
+              <a
+                href={project.videoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#DC2626] text-white hover:bg-[#B91C1C] text-xs font-mono transition-colors shadow-xs"
+              >
+                <Play className="w-3.5 h-3.5 fill-white" />
+                <span>Tonton di YouTube ↗</span>
+              </a>
+            )}
+            {project.demoUrl && project.demoUrl !== project.videoUrl && (
               <a
                 href={project.demoUrl}
                 target="_blank"

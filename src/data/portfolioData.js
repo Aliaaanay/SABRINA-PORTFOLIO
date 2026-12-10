@@ -13,6 +13,9 @@
  * Copyright © 2026 Created by Sabrina Luna Apsari Faizah. All rights reserved.
  */
 
+import projectBpsSystem from '../assets/project_bps_system.jpg';
+import projectSocialCare from '../assets/project_socialcare.jpg';
+import projectBelajarLaravel from '../assets/project_belajar_laravel.jpg';
 import projectZullstore from '../assets/project_zullstore.jpg';
 import projectSmartStudent from '../assets/project_smartstudent.png';
 import projectFlappyBird from '../assets/project_flappybird.png';
@@ -58,9 +61,9 @@ export const heroMetrics = [
     description: "Universitas Pamulang & Lulusan TKJ SMKN 8 (83,7)",
   },
   {
-    value: "4+",
+    value: "7+",
     label: "PROYEK NYATA",
-    description: "Full-Stack Web, Android Java, & Game Logic",
+    description: "Enterprise Laravel, Web Full-Stack, Android & Game",
   },
   {
     value: "CCNA",
@@ -71,8 +74,8 @@ export const heroMetrics = [
 
 export const featuredPublication = {
   tag: "PROYEK UNGGULAN TERBARU",
-  title: "Website Penjualan Aplikasi Premium (Zullstore)",
-  subtitle: "Landing Page Responsif & Optimasi SEO",
+  title: "BPS System — PT. Bintang Plastik Sempurna",
+  subtitle: "Production, Inventory & Distribution System",
   actionText: "Lihat Proyek",
   actionUrl: "#projects",
 };
@@ -409,17 +412,85 @@ def build_and_train_pipeline(features, target, test_size: float = 0.2):
 
 export const projectsData = {
   sectionTag: "REPUTATION — PROJECTS & SHOWCASE",
-  badgeCount: "4 Proyek Unggulan",
+  badgeCount: "7 Proyek Pilihan",
   filterTabs: [
     { id: "all", label: "Semua Project" }
   ],
   projects: [
     {
-      id: "zullstore",
+      id: "bps-system",
       featured: true,
       categoryFilter: "all",
-      badge: "Proyek Unggulan Terbaru",
-      category: "WEB & BRANDING • FRONTEND",
+      badge: "Proyek Unggulan • Enterprise Magang",
+      category: "PT. BINTANG PLASTIK SEMPURNA • FULL-STACK WEB",
+      title: "BPS System — Production & Distribution System",
+      description: "Satu akses terpadu perusahaan untuk mengelola operasional produksi, distribusi, transaksi bisnis, pengelolaan inventory bahan baku dan barang jadi manufaktur, serta administrasi perusahaan secara terpusat.",
+      architectureHighlight: "Sistem enterprise multi-role (Admin, Supplier, Customer) dilengkapi login Email & No. Telepon, autentikasi Google, integrasi WhatsApp Admin, serta struktur basis data relasional terpadu.",
+      technologies: ["Laravel / PHP", "MySQL", "Multi-Role Auth", "Inventory System", "Tailwind CSS"],
+      contribution: "Perancangan Arsitektur End-to-End, Antarmuka Frontend Responsif, Logika Server Backend, Basis Data Relasional, Pengujian & Dokumentasi.",
+      status: "Enterprise System",
+      githubUrl: "https://github.com/Aliaaanay/BPS-System-main",
+      demoUrl: null,
+      image: projectBpsSystem,
+      aspect: "landscape",
+      presentationShowcase: true,
+      stats: [
+        { label: "Access Roles", value: "Admin/Supplier/Cust" },
+        { label: "Domain", value: "Manufaktur" },
+        { label: "Scope", value: "Full-Stack Web" }
+      ]
+    },
+    {
+      id: "socialcare",
+      featured: false,
+      categoryFilter: "all",
+      badge: "FULL-STACK & VIDEO DEMO",
+      category: "TRANSPARENT DONATION PLATFORM",
+      title: "SocialCare — Platform Donasi Akuntabel",
+      description: "Platform donasi akuntabel untuk menyalurkan bantuan Pendidikan, Kesehatan, dan Pangan & Sembako secara transparan, dilengkapi pelacakan dana sosial masuk dan sistem audit terbuka.",
+      architectureHighlight: "Menghadirkan transparansi aliran dana masuk real-time, klasifikasi sektor bantuan sosial, dashboard pengelolaan program, serta audit penyaluran dana terbuka.",
+      technologies: ["Full-Stack Web", "Laravel / PHP", "MySQL", "Transparent Audit", "UI/UX"],
+      contribution: "Pengembangan Sistem Donasi, Pelacakan Dana Sosial Masuk, Dashboard Akuntabilitas, & Video Demo Aplikasi.",
+      status: "Video Demo Ready",
+      githubUrl: "https://github.com/Aliaaanay/SocialCare",
+      videoUrl: "https://youtu.be/qSPwXIFu1Fg",
+      demoUrl: "https://youtu.be/qSPwXIFu1Fg",
+      image: projectSocialCare,
+      aspect: "landscape",
+      presentationShowcase: true,
+      stats: [
+        { label: "Fokus", value: "Audit Terbuka" },
+        { label: "Demo", value: "YouTube Ready" }
+      ]
+    },
+    {
+      id: "belajar-laravel",
+      featured: false,
+      categoryFilter: "all",
+      badge: "LARAVEL & MVC",
+      category: "BACKEND ARCHITECTURE • REST API",
+      title: "Portal Praktikum Laravel — MVC, Auth & RESTful API",
+      description: "Implementasi komprehensif arsitektur MVC Laravel mencakup autentikasi & otorisasi multi-role (Admin, Mahasiswa, Pustakawan, Anggota), RESTful API JSON, pelaporan PDF/Excel, serta keamanan Anti-XSS & Anti-SQL Injection.",
+      architectureHighlight: "Bcrypt password hashing, Middleware CekRole dengan proteksi HTTP 403 Forbidden, sinkronisasi database MySQL Laragon, serta studi kasus Portal Akademik & Sistem E-Perpustakaan (Modul 13–19).",
+      technologies: ["Laravel", "PHP", "MySQL", "RESTful API JSON", "MVC", "Anti-XSS & SQLi"],
+      contribution: "Implementasi Pola MVC, Keamanan Autentikasi Multi-Role, REST API, Exporting PDF/Excel, & Dokumentasi Git.",
+      status: "Modul 13–19 Complete",
+      githubUrl: "https://github.com/Aliaaanay/belajar-laravel",
+      demoUrl: null,
+      image: projectBelajarLaravel,
+      aspect: "landscape",
+      presentationShowcase: true,
+      stats: [
+        { label: "Architecture", value: "Clean MVC" },
+        { label: "Database", value: "MySQL Laragon" }
+      ]
+    },
+    {
+      id: "zullstore",
+      featured: false,
+      categoryFilter: "all",
+      badge: "WEB & BRANDING",
+      category: "FRONTEND & E-COMMERCE",
       title: "Website Penjualan Aplikasi Premium (Zullstore)",
       description: "Pembuatan landing page untuk penjualan aplikasi premium dengan desain responsif, performa cepat, dan optimasi SEO terpadu untuk konversi pelanggan yang maksimal.",
       architectureHighlight: "Fokus pada responsive UI, SEO friendly, clean code, serta struktur komponen modular untuk pengalaman belanja digital yang mulus.",
@@ -432,8 +503,28 @@ export const projectsData = {
       aspect: "landscape",
       stats: [
         { label: "Responsive UI", value: "100%" },
-        { label: "SEO Friendly", value: "Optimized" },
-        { label: "Code Quality", value: "Clean Code" }
+        { label: "SEO Friendly", value: "Optimized" }
+      ]
+    },
+    {
+      id: "web-learning",
+      featured: false,
+      categoryFilter: "all",
+      badge: "WEB & JAVASCRIPT",
+      category: "FRONTEND & EDUCATION",
+      title: "Proyek Pembelajaran HTML, CSS, dan JavaScript (TutoWeb)",
+      description: "Platform pembelajaran web development modern dan interaktif dengan materi HTML5, CSS3, dan JavaScript modular khusus untuk mahasiswa Teknik Informatika.",
+      architectureHighlight: "Struktur proyek modular dengan pembagian layout yang rapi, aksesibilitas semantik, dan manipulasi DOM JavaScript yang efisien.",
+      technologies: ["HTML5", "CSS3", "JavaScript ES6", "Semantic Web", "DOM Manipulation"],
+      contribution: "Penyusunan Modul UI, Styling Responsif, dan Interaktivitas JavaScript Kelompok.",
+      status: "Academic Project",
+      githubUrl: "https://github.com/Aliaaanay/05TPLP017_UAS_PROJECT_KELOMPOK_11",
+      demoUrl: "https://aliaaanay.github.io/05TPLP017_UAS_PROJECT_KELOMPOK_11/login.html",
+      image: projectTutoWeb,
+      aspect: "landscape",
+      stats: [
+        { label: "Tech Stack", value: "Vanilla JS" },
+        { label: "Design", value: "Modern CSS" }
       ]
     },
     {
@@ -476,27 +567,6 @@ export const projectsData = {
       stats: [
         { label: "Engine", value: "Java 2D" },
         { label: "Gameplay", value: "Realtime" }
-      ]
-    },
-    {
-      id: "web-learning",
-      featured: false,
-      categoryFilter: "all",
-      badge: "WEB & JAVASCRIPT",
-      category: "FRONTEND & EDUCATION",
-      title: "Proyek Pembelajaran HTML, CSS, dan JavaScript (TutoWeb)",
-      description: "Platform pembelajaran web development modern dan interaktif dengan materi HTML5, CSS3, dan JavaScript modular khusus untuk mahasiswa Teknik Informatika.",
-      architectureHighlight: "Struktur proyek modular dengan pembagian layout yang rapi, aksesibilitas semantik, dan manipulasi DOM JavaScript yang efisien.",
-      technologies: ["HTML5", "CSS3", "JavaScript ES6", "Semantic Web", "DOM Manipulation"],
-      contribution: "Penyusunan Modul UI, Styling Responsif, dan Interaktivitas JavaScript Kelompok.",
-      status: "Academic Project",
-      githubUrl: "https://github.com/Aliaaanay/05TPLP017_UAS_PROJECT_KELOMPOK_11",
-      demoUrl: "https://aliaaanay.github.io/05TPLP017_UAS_PROJECT_KELOMPOK_11/login.html",
-      image: projectTutoWeb,
-      aspect: "landscape",
-      stats: [
-        { label: "Tech Stack", value: "Vanilla JS" },
-        { label: "Design", value: "Modern CSS" }
       ]
     }
   ]

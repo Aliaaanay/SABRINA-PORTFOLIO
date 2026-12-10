@@ -1,5 +1,13 @@
 import { useState } from 'react';
-import { ArrowUpRight, ExternalLink, Layers, Smartphone, Gamepad2, Globe } from 'lucide-react';
+import {
+  ArrowUpRight,
+  ExternalLink,
+  Layers,
+  Smartphone,
+  Gamepad2,
+  Globe,
+  Play
+} from 'lucide-react';
 import { SectionHeader } from '../components/SectionHeader';
 import { Card } from '../components/Card';
 import { GithubIcon } from '../components/SocialIcons';
@@ -11,6 +19,16 @@ export const ProjectsSection = () => {
 
   const flagshipProject = projectsData.projects.find((p) => p.featured);
   const secondaryProjects = projectsData.projects.filter((p) => !p.featured);
+
+  const getDomainLabel = (url) => {
+    if (!url) return 'github.com/Aliaaanay';
+    try {
+      const parsed = new URL(url);
+      return `${parsed.host}${parsed.pathname !== '/' ? parsed.pathname : ''}`;
+    } catch {
+      return url;
+    }
+  };
 
   return (
     <section id="projects" className="relative py-12 sm:py-16 scroll-mt-24 overflow-hidden">
@@ -37,55 +55,35 @@ export const ProjectsSection = () => {
           </div>
         </div>
 
-        {/* 1. Flagship Production System: Website Penjualan Aplikasi Premium / Zullstore */}
+        {/* 1. Flagship Production System: BPS System — PT. Bintang Plastik Sempurna */}
         {flagshipProject && (
           <div className="mb-10">
             <Card className="p-6 sm:p-8 lg:p-10 border-[#E8E2D9] hover:border-[#D8B4FE] transition-all duration-300">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-                {/* Left: Browser Mockup Showcase with Real Screenshot */}
+                {/* Left: Clean Full-Bleed Showcase */}
                 <div className="lg:col-span-7 flex flex-col justify-center">
                   <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] font-mono uppercase bg-[#F0FDF4] text-[#16A34A] border border-[#BBF7D0] mb-3 w-fit">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#16A34A] animate-pulse"></span>
                     <span>★ {flagshipProject.badge}</span>
                   </div>
 
-                  {/* Desktop Browser Window Frame */}
-                  <div className="w-full bg-[#1A1625] rounded-2xl overflow-hidden shadow-2xl border border-[#2F2642] group">
-                    {/* Browser Chrome Header */}
-                    <div className="flex items-center justify-between px-3.5 py-2.5 bg-[#14101F] border-b border-[#2F2642]">
-                      <div className="flex items-center gap-1.5">
-                        <span className="w-2.5 h-2.5 rounded-full bg-[#EF4444]"></span>
-                        <span className="w-2.5 h-2.5 rounded-full bg-[#F59E0B]"></span>
-                        <span className="w-2.5 h-2.5 rounded-full bg-[#10B981]"></span>
-                      </div>
-                      <div className="flex items-center gap-1 px-3 py-1 bg-[#1F1930] rounded-md text-[10px] font-mono text-[#C4B5FD] border border-[#372A52] max-w-[280px] sm:max-w-xs truncate">
-                        <Globe className="w-3 h-3 text-[#A855F7] shrink-0" />
-                        <span className="truncate">zullstore-premium-terpercaya-joki.netlify.app</span>
-                      </div>
-                      <div className="flex items-center gap-1 text-[10px] font-mono text-[#10B981]">
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#10B981] animate-ping"></span>
-                        <span className="hidden sm:inline">LIVE</span>
-                      </div>
-                    </div>
-
-                    {/* Screenshot Container with hover effect */}
-                    <div className="relative overflow-hidden bg-[#0D0914] aspect-[16/9]">
-                      <img
-                        src={flagshipProject.image}
-                        alt={flagshipProject.title}
-                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-                        <a
-                          href={flagshipProject.demoUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white text-[#191424] font-mono text-xs font-semibold shadow-lg hover:bg-[#FAF5FF] transition-colors"
-                        >
-                          <span>Kunjungi Website Langsung</span>
-                          <ExternalLink className="w-3.5 h-3.5 text-[#7E42D6]" />
-                        </a>
-                      </div>
+                  <div className="w-full rounded-2xl overflow-hidden shadow-2xl border border-[#2F2642]/20 bg-[#0D0914] relative group aspect-[16/9]">
+                    <img
+                      src={flagshipProject.image}
+                      alt={flagshipProject.title}
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-between p-4 gap-2">
+                      <a
+                        href={flagshipProject.demoUrl || flagshipProject.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white text-[#191424] font-mono text-xs font-semibold shadow-lg hover:bg-[#FAF5FF] transition-colors"
+                      >
+                        <GithubIcon className="w-3.5 h-3.5" />
+                        <span>{flagshipProject.demoUrl ? 'Kunjungi Live Website' : 'Buka Repository GitHub'}</span>
+                        <ExternalLink className="w-3.5 h-3.5 text-[#7E42D6]" />
+                      </a>
                     </div>
                   </div>
                 </div>
@@ -131,24 +129,28 @@ export const ProjectsSection = () => {
                   {/* Action Link Row */}
                   <div className="pt-4 border-t border-[#EDE8E0] flex flex-wrap items-center justify-between gap-3">
                     <div className="flex items-center gap-2">
-                      <a
-                        href={flagshipProject.demoUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#191424] text-white hover:bg-[#281F3B] text-xs font-mono font-medium shadow-xs transition-colors"
-                      >
-                        <span>Buka Live Demo</span>
-                        <ArrowUpRight className="w-3.5 h-3.5 text-[#B58CFF]" />
-                      </a>
-                      <a
-                        href={flagshipProject.githubUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 px-3 py-2 rounded-full bg-white text-[#191424] hover:bg-[#FAF7F2] border border-[#EDE8E0] text-xs font-mono transition-colors"
-                      >
-                        <GithubIcon className="w-3.5 h-3.5" />
-                        <span>Code</span>
-                      </a>
+                      {flagshipProject.demoUrl ? (
+                        <a
+                          href={flagshipProject.demoUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#191424] text-white hover:bg-[#281F3B] text-xs font-mono font-medium shadow-xs transition-colors"
+                        >
+                          <span>Buka Live Demo</span>
+                          <ArrowUpRight className="w-3.5 h-3.5 text-[#B58CFF]" />
+                        </a>
+                      ) : (
+                        <a
+                          href={flagshipProject.githubUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#191424] text-white hover:bg-[#281F3B] text-xs font-mono font-medium shadow-xs transition-colors"
+                        >
+                          <GithubIcon className="w-3.5 h-3.5 text-[#B58CFF]" />
+                          <span>Lihat Source Code</span>
+                          <ArrowUpRight className="w-3.5 h-3.5 text-[#B58CFF]" />
+                        </a>
+                      )}
                     </div>
 
                     <button
@@ -164,8 +166,8 @@ export const ProjectsSection = () => {
           </div>
         )}
 
-        {/* 2. Secondary Projects: 3 Real Student & Engineering Projects */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+        {/* 2. Secondary Projects: Clean 3x2 Responsive Grid (6 Projects) */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           {secondaryProjects.map((project) => (
             <Card
               key={project.id}
@@ -177,27 +179,47 @@ export const ProjectsSection = () => {
                   <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase bg-[#F5F0FF] text-[#7E42D6] border border-[#E9D5FF]">
                     {project.badge}
                   </span>
-                  <span className="text-[10px] font-mono text-[#8E8597] uppercase">
+                  <span className="text-[10px] font-mono text-[#8E8597] uppercase truncate max-w-[130px]">
                     {project.category.split('•')[0]}
                   </span>
                 </div>
 
                 {/* Screenshot Frame according to Project Form Factor */}
                 <div className="mb-4 rounded-xl overflow-hidden border border-[#EDE8E0] bg-[#FAF7F2] shadow-xs relative">
-                  {project.id === 'smartstudent' ? (
+                  {project.presentationShowcase ? (
+                    /* Clean 16:9 Presentation Banner (SocialCare, Portal Praktikum Laravel) */
+                    <div className="relative aspect-[16/9] overflow-hidden bg-[#14101F]">
+                      <img
+                        src={project.image}
+                        alt={project.title}
+                        className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                      />
+                      {project.videoUrl && (
+                        <a
+                          href={project.videoUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#DC2626] text-white text-[10px] font-mono font-semibold shadow-lg hover:bg-[#B91C1C] transition-colors"
+                        >
+                          <Play className="w-3 h-3 fill-white" />
+                          <span>Demo YouTube</span>
+                        </a>
+                      )}
+                    </div>
+                  ) : project.id === 'smartstudent' ? (
                     /* Mobile Frame View */
                     <div className="flex flex-col items-center justify-center p-3 bg-gradient-to-b from-[#F5F0FF] to-[#FAF5FF]">
-                      <div className="w-[180px] sm:w-[200px] rounded-2xl overflow-hidden border-2 border-[#191424] shadow-md bg-white">
-                        <div className="h-4 bg-[#191424] flex items-center justify-center">
-                          <span className="w-10 h-1.5 rounded-full bg-white/20"></span>
+                      <div className="w-[165px] rounded-2xl overflow-hidden border-2 border-[#191424] shadow-md bg-white">
+                        <div className="h-3.5 bg-[#191424] flex items-center justify-center">
+                          <span className="w-9 h-1 rounded-full bg-white/20"></span>
                         </div>
                         <img
                           src={project.image}
                           alt={project.title}
-                          className="w-full h-[240px] sm:h-[260px] object-cover transition-transform duration-300 group-hover:scale-105"
+                          className="w-full h-[185px] object-cover transition-transform duration-300 group-hover:scale-105"
                         />
                       </div>
-                      <div className="mt-2 flex items-center gap-1.5 text-[10px] font-mono text-[#7E42D6]">
+                      <div className="mt-1.5 flex items-center gap-1 text-[10px] font-mono text-[#7E42D6]">
                         <Smartphone className="w-3 h-3" />
                         <span>Android Native App</span>
                       </div>
@@ -216,7 +238,7 @@ export const ProjectsSection = () => {
                           <span className="w-2 h-2 rounded-full bg-[#10B981]"></span>
                         </div>
                       </div>
-                      <div className="h-[220px] sm:h-[240px] overflow-hidden flex items-center justify-center bg-[#4EC0CA]/20">
+                      <div className="h-[195px] overflow-hidden flex items-center justify-center bg-[#4EC0CA]/20">
                         <img
                           src={project.image}
                           alt={project.title}
@@ -225,19 +247,19 @@ export const ProjectsSection = () => {
                       </div>
                     </div>
                   ) : (
-                    /* Web Browser Window Frame (TutoWeb) */
+                    /* Web Browser Window Frame (Zullstore / TutoWeb) */
                     <div className="flex flex-col bg-[#14101F]">
                       <div className="flex items-center justify-between px-3 py-1.5 bg-[#1F1930] border-b border-[#2F2642] text-[10px] font-mono text-[#D8B4FE]">
                         <div className="flex items-center gap-1.5 truncate max-w-[200px]">
                           <Globe className="w-3 h-3 text-[#A855F7] shrink-0" />
-                          <span className="truncate">aliaaanay.github.io/.../login.html</span>
+                          <span className="truncate">{getDomainLabel(project.demoUrl)}</span>
                         </div>
                         <div className="flex items-center gap-1 shrink-0">
                           <span className="w-2 h-2 rounded-full bg-[#EF4444]"></span>
                           <span className="w-2 h-2 rounded-full bg-[#10B981]"></span>
                         </div>
                       </div>
-                      <div className="h-[220px] sm:h-[240px] overflow-hidden bg-white">
+                      <div className="aspect-[16/9] overflow-hidden bg-white">
                         <img
                           src={project.image}
                           alt={project.title}
@@ -271,16 +293,40 @@ export const ProjectsSection = () => {
               </div>
 
               {/* Bottom Action Links */}
-              <div className="pt-3 border-t border-[#EDE8E0] flex items-center justify-between gap-2">
-                <a
-                  href={project.demoUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-xs font-mono font-medium text-[#7E42D6] hover:text-[#9333EA] transition-colors"
-                >
-                  <span>Buka Live / APK</span>
-                  <ExternalLink className="w-3 h-3" />
-                </a>
+              <div className="pt-3 border-t border-[#EDE8E0] flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-3">
+                  {project.videoUrl ? (
+                    <a
+                      href={project.videoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-mono font-semibold text-[#DC2626] hover:text-[#B91C1C] transition-colors"
+                    >
+                      <Play className="w-3 h-3 fill-current" />
+                      <span>Tonton Demo</span>
+                    </a>
+                  ) : project.demoUrl ? (
+                    <a
+                      href={project.demoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-mono font-medium text-[#7E42D6] hover:text-[#9333EA] transition-colors"
+                    >
+                      <span>Buka Live / APK</span>
+                      <ExternalLink className="w-3 h-3" />
+                    </a>
+                  ) : null}
+
+                  <a
+                    href={project.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-xs font-mono text-[#60576B] hover:text-[#191424] transition-colors"
+                  >
+                    <GithubIcon className="w-3 h-3" />
+                    <span>GitHub</span>
+                  </a>
+                </div>
 
                 <button
                   onClick={() => setActiveModalProject(project)}
