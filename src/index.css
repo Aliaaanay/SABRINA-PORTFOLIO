@@ -75,24 +75,28 @@
 
 /* Rich Multi-Era Flowing Watercolor Canvas Background (Full Document Depth) */
 .bg-canvas-pattern {
-  background-color: #FAF7F2;
+  background-color: #F6F0FF;
   background-image:
-    radial-gradient(circle at 50% 50%, rgba(139, 92, 246, 0.085) 1.2px, transparent 1.2px),
-    linear-gradient(to right, rgba(139, 92, 246, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(139, 92, 246, 0.045) 1px, transparent 1px),
+    radial-gradient(circle at 20% 20%, rgba(236, 72, 153, 0.14) 0%, transparent 40%),
+    radial-gradient(circle at 80% 15%, rgba(139, 92, 246, 0.16) 0%, transparent 45%),
+    radial-gradient(circle at 15% 55%, rgba(56, 189, 248, 0.14) 0%, transparent 42%),
+    radial-gradient(circle at 85% 75%, rgba(251, 191, 36, 0.14) 0%, transparent 45%),
+    radial-gradient(circle at 50% 50%, rgba(139, 92, 246, 0.12) 1.4px, transparent 1.4px),
+    linear-gradient(to right, rgba(139, 92, 246, 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(139, 92, 246, 0.065) 1px, transparent 1px),
     linear-gradient(
       180deg,
-      #FFF5FA 0%,
-      #F7F0FF 14%,
-      #EDF8FF 29%,
-      #F2F0FF 45%,
-      #F7EFFC 62%,
-      #F1FAF5 78%,
-      #FFF9EB 91%,
-      #FCEEF7 100%
+      #FCE7F3 0%,
+      #EFE6FF 14%,
+      #E0F2FE 29%,
+      #E6E4FF 45%,
+      #F2E4FF 62%,
+      #E3F7ED 78%,
+      #FEF3C7 91%,
+      #FCE7F3 100%
     );
-  background-size: 28px 28px, 56px 56px, 56px 56px, 100% 100%;
-  background-position: 0 0, 0 0, 0 0, 0 0;
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 28px 28px, 56px 56px, 56px 56px, 100% 100%;
+  background-position: 0 0;
 }
 
 /* Atmospheric Glow Mesh Layers */

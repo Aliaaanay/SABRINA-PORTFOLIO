@@ -74,8 +74,8 @@ export const heroMetrics = [
 
 export const featuredPublication = {
   tag: "PROYEK UNGGULAN TERBARU",
-  title: "BPS System — PT. Bintang Plastik Sempurna",
-  subtitle: "Production, Inventory & Distribution System",
+  title: "SocialCare — Platform Donasi Akuntabel",
+  subtitle: "socialcare.my.id • Video Demo YouTube",
   actionText: "Lihat Proyek",
   actionUrl: "#projects",
 };
@@ -418,10 +418,34 @@ export const projectsData = {
   ],
   projects: [
     {
-      id: "bps-system",
+      id: "socialcare",
       featured: true,
       categoryFilter: "all",
-      badge: "Proyek Unggulan • Enterprise Magang",
+      badge: "Proyek Unggulan • Live Website & Video Demo",
+      category: "TRANSPARENT DONATION PLATFORM • FULL-STACK",
+      title: "SocialCare — Platform Donasi Akuntabel",
+      description: "Platform donasi akuntabel untuk menyalurkan bantuan Pendidikan, Kesehatan, dan Pangan & Sembako secara transparan, dilengkapi pelacakan dana sosial masuk dan sistem audit terbuka.",
+      architectureHighlight: "Menghadirkan transparansi aliran dana masuk real-time, klasifikasi sektor bantuan sosial, dashboard pengelolaan program, serta audit penyaluran dana terbuka.",
+      technologies: ["Full-Stack Web", "Laravel / PHP", "MySQL", "Transparent Audit", "UI/UX"],
+      contribution: "Pengembangan Sistem Donasi, Pelacakan Dana Sosial Masuk, Dashboard Akuntabilitas, Deployment Production & Video Demo Aplikasi.",
+      status: "Live Production",
+      githubUrl: "https://github.com/Aliaaanay/SocialCare",
+      videoUrl: "https://youtu.be/qSPwXIFu1Fg",
+      demoUrl: "https://socialcare.my.id",
+      image: projectSocialCare,
+      aspect: "landscape",
+      presentationShowcase: true,
+      stats: [
+        { label: "Live Site", value: "socialcare.my.id" },
+        { label: "Fokus", value: "Audit Terbuka" },
+        { label: "Demo", value: "YouTube Ready" }
+      ]
+    },
+    {
+      id: "bps-system",
+      featured: false,
+      categoryFilter: "all",
+      badge: "ENTERPRISE MAGANG",
       category: "PT. BINTANG PLASTIK SEMPURNA • FULL-STACK WEB",
       title: "BPS System — Production & Distribution System",
       description: "Satu akses terpadu perusahaan untuk mengelola operasional produksi, distribusi, transaksi bisnis, pengelolaan inventory bahan baku dan barang jadi manufaktur, serta administrasi perusahaan secara terpusat.",
@@ -438,29 +462,6 @@ export const projectsData = {
         { label: "Access Roles", value: "Admin/Supplier/Cust" },
         { label: "Domain", value: "Manufaktur" },
         { label: "Scope", value: "Full-Stack Web" }
-      ]
-    },
-    {
-      id: "socialcare",
-      featured: false,
-      categoryFilter: "all",
-      badge: "FULL-STACK & VIDEO DEMO",
-      category: "TRANSPARENT DONATION PLATFORM",
-      title: "SocialCare — Platform Donasi Akuntabel",
-      description: "Platform donasi akuntabel untuk menyalurkan bantuan Pendidikan, Kesehatan, dan Pangan & Sembako secara transparan, dilengkapi pelacakan dana sosial masuk dan sistem audit terbuka.",
-      architectureHighlight: "Menghadirkan transparansi aliran dana masuk real-time, klasifikasi sektor bantuan sosial, dashboard pengelolaan program, serta audit penyaluran dana terbuka.",
-      technologies: ["Full-Stack Web", "Laravel / PHP", "MySQL", "Transparent Audit", "UI/UX"],
-      contribution: "Pengembangan Sistem Donasi, Pelacakan Dana Sosial Masuk, Dashboard Akuntabilitas, & Video Demo Aplikasi.",
-      status: "Video Demo Ready",
-      githubUrl: "https://github.com/Aliaaanay/SocialCare",
-      videoUrl: "https://youtu.be/qSPwXIFu1Fg",
-      demoUrl: "https://youtu.be/qSPwXIFu1Fg",
-      image: projectSocialCare,
-      aspect: "landscape",
-      presentationShowcase: true,
-      stats: [
-        { label: "Fokus", value: "Audit Terbuka" },
-        { label: "Demo", value: "YouTube Ready" }
       ]
     },
     {

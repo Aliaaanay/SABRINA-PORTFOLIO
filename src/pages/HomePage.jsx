@@ -1,6 +1,7 @@
 import { HeroSection } from '../sections/HeroSection';
 import { AboutSection } from '../sections/AboutSection';
 import { TechStackSection } from '../sections/TechStackSection';
+import { DeveloperConsoleSection } from '../sections/DeveloperConsoleSection';
 import { CertificationsSection } from '../sections/CertificationsSection';
 import { ProjectsSection } from '../sections/ProjectsSection';
 import { ErasTimelineSection } from '../sections/ErasTimelineSection';
@@ -18,16 +19,19 @@ export const HomePage = () => {
       {/* 3. TECH ARSENAL */}
       <TechStackSection />
 
-      {/* 4. CERTIFICATIONS & LICENSES */}
+      {/* 4. INTERACTIVE DEVELOPER CONSOLE */}
+      <DeveloperConsoleSection />
+
+      {/* 5. CERTIFICATIONS & LICENSES */}
       <CertificationsSection />
 
-      {/* 5. PROJECTS */}
+      {/* 6. PROJECTS */}
       <ProjectsSection />
 
-      {/* 6. JOURNEY */}
+      {/* 7. JOURNEY */}
       <ErasTimelineSection />
 
-      {/* 7. CONTACT */}
+      {/* 8. CONTACT */}
       <ContactSection />
     </div>
   );
