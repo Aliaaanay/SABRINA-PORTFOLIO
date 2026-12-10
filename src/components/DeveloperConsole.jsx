@@ -89,12 +89,13 @@ const renderCommandOutput = (rawCmd) => {
 
   if (cmd === 'skills') {
     const groups = [
-      { label: 'Programming ', list: 'PHP, JavaScript, TypeScript, Java, C++, Python', bar: '██████████ 95%' },
+      { label: 'Programming ', list: 'PHP, JavaScript, TypeScript, Java, Kotlin, Dart, C++, Python', bar: '██████████ 95%' },
       { label: 'Frontend    ', list: 'HTML5, CSS3, React.js, Tailwind CSS, Bootstrap', bar: '█████████░ 92%' },
+      { label: 'Mobile Apps ', list: 'Kotlin, Flutter, Dart, Android Studio, Java Android', bar: '█████████░ 88%' },
       { label: 'Backend & DB', list: 'Laravel MVC, RESTful API JSON, MySQL (3NF)', bar: '█████████░ 90%' },
       { label: 'AI & Data   ', list: 'Machine Learning, Google Colab, Jupyter Notebook', bar: '████████░░ 84%' },
       { label: 'Networking  ', list: 'Cisco Packet Tracer, CCNA SRWE, OS Admin', bar: '█████████░ 87%' },
-      { label: 'Tools       ', list: 'Git, GitHub, Visual Studio Code, Antigravity', bar: '█████████░ 92%' },
+      { label: 'Tools       ', list: 'Git, GitHub, Visual Studio Code, Antigravity, Android Studio', bar: '█████████░ 92%' },
     ];
     return (
       <div className="space-y-2 text-xs">

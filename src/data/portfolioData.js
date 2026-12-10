@@ -152,11 +152,12 @@ export const techStackData = {
   title: "Keahlian & Teknologi",
   subtitle: "MIDNIGHTS • TECH STACK & CLEAN ARCHITECTURE",
   description: "Teknologi, framework, dan tools yang saya gunakan dalam merancang antarmuka, membangun arsitektur backend, serta mengelola basis data secara efisien.",
-  actionText: "22 Tech Stacks ↗",
+  actionText: "26 Tech Stacks ↗",
   filterTabs: [
     { id: "all", label: "Semua" },
     { id: "programming", label: "Programming" },
     { id: "frontend", label: "Frontend" },
+    { id: "mobile", label: "Mobile" },
     { id: "backend", label: "Backend" },
     { id: "database", label: "Database" },
     { id: "ai-network", label: "AI & Networking" },
@@ -183,9 +184,33 @@ export const techStackData = {
     },
     {
       name: "Java",
-      categories: ["programming", "backend"],
+      categories: ["programming", "mobile", "backend"],
       tag: "OOP & Mobile",
       detail: "Pengembangan aplikasi Android native & pemrograman berorientasi objek."
+    },
+    {
+      name: "Kotlin",
+      categories: ["programming", "mobile"],
+      tag: "Modern Android",
+      detail: "Bahasa resmi Android modern yang ringkas, null-safe, & ekspresif."
+    },
+    {
+      name: "Dart",
+      categories: ["programming", "mobile"],
+      tag: "Flutter Core",
+      detail: "Bahasa pemrograman client-optimized untuk aplikasi UI lintas platform."
+    },
+    {
+      name: "Flutter",
+      categories: ["mobile", "frontend"],
+      tag: "Cross-Platform SDK",
+      detail: "Framework modern untuk membangun aplikasi mobile Android & iOS cepat."
+    },
+    {
+      name: "Android Studio",
+      categories: ["mobile", "tools"],
+      tag: "Official Mobile IDE",
+      detail: "IDE utama untuk pengembangan, emulator, & rilis APK Android."
     },
     {
       name: "C++",

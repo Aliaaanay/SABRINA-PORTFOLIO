@@ -12,7 +12,8 @@ import {
   ShieldCheck,
   Copy,
   Check,
-  CheckCircle2
+  CheckCircle2,
+  Smartphone
 } from 'lucide-react';
 import { SectionHeader } from '../components/SectionHeader';
 import { Card } from '../components/Card';
@@ -56,6 +57,9 @@ export const TechStackSection = () => {
       ) : (
         <Network className="w-4 h-4 text-[#7E42D6]" />
       );
+    }
+    if (categories.includes('mobile')) {
+      return <Smartphone className="w-4 h-4 text-[#7E42D6]" />;
     }
     if (categories.includes('backend')) {
       return <Server className="w-4 h-4 text-[#7E42D6]" />;
