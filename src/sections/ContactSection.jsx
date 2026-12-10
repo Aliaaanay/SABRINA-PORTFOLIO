@@ -130,7 +130,7 @@ export const ContactSection = () => {
           <h2 className="font-serif font-bold text-3xl sm:text-4xl lg:text-5xl text-[#191424] mb-3">
             {contactData.title}
           </h2>
-          <p className="text-sm sm:text-base text-[#241E2B] font-medium leading-relaxed mb-6 bg-white/75 backdrop-blur-sm px-5 py-2.5 rounded-2xl border border-white/80 shadow-2xs inline-block">
+          <p className="text-sm sm:text-base text-[#241E2B] font-medium leading-relaxed mb-6 bg-white/85 backdrop-blur-sm px-5 py-2.5 rounded-2xl border border-[#FBCFE8] shadow-2xs inline-block">
             {contactData.description}
           </p>
 

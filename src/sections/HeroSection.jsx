@@ -55,7 +55,7 @@ export const HeroSection = () => {
             </div>
 
             {/* Bio paragraph */}
-            <p className="text-sm sm:text-base text-[#2D243B] font-medium leading-relaxed max-w-2xl mb-6 bg-white/55 backdrop-blur-xs rounded-2xl p-3.5 border border-white/70 shadow-2xs">
+            <p className="text-sm sm:text-base text-[#2D243B] font-medium leading-relaxed max-w-2xl mb-6 bg-white/80 backdrop-blur-xs rounded-2xl p-3.5 border border-[#FBCFE8] shadow-2xs">
               {personalInfo.bio}
             </p>
 
