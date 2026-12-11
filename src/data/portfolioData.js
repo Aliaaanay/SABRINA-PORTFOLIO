@@ -29,7 +29,7 @@ export const personalInfo = {
   poeticQuote: '"Curiosity is my framework. Code is my language."',
   role: "Fullstack Developer & Data Analyst",
   badgeRole: "FULLSTACK DEVELOPER & DATA ANALYST",
-  academicPill: "S1 TEKNOLOGI INFORMASI • SEMESTER 7 • UNIVERSITAS PAMULANG",
+  academicPill: "S1 TEKNIK INFORMATIKA • SEMESTER 7 • UNIVERSITAS PAMULANG",
   subTag: "LOVER ERA • DIGITAL PORTFOLIO • 2026",
   bio: "Bagi saya, setiap proyek adalah ruang untuk bereksperimen, memecahkan masalah, dan mengubah ide menjadi sesuatu yang dapat digunakan. Dari baris kode hingga kecerdasan buatan, saya terus mengeksplorasi kemungkinan baru dalam teknologi.",
   visionTitle: "Berpikir dengan Logika. Berkarya dengan Kreativitas.",
@@ -88,7 +88,7 @@ export const academicData = {
   philosophy: {
     title: "Visi & Filosofi: Berpikir dengan Logika, Berkarya dengan Kreativitas",
     greeting: "Halo, saya Sabrina Luna Apsari Faizah.",
-    narrative: "Saya adalah mahasiswa Teknologi Informasi yang memiliki ketertarikan dalam pengembangan web, backend development, mobile application, serta teknologi Artificial Intelligence.",
+    narrative: "Saya adalah mahasiswa Teknik Informatika yang memiliki ketertarikan dalam pengembangan web, backend development, mobile application, serta teknologi Artificial Intelligence.",
     narrativeSecondary: "Saya senang membangun aplikasi yang tidak hanya memiliki tampilan menarik, tetapi juga fungsional, terstruktur, dan mampu memberikan solusi terhadap kebutuhan pengguna.",
     quote: "“Saya percaya bahwa teknologi yang baik bukan hanya tentang bagaimana sebuah aplikasi dibangun, tetapi juga bagaimana teknologi tersebut dapat memberikan manfaat bagi orang lain.”",
     creedHeading: "Kreativitas dalam Desain. Logika dalam Pengembangan. Inovasi dalam Teknologi.",

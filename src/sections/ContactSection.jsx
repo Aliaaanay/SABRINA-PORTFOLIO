@@ -144,14 +144,14 @@ export const ContactSection = () => {
 
         {/* Hero Banner for Contact */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono uppercase bg-[#F5F0FF] text-[#7E42D6] border border-[#E9D5FF] mb-3">
-            <Sparkles className="w-3.5 h-3.5" />
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono uppercase bg-[#F8E8EE]/90 text-[#5B4268] border border-[#DFC5D4] mb-3">
+            <Sparkles className="w-3.5 h-3.5 text-[#9E5D77]" />
             {contactData.pillBadge}
           </span>
-          <h2 className="font-serif font-bold text-3xl sm:text-4xl lg:text-5xl text-[#191424] mb-3">
+          <h2 className="font-serif font-bold text-3xl sm:text-4xl lg:text-5xl text-[#241630] mb-3">
             {contactData.title}
           </h2>
-          <p className="text-sm sm:text-base text-[#241E2B] font-medium leading-relaxed mb-6 bg-white/85 backdrop-blur-sm px-5 py-2.5 rounded-2xl border border-[#FBCFE8] shadow-2xs inline-block">
+          <p className="text-sm sm:text-base text-[#362247] font-medium leading-relaxed mb-6 bg-[#FBF8FA]/85 backdrop-blur-md px-5 py-2.5 rounded-2xl border border-[#DFC5D4] shadow-2xs inline-block">
             {contactData.description}
           </p>
 
@@ -160,25 +160,25 @@ export const ContactSection = () => {
               href={contactData.emailComposeUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#191424] text-white hover:bg-[#281F3B] text-xs sm:text-sm font-medium shadow-md hover:shadow-lg transition-all"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#241630] text-white hover:bg-[#5B4268] text-xs sm:text-sm font-medium shadow-md shadow-[#241630]/15 hover:shadow-lg transition-all"
             >
-              <Mail className="w-4 h-4 text-[#B58CFF]" />
+              <Mail className="w-4 h-4 text-[#DFC5D4]" />
               <span>Kirim Email Langsung</span>
             </a>
             <a
               href={contactData.linkedinUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-[#191424] hover:bg-[#FAF5FF] border border-[#EDE8E0] text-xs sm:text-sm font-medium shadow-2xs hover:border-[#D8B4FE] transition-all"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#FBF8FA]/92 text-[#241630] hover:bg-[#F8E8EE] border border-[#E6D4DF] text-xs sm:text-sm font-medium shadow-2xs hover:border-[#C4849C] transition-all"
             >
-              <LinkedinIcon className="w-4 h-4 text-[#8B5CF6]" />
+              <LinkedinIcon className="w-4 h-4 text-[#5B4268]" />
               <span>Lihat LinkedIn</span>
             </a>
             <a
               href={contactData.cvUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#FAF5FF] text-[#7E42D6] hover:bg-[#8B5CF6] hover:text-white border border-[#DDD6FE] text-xs sm:text-sm font-medium shadow-2xs transition-all"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#EFEAF8] text-[#5B4268] hover:bg-[#5B4268] hover:text-white border border-[#D4C6EA] text-xs sm:text-sm font-medium shadow-2xs transition-all"
             >
               <FileText className="w-4 h-4" />
               <span>{contactData.cvDownloadText}</span>
@@ -186,17 +186,17 @@ export const ContactSection = () => {
           </div>
         </div>
 
-        {/* 4 Interactive Contact Channels Cards (from user's kontak.html) */}
+        {/* 4 Interactive Contact Channels Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-12">
           {/* Card 1: Email Utama */}
-          <Card className="p-6 flex flex-col justify-between border-[#EDE8E0] hover:border-[#D8B4FE]">
+          <Card className="p-6 flex flex-col justify-between border-[#E6D4DF] hover:border-[#C4849C]/70">
             <div>
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 rounded-2xl bg-[#FAF5FF] border border-[#E9D5FF] flex items-center justify-center text-[#7E42D6]">
+                <div className="w-10 h-10 rounded-2xl bg-[#F8E8EE] border border-[#DFC5D4] flex items-center justify-center text-[#9E5D77]">
                   <Mail className="w-5 h-5" />
                 </div>
                 <div>
-                  <h3 className="font-serif font-bold text-base text-[#191424]">
+                  <h3 className="font-serif font-bold text-base text-[#241630]">
                     {contactData.emailTitle}
                   </h3>
                   <span className="text-[10px] font-mono text-[#10B981] font-medium">
@@ -204,7 +204,7 @@ export const ContactSection = () => {
                   </span>
                 </div>
               </div>
-              <p className="text-xs text-[#60576B] leading-relaxed mb-4">
+              <p className="text-xs text-[#5A4963] leading-relaxed mb-4">
                 {contactData.emailDesc}
               </p>
             </div>
@@ -212,7 +212,7 @@ export const ContactSection = () => {
               href={contactData.emailComposeUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-[#7E42D6] hover:text-[#9333EA] group"
+              className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-[#5B4268] hover:text-[#9E5D77] group"
             >
               <span>Kirim Email</span>
               <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -220,22 +220,22 @@ export const ContactSection = () => {
           </Card>
 
           {/* Card 2: Instagram */}
-          <Card className="p-6 flex flex-col justify-between border-[#EDE8E0] hover:border-[#D8B4FE]">
+          <Card className="p-6 flex flex-col justify-between border-[#E6D4DF] hover:border-[#C4849C]/70">
             <div>
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 rounded-2xl bg-[#FAF5FF] border border-[#E9D5FF] flex items-center justify-center text-[#7E42D6]">
+                <div className="w-10 h-10 rounded-2xl bg-[#F8E8EE] border border-[#DFC5D4] flex items-center justify-center text-[#9E5D77]">
                   <InstagramIcon className="w-5 h-5" />
                 </div>
                 <div>
-                  <h3 className="font-serif font-bold text-base text-[#191424]">
+                  <h3 className="font-serif font-bold text-base text-[#241630]">
                     {contactData.instagramTitle}
                   </h3>
-                  <span className="text-[10px] font-mono text-[#7E42D6]">
+                  <span className="text-[10px] font-mono text-[#9E5D77]">
                     {contactData.instagramHandle}
                   </span>
                 </div>
               </div>
-              <p className="text-xs text-[#60576B] leading-relaxed mb-4">
+              <p className="text-xs text-[#5A4963] leading-relaxed mb-4">
                 {contactData.instagramDesc}
               </p>
             </div>
@@ -243,7 +243,7 @@ export const ContactSection = () => {
               href={contactData.instagramUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-[#7E42D6] hover:text-[#9333EA] group"
+              className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-[#5B4268] hover:text-[#9E5D77] group"
             >
               <span>Kunjungi Instagram</span>
               <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -251,14 +251,14 @@ export const ContactSection = () => {
           </Card>
 
           {/* Card 3: Ketersediaan */}
-          <Card className="p-6 flex flex-col justify-between border-[#EDE8E0] hover:border-[#D8B4FE]">
+          <Card className="p-6 flex flex-col justify-between border-[#E6D4DF] hover:border-[#C4849C]/70">
             <div>
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 rounded-2xl bg-[#FAF5FF] border border-[#E9D5FF] flex items-center justify-center text-[#7E42D6]">
+                <div className="w-10 h-10 rounded-2xl bg-[#EFEAF8] border border-[#D4C6EA] flex items-center justify-center text-[#5B4268]">
                   <Clock className="w-5 h-5" />
                 </div>
                 <div>
-                  <h3 className="font-serif font-bold text-base text-[#191424]">
+                  <h3 className="font-serif font-bold text-base text-[#241630]">
                     {contactData.availabilityHeading}
                   </h3>
                   <span className="text-[10px] font-mono text-[#10B981] font-medium">
@@ -266,7 +266,7 @@ export const ContactSection = () => {
                   </span>
                 </div>
               </div>
-              <p className="text-xs text-[#60576B] leading-relaxed mb-4">
+              <p className="text-xs text-[#5A4963] leading-relaxed mb-4">
                 {contactData.availabilityText}
               </p>
             </div>
@@ -274,7 +274,7 @@ export const ContactSection = () => {
               {contactData.availabilityBadges.map((badge, idx) => (
                 <span
                   key={idx}
-                  className="px-2 py-0.5 rounded-full text-[10px] font-mono bg-[#FAF7F2] border border-[#EDE8E0] text-[#7E42D6]"
+                  className="px-2 py-0.5 rounded-full text-[10px] font-mono bg-[#F8E8EE]/55 border border-[#DFC5D4] text-[#5B4268]"
                 >
                   {badge}
                 </span>
@@ -283,22 +283,22 @@ export const ContactSection = () => {
           </Card>
 
           {/* Card 4: LinkedIn & GitHub */}
-          <Card className="p-6 flex flex-col justify-between border-[#EDE8E0] hover:border-[#D8B4FE]">
+          <Card className="p-6 flex flex-col justify-between border-[#E6D4DF] hover:border-[#C4849C]/70">
             <div>
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 rounded-2xl bg-[#FAF5FF] border border-[#E9D5FF] flex items-center justify-center text-[#7E42D6]">
+                <div className="w-10 h-10 rounded-2xl bg-[#EFEAF8] border border-[#D4C6EA] flex items-center justify-center text-[#5B4268]">
                   <LinkedinIcon className="w-5 h-5" />
                 </div>
                 <div>
-                  <h3 className="font-serif font-bold text-base text-[#191424]">
+                  <h3 className="font-serif font-bold text-base text-[#241630]">
                     {contactData.linkedinTitle}
                   </h3>
-                  <span className="text-[10px] font-mono text-[#7E42D6]">
+                  <span className="text-[10px] font-mono text-[#9E5D77]">
                     Professional Network
                   </span>
                 </div>
               </div>
-              <p className="text-xs text-[#60576B] leading-relaxed mb-4">
+              <p className="text-xs text-[#5A4963] leading-relaxed mb-4">
                 {contactData.linkedinDesc}
               </p>
             </div>
@@ -307,7 +307,7 @@ export const ContactSection = () => {
                 href={contactData.linkedinUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-1 text-xs font-mono font-semibold text-[#7E42D6] hover:text-[#9333EA] group"
+                className="inline-flex items-center gap-1 text-xs font-mono font-semibold text-[#5B4268] hover:text-[#9E5D77] group"
               >
                 <span>Profil</span>
                 <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -316,7 +316,7 @@ export const ContactSection = () => {
                 href={contactData.githubUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-1 text-xs font-mono font-semibold text-[#191424] hover:text-[#7E42D6] group"
+                className="inline-flex items-center gap-1 text-xs font-mono font-semibold text-[#241630] hover:text-[#9E5D77] group"
               >
                 <GithubIcon className="w-3.5 h-3.5" />
                 <span>GitHub</span>
@@ -325,31 +325,31 @@ export const ContactSection = () => {
           </Card>
         </div>
 
-        {/* Lokasi & Kolaborasi Section with Google Maps Embed (Exact from Screenshot!) */}
+        {/* Lokasi & Kolaborasi Section with Google Maps Embed */}
         <div className="mb-12">
-          <Card className="p-6 sm:p-8 lg:p-10 border-[#EDE8E0] overflow-hidden">
+          <Card className="p-6 sm:p-8 lg:p-10 border-[#E6D4DF] overflow-hidden">
             <div className="text-center max-w-2xl mx-auto mb-8">
-              <h3 className="font-serif font-bold text-2xl sm:text-3xl text-[#191424] mb-2">
+              <h3 className="font-serif font-bold text-2xl sm:text-3xl text-[#241630] mb-2">
                 {contactData.locationTitle}
               </h3>
-              <p className="text-xs sm:text-sm text-[#60576B] leading-relaxed">
+              <p className="text-xs sm:text-sm text-[#5A4963] leading-relaxed">
                 {contactData.locationDesc}
               </p>
             </div>
 
             {/* Address Banner Pill */}
-            <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 bg-[#FAF7F2] p-4 rounded-2xl border border-[#EDE8E0] mb-5">
+            <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 bg-[#F8E8EE]/45 p-4 rounded-2xl border border-[#E6D4DF] mb-5">
               <div className="flex items-center gap-2.5">
-                <MapPin className="w-4 h-4 text-[#8B5CF6] shrink-0" />
-                <div className="text-xs text-[#191424]">
-                  <strong className="font-semibold text-[#7E42D6]">{contactData.locationOfficeName}</strong> — {contactData.locationAddress}
+                <MapPin className="w-4 h-4 text-[#9E5D77] shrink-0" />
+                <div className="text-xs text-[#241630]">
+                  <strong className="font-semibold text-[#5B4268]">{contactData.locationOfficeName}</strong> — {contactData.locationAddress}
                 </div>
               </div>
               <a
                 href={contactData.mapsDirectLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-white text-[#7E42D6] border border-[#E9D5FF] text-xs font-mono hover:bg-[#FAF5FF] transition-colors shadow-2xs"
+                className="shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-[#FBF8FA] text-[#5B4268] border border-[#D4C6EA] text-xs font-mono hover:bg-[#EFEAF8] transition-colors shadow-2xs"
               >
                 <span>Buka di Maps</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
@@ -357,7 +357,7 @@ export const ContactSection = () => {
             </div>
 
             {/* Embedded Google Maps Iframe */}
-            <div className="w-full h-72 sm:h-96 rounded-2xl overflow-hidden border border-[#EDE8E0] shadow-inner relative group">
+            <div className="w-full h-72 sm:h-96 rounded-2xl overflow-hidden border border-[#E6D4DF] shadow-inner relative group">
               <iframe
                 src={contactData.mapsEmbedSrc}
                 width="100%"
@@ -374,21 +374,21 @@ export const ContactSection = () => {
         </div>
 
         {/* Transmission / Inquiry Form Container */}
-        <Card className="p-6 sm:p-10 lg:p-12 border-[#EDE8E0] shadow-xl shadow-[#B58CFF]/5">
+        <Card className="p-6 sm:p-10 lg:p-12 border-[#E6D4DF] shadow-xl shadow-[#5B4268]/[0.06]">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             {/* Left Prompt Info */}
             <div className="lg:col-span-5 space-y-4">
-              <span className="text-[10px] font-mono uppercase text-[#7E42D6] font-semibold tracking-wider">
+              <span className="text-[10px] font-mono uppercase text-[#9E5D77] font-semibold tracking-wider">
                 TRANSMISSION QUEUE
               </span>
-              <h3 className="font-serif font-bold text-2xl sm:text-3xl text-[#191424]">
+              <h3 className="font-serif font-bold text-2xl sm:text-3xl text-[#241630]">
                 Kirim Pesan atau Pertanyaan Proyek
               </h3>
-              <p className="text-xs sm:text-sm text-[#60576B] leading-relaxed">
+              <p className="text-xs sm:text-sm text-[#5A4963] leading-relaxed">
                 Punya ide aplikasi, kebutuhan antarmuka web, integrasi analitik data, atau tawaran kolaborasi? Tuliskan detail Anda di formulir ini.
               </p>
 
-              <div className="pt-4 border-t border-[#EDE8E0] space-y-2 text-xs text-[#8E8597]">
+              <div className="pt-4 border-t border-[#E6D4DF] space-y-2 text-xs text-[#86728E]">
                 <div className="flex items-center gap-2">
                   <CheckCircle className="w-3.5 h-3.5 text-[#10B981]" />
                   <span>Respon dalam 24 jam kerja</span>
@@ -401,7 +401,7 @@ export const ContactSection = () => {
             </div>
 
             {/* Right Form */}
-            <div className="lg:col-span-7 bg-[#FAF7F2] p-6 sm:p-8 rounded-2xl border border-[#EDE8E0]">
+            <div className="lg:col-span-7 bg-[#F8E8EE]/45 p-6 sm:p-8 rounded-2xl border border-[#E6D4DF]">
               {formStatus.submitted ? (
                 <div className="py-8 text-center space-y-3.5">
                   <div className="w-14 h-14 rounded-full bg-[#F0FDF4] border border-[#BBF7D0] flex items-center justify-center text-[#16A34A] mx-auto shadow-sm">
@@ -410,11 +410,11 @@ export const ContactSection = () => {
                   <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-mono font-medium text-[#16A34A] bg-[#DCFCE7] border border-[#86EFAC]">
                     <span>✓ Terkirim ke: apsarifaizah@gmail.com</span>
                   </div>
-                  <h4 className="font-serif font-bold text-xl sm:text-2xl text-[#191424]">
+                  <h4 className="font-serif font-bold text-xl sm:text-2xl text-[#241630]">
                     Pesan Berhasil Terkirim!
                   </h4>
-                  <p className="text-xs sm:text-sm text-[#60576B] max-w-md mx-auto leading-relaxed">
-                    Terima kasih telah menghubungi Sabrina Luna. Pesan Anda telah diteruskan langsung ke kotak masuk email resmi (<span className="font-semibold text-[#191424]">apsarifaizah@gmail.com</span>) dan akan segera direspons dalam kurun waktu 1x24 jam.
+                  <p className="text-xs sm:text-sm text-[#5A4963] max-w-md mx-auto leading-relaxed">
+                    Terima kasih telah menghubungi Sabrina Luna. Pesan Anda telah diteruskan langsung ke kotak masuk email resmi (<span className="font-semibold text-[#241630]">apsarifaizah@gmail.com</span>) dan akan segera direspons dalam kurun waktu 1x24 jam.
                   </p>
 
                   <div className="flex flex-wrap items-center justify-center gap-2.5 pt-2">
@@ -422,14 +422,14 @@ export const ContactSection = () => {
                       href={contactData.emailComposeUrl}
                       target="_blank"
                       rel="noreferrer"
-                      className="px-4 py-2 rounded-full bg-[#191424] text-white text-xs font-mono hover:bg-[#281F3B] transition-colors inline-flex items-center gap-1.5 shadow-xs"
+                      className="px-4 py-2 rounded-full bg-[#241630] text-white text-xs font-mono hover:bg-[#5B4268] transition-colors inline-flex items-center gap-1.5 shadow-xs"
                     >
-                      <Mail className="w-3.5 h-3.5 text-[#B58CFF]" />
+                      <Mail className="w-3.5 h-3.5 text-[#DFC5D4]" />
                       <span>Buka Gmail Langsung</span>
                     </a>
                     <button
                       onClick={() => setFormStatus({ submitted: false, loading: false, error: null })}
-                      className="px-4 py-2 rounded-full bg-white border border-[#EDE8E0] text-[#191424] text-xs font-mono hover:bg-[#FAF7F2] transition-colors cursor-pointer"
+                      className="px-4 py-2 rounded-full bg-[#FBF8FA] border border-[#E6D4DF] text-[#241630] text-xs font-mono hover:bg-[#F8E8EE] transition-colors cursor-pointer"
                     >
                       Kirim Pesan Lain
                     </button>
@@ -439,7 +439,7 @@ export const ContactSection = () => {
                 <form onSubmit={handleSubmit} className="space-y-4">
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-[11px] font-mono uppercase text-[#60576B] mb-1">
+                      <label className="block text-[11px] font-mono uppercase text-[#5A4963] mb-1">
                         Nama Anda <span className="text-[#EF4444]">*</span>
                       </label>
                       <input
@@ -449,12 +449,12 @@ export const ContactSection = () => {
                         onChange={handleChange}
                         placeholder="Contoh: Alex Pratama"
                         required
-                        className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#EDE8E0] text-xs sm:text-sm text-[#191424] placeholder-[#A39CAE] focus:outline-hidden focus:border-[#8B5CF6] transition-all"
+                        className="w-full px-3.5 py-2.5 rounded-xl bg-[#FBF8FA] border border-[#E6D4DF] text-xs sm:text-sm text-[#241630] placeholder-[#9D89A3] focus:outline-hidden focus:border-[#9E5D77] transition-all"
                       />
                     </div>
 
                     <div>
-                      <label className="block text-[11px] font-mono uppercase text-[#60576B] mb-1">
+                      <label className="block text-[11px] font-mono uppercase text-[#5A4963] mb-1">
                         Alamat Email <span className="text-[#EF4444]">*</span>
                       </label>
                       <input
@@ -464,17 +464,17 @@ export const ContactSection = () => {
                         onChange={handleChange}
                         placeholder="Contoh: alex@perusahaan.com"
                         required
-                        className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#EDE8E0] text-xs sm:text-sm text-[#191424] placeholder-[#A39CAE] focus:outline-hidden focus:border-[#8B5CF6] transition-all"
+                        className="w-full px-3.5 py-2.5 rounded-xl bg-[#FBF8FA] border border-[#E6D4DF] text-xs sm:text-sm text-[#241630] placeholder-[#9D89A3] focus:outline-hidden focus:border-[#9E5D77] transition-all"
                       />
                     </div>
                   </div>
 
                   <div>
                     <div className="flex items-center justify-between mb-1.5">
-                      <label className="block text-[11px] font-mono uppercase text-[#60576B]">
+                      <label className="block text-[11px] font-mono uppercase text-[#5A4963]">
                         Subjek / Topik Kolaborasi
                       </label>
-                      <span className="text-[10px] font-mono text-[#7E42D6]">
+                      <span className="text-[10px] font-mono text-[#9E5D77]">
                         Pilihan Topik Cepat (Opsional)
                       </span>
                     </div>
@@ -495,8 +495,8 @@ export const ContactSection = () => {
                             }
                             className={`px-2.5 py-1 rounded-full text-[11px] font-mono transition-all cursor-pointer border ${
                               isSelected
-                                ? 'bg-[#191424] text-white border-[#191424] shadow-2xs'
-                                : 'bg-white text-[#60576B] border-[#EDE8E0] hover:border-[#8B5CF6] hover:text-[#7E42D6]'
+                                ? 'bg-[#241630] text-white border-[#241630] shadow-2xs'
+                                : 'bg-[#FBF8FA] text-[#5A4963] border-[#E6D4DF] hover:border-[#C4849C] hover:text-[#5B4268]'
                             }`}
                           >
                             {topic}
@@ -511,12 +511,12 @@ export const ContactSection = () => {
                       value={formData.subject}
                       onChange={handleChange}
                       placeholder="Pilih topik di atas atau ketik topik khusus Anda..."
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#EDE8E0] text-xs sm:text-sm text-[#191424] placeholder-[#A39CAE] focus:outline-hidden focus:border-[#8B5CF6] transition-all"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#FBF8FA] border border-[#E6D4DF] text-xs sm:text-sm text-[#241630] placeholder-[#9D89A3] focus:outline-hidden focus:border-[#9E5D77] transition-all"
                     />
                   </div>
 
                   <div>
-                    <label className="block text-[11px] font-mono uppercase text-[#60576B] mb-1">
+                    <label className="block text-[11px] font-mono uppercase text-[#5A4963] mb-1">
                       Pesan Anda <span className="text-[#EF4444]">*</span>
                     </label>
                     <textarea
@@ -526,7 +526,7 @@ export const ContactSection = () => {
                       onChange={handleChange}
                       placeholder="Ceritakan gambaran proyek, kebutuhan teknis, atau pertanyaan Anda..."
                       required
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#EDE8E0] text-xs sm:text-sm text-[#191424] placeholder-[#A39CAE] focus:outline-hidden focus:border-[#8B5CF6] transition-all resize-none"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#FBF8FA] border border-[#E6D4DF] text-xs sm:text-sm text-[#241630] placeholder-[#9D89A3] focus:outline-hidden focus:border-[#9E5D77] transition-all resize-none"
                     ></textarea>
                   </div>
 
@@ -537,17 +537,17 @@ export const ContactSection = () => {
                   )}
 
                   <div className="pt-2 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-                    <span className="text-[10px] font-mono text-[#8E8597]">
+                    <span className="text-[10px] font-mono text-[#86728E]">
                       *Respon maksimal dalam 24 jam
                     </span>
 
                     <button
                       type="submit"
                       disabled={formStatus.loading}
-                      className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#191424] text-white hover:bg-[#281F3B] text-xs font-mono uppercase tracking-wider transition-all duration-200 cursor-pointer disabled:opacity-60"
+                      className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#241630] text-white hover:bg-[#5B4268] text-xs font-mono uppercase tracking-wider transition-all duration-200 cursor-pointer disabled:opacity-60"
                     >
                       <span>{formStatus.loading ? 'Mengirim...' : 'Kirim Pesan'}</span>
-                      <ArrowUpRight className="w-3.5 h-3.5 text-[#B58CFF]" />
+                      <ArrowUpRight className="w-3.5 h-3.5 text-[#DFC5D4]" />
                     </button>
                   </div>
                 </form>

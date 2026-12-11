@@ -21,24 +21,24 @@ export const DeveloperConsoleSection = () => {
         <div className="max-w-5xl mx-auto">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-5">
             <div>
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-mono uppercase bg-[#161021] text-[#F472B6] border border-[#3B2A5A] mb-2">
-                <Terminal className="w-3.5 h-3.5 text-[#A855F7]" />
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-mono uppercase bg-[#241630] text-[#F2D7E3] border border-[#5B4268]/70 mb-2">
+                <Terminal className="w-3.5 h-3.5 text-[#C4849C]" />
                 <span>Interactive Explorer Mode</span>
               </div>
-              <h2 className="font-serif font-bold text-2xl sm:text-3xl text-[#191424]">
+              <h2 className="font-serif font-bold text-2xl sm:text-3xl text-[#241630]">
                 Eksplorasi Portofolio Lewat Developer Console
               </h2>
-              <p className="text-xs sm:text-sm text-[#241E2B] font-medium mt-1.5 bg-white/85 backdrop-blur-sm px-4 py-2 rounded-xl border border-[#FBCFE8] shadow-2xs inline-block">
-                Klik chip perintah (seperti <code className="font-mono text-[#9D174D] font-semibold">cat socialcare</code>, <code className="font-mono text-[#9D174D] font-semibold">projects</code>, <code className="font-mono text-[#9D174D] font-semibold">certs</code>, <code className="font-mono text-[#9D174D] font-semibold">cv</code>) atau ketik langsung perintah CLI.
+              <p className="text-xs sm:text-sm text-[#362247] font-medium mt-1.5 bg-[#FBF8FA]/85 backdrop-blur-md px-4 py-2 rounded-xl border border-[#DFC5D4] shadow-2xs inline-block">
+                Klik chip perintah (seperti <code className="font-mono text-[#9E5D77] font-semibold">cat socialcare</code>, <code className="font-mono text-[#9E5D77] font-semibold">projects</code>, <code className="font-mono text-[#9E5D77] font-semibold">certs</code>, <code className="font-mono text-[#9E5D77] font-semibold">cv</code>) atau ketik langsung perintah CLI.
               </p>
             </div>
 
             <button
               type="button"
               onClick={() => setModalOpen(true)}
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white text-[#191424] hover:bg-[#FAF5FF] border border-[#EDE8E0] hover:border-[#8B5CF6] text-xs font-mono font-semibold shadow-2xs transition-colors shrink-0 cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#FBF8FA]/92 text-[#241630] hover:bg-[#F8E8EE] border border-[#E6D4DF] hover:border-[#C4849C] text-xs font-mono font-semibold shadow-2xs transition-colors shrink-0 cursor-pointer"
             >
-              <Maximize2 className="w-3.5 h-3.5 text-[#7E42D6]" />
+              <Maximize2 className="w-3.5 h-3.5 text-[#9E5D77]" />
               <span>Buka Mode Popup</span>
             </button>
           </div>

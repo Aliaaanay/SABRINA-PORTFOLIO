@@ -7,11 +7,11 @@ export const Card = ({
 }) => {
   return (
     <div
-      className={`relative bg-white/90 backdrop-blur-md rounded-2xl sm:rounded-3xl border border-[#EDE8E0] p-6 sm:p-8 transition-all duration-300 ${
+      className={`relative bg-[#FBF8FA]/84 backdrop-blur-md rounded-2xl sm:rounded-3xl border border-[#E6D4DF]/80 p-6 sm:p-8 shadow-sm shadow-[#5B4268]/[0.03] transition-all duration-300 ${
         hoverEffect
-          ? 'hover:border-[#D8B4FE] hover:shadow-xl hover:shadow-[#B58CFF]/5 hover:-translate-y-0.5'
+          ? 'hover:border-[#C4849C]/55 hover:shadow-xl hover:shadow-[#5B4268]/[0.07] hover:-translate-y-0.5'
           : ''
-      } ${glow ? 'shadow-lg shadow-[#B58CFF]/10' : ''} ${className}`}
+      } ${glow ? 'shadow-lg shadow-[#9A86BA]/12' : ''} ${className}`}
       {...props}
     >
       {children}

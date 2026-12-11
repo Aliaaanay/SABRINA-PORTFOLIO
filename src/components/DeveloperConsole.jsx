@@ -416,24 +416,24 @@ export const DeveloperConsole = ({ isModal = false, onClose }) => {
 
   return (
     <div
-      className="w-full rounded-2xl overflow-hidden bg-[#0E0A14] border border-[#2D2244] shadow-2xl shadow-black/40 text-[#E4E4E7] font-mono flex flex-col"
+      className="w-full rounded-2xl overflow-hidden bg-[#180E22] border border-[#472F5B] shadow-2xl shadow-[#241630]/35 text-[#F2ECF8] font-mono flex flex-col"
       onClick={() => inputRef.current?.focus()}
     >
       {/* Top Terminal Title Bar */}
-      <div className="flex items-center justify-between px-4 py-2.5 bg-[#161021] border-b border-[#261D38] select-none">
+      <div className="flex items-center justify-between px-4 py-2.5 bg-[#241630] border-b border-[#3D274D] select-none">
         <div className="flex items-center gap-3">
           <div className="flex items-center gap-1.5">
             <span className="w-3 h-3 rounded-full bg-[#EF4444]"></span>
             <span className="w-3 h-3 rounded-full bg-[#F59E0B]"></span>
             <span className="w-3 h-3 rounded-full bg-[#10B981]"></span>
           </div>
-          <span className="text-[11px] sm:text-xs text-[#E4E4E7] flex items-center gap-1.5">
-            <span className="text-[#F472B6]">&gt;_</span>
+          <span className="text-[11px] sm:text-xs text-[#F2ECF8] flex items-center gap-1.5">
+            <span className="text-[#DFB6C6]">&gt;_</span>
             <span>sabrina@luna-dev:~ (bash)</span>
           </span>
         </div>
 
-        <div className="flex items-center gap-3 text-[10px] text-[#8E8597]">
+        <div className="flex items-center gap-3 text-[10px] text-[#B8A5BD]">
           <span className="hidden sm:inline">TTY1 // 80x24</span>
           {onClose && (
             <button
@@ -441,7 +441,7 @@ export const DeveloperConsole = ({ isModal = false, onClose }) => {
                 e.stopPropagation();
                 onClose();
               }}
-              className="p-1 rounded hover:bg-white/10 text-[#A1A1AA] hover:text-white transition-colors cursor-pointer"
+              className="p-1 rounded hover:bg-white/10 text-[#D4C6EA] hover:text-white transition-colors cursor-pointer"
               aria-label="Close Console"
             >
               <X className="w-4 h-4" />
@@ -451,8 +451,8 @@ export const DeveloperConsole = ({ isModal = false, onClose }) => {
       </div>
 
       {/* CHIPS Bar */}
-      <div className="px-4 py-2 bg-[#120D1B] border-b border-[#221933] flex items-center gap-1.5 overflow-x-auto">
-        <span className="text-[10px] text-[#71717A] uppercase mr-1 shrink-0">CHIPS:</span>
+      <div className="px-4 py-2 bg-[#1D1228] border-b border-[#342146] flex items-center gap-1.5 overflow-x-auto">
+        <span className="text-[10px] text-[#B8A5BD] uppercase mr-1 shrink-0">CHIPS:</span>
         {COMMAND_LIST.map((chip) => (
           <button
             key={chip.cmd}
@@ -461,7 +461,7 @@ export const DeveloperConsole = ({ isModal = false, onClose }) => {
               e.stopPropagation();
               executeCommand(chip.cmd);
             }}
-            className="px-2.5 py-0.5 rounded bg-[#1C142B] hover:bg-[#8B5CF6] text-[10px] text-[#D4D4D8] hover:text-white border border-[#2F2347] transition-colors shrink-0 cursor-pointer"
+            className="px-2.5 py-0.5 rounded bg-[#2B1B3A] hover:bg-[#9E5D77] text-[10px] text-[#E4DCF4] hover:text-white border border-[#4B3161] transition-colors shrink-0 cursor-pointer"
           >
             {chip.label}
           </button>
@@ -477,17 +477,17 @@ export const DeveloperConsole = ({ isModal = false, onClose }) => {
       >
         {/* Pixel Block ASCII Banner */}
         <div className="space-y-2 select-none">
-          <pre className="hidden md:block text-[9px] lg:text-[10.5px] leading-[1.15] text-[#FB7185] font-bold overflow-x-auto">
+          <pre className="hidden md:block text-[9px] lg:text-[10.5px] leading-[1.15] text-[#DFB6C6] font-bold overflow-x-auto">
             {ASCII_BANNER.join('\n')}
           </pre>
-          <pre className="md:hidden text-[7px] sm:text-[8.5px] leading-[1.15] text-[#FB7185] font-bold overflow-x-auto">
+          <pre className="md:hidden text-[7px] sm:text-[8.5px] leading-[1.15] text-[#DFB6C6] font-bold overflow-x-auto">
             {MINI_ASCII_BANNER.join('\n')}
           </pre>
           <div className="text-[11px] sm:text-xs space-y-0.5 pt-1">
-            <div className="text-[#FCA5A5]">
+            <div className="text-[#F2D7E3]">
               Interactive Developer Console v2.6 (sabrina-eras-code)
             </div>
-            <div className="text-[#9E94B2]">
+            <div className="text-[#B8A5BD]">
               Sabrina Luna Apsari Faizah — Full-Stack Web Developer &amp; Data Analyst
             </div>
           </div>
@@ -527,7 +527,7 @@ export const DeveloperConsole = ({ isModal = false, onClose }) => {
           <button
             type="button"
             onClick={() => executeCommand(inputValue)}
-            className="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-[#271D3B] hover:bg-[#8B5CF6] text-[10px] text-[#E4E4E7] hover:text-white transition-colors cursor-pointer shrink-0"
+            className="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-[#321F44] hover:bg-[#9E5D77] text-[10px] text-[#F2ECF8] hover:text-white transition-colors cursor-pointer shrink-0"
           >
             <CornerDownLeft className="w-3 h-3" />
             <span>Run</span>
@@ -536,16 +536,16 @@ export const DeveloperConsole = ({ isModal = false, onClose }) => {
       </div>
 
       {/* Bottom Terminal Status Bar */}
-      <div className="px-4 py-2 bg-[#120D1B] border-t border-[#221933] flex items-center justify-between text-[10px] text-[#71717A] select-none">
+      <div className="px-4 py-2 bg-[#1D1228] border-t border-[#342146] flex items-center justify-between text-[10px] text-[#B8A5BD] select-none">
         <div className="flex items-center gap-3">
           <span>
-            <kbd className="px-1.5 py-0.5 rounded bg-[#1E162E] text-[#D4D4D8] border border-[#2E2344]">TAB</kbd> Auto-complete
+            <kbd className="px-1.5 py-0.5 rounded bg-[#2B1B3A] text-[#E4DCF4] border border-[#4B3161]">TAB</kbd> Auto-complete
           </span>
           <span className="hidden sm:inline">
-            <kbd className="px-1.5 py-0.5 rounded bg-[#1E162E] text-[#D4D4D8] border border-[#2E2344]">↑↓</kbd> History
+            <kbd className="px-1.5 py-0.5 rounded bg-[#2B1B3A] text-[#E4DCF4] border border-[#4B3161]">↑↓</kbd> History
           </span>
           <span>
-            <kbd className="px-1.5 py-0.5 rounded bg-[#1E162E] text-[#D4D4D8] border border-[#2E2344]">↵</kbd> Run
+            <kbd className="px-1.5 py-0.5 rounded bg-[#2B1B3A] text-[#E4DCF4] border border-[#4B3161]">↵</kbd> Run
           </span>
         </div>
         <div className="flex items-center gap-1.5 text-[#10B981]">
@@ -563,7 +563,7 @@ export const DeveloperConsoleModal = ({ isOpen, onClose }) => {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/75 backdrop-blur-md animate-in fade-in duration-200"
+      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-[#241630]/75 backdrop-blur-md animate-in fade-in duration-200"
       onClick={onClose}
     >
       <div
@@ -581,9 +581,9 @@ export const ConsoleTriggerButton = ({ onClick, className = '' }) => (
   <button
     type="button"
     onClick={onClick}
-    className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#161021] text-[#F472B6] hover:bg-[#241B35] border border-[#3B2A5A] text-xs font-mono font-medium shadow-xs transition-all cursor-pointer ${className}`}
+    className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#241630] text-[#F2D7E3] hover:bg-[#362247] border border-[#5B4268]/70 text-xs font-mono font-medium shadow-xs transition-all cursor-pointer ${className}`}
   >
-    <Terminal className="w-3.5 h-3.5 text-[#A855F7]" />
+    <Terminal className="w-3.5 h-3.5 text-[#C4849C]" />
     <span>Console &gt;_</span>
   </button>
 );

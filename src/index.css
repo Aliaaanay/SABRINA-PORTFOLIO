@@ -5,6 +5,16 @@
     --font-serif: 'Playfair Display', Georgia, Cambria, 'Times New Roman', Times, serif;
     --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    /* Ethereal Lover — Romantic Mystery Color System */
+    --color-pearl-white: #FBF8FA;
+    --color-powder-pink: #F8E8EE;
+    --color-blush-pink: #F2D7E3;
+    --color-dusty-rose: #C4849C;
+    --color-rose-ink: #9E5D77;
+    --color-soft-lavender: #E4DCF4;
+    --color-muted-plum: #5B4268;
+    --color-midnight-purple: #241630;
   }
 
   html {
@@ -13,8 +23,8 @@
   }
 
   body {
-    background-color: #FAF7F2;
-    color: #241E2B;
+    background-color: #FBF8FA;
+    color: #241630;
     overflow-x: hidden;
   }
 }
@@ -34,28 +44,28 @@
 
 /* Editorial styling details */
 .bg-canvas {
-  background-color: #FAF7F2;
+  background-color: #FBF8FA;
 }
 
 .bg-canvas-card {
-  background-color: #FFFFFF;
+  background-color: #FCF9FB;
 }
 
 .border-canvas {
-  border-color: #EDE8E0;
+  border-color: #EBDCE6;
 }
 
 .border-lavender-subtle {
-  border-color: rgba(181, 140, 255, 0.25);
+  border-color: rgba(196, 132, 156, 0.25);
 }
 
-/* Subtle glow effects */
+/* Subtle moonlight glow effects */
 .glow-lavender {
-  box-shadow: 0 0 40px -10px rgba(181, 140, 255, 0.35);
+  box-shadow: 0 0 42px -12px rgba(91, 66, 104, 0.18);
 }
 
 .glow-subtle {
-  box-shadow: 0 4px 30px -4px rgba(36, 30, 43, 0.06);
+  box-shadow: 0 6px 32px -6px rgba(36, 22, 48, 0.05);
 }
 
 /* Custom scrollbar */
@@ -63,40 +73,47 @@
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #FAF5FF;
+  background: #FBF8FA;
 }
 ::-webkit-scrollbar-thumb {
-  background: #C4B5FD;
+  background: #D8C2D1;
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #8B5CF6;
+  background: #9E5D77;
 }
 
-/* Luxury Editorial The Eras Silk Pearl & Watercolor Canvas */
+/* ETHEREAL LOVER — ROMANTIC MYSTERY: Unified Silk Canvas From Top To Footer */
 .bg-canvas-pattern {
-  background-color: #FAF6F3;
+  background-color: #FBF8FA;
   background-image:
-    radial-gradient(circle at 12% 10%, rgba(236, 72, 153, 0.11) 0%, transparent 38%),
-    radial-gradient(circle at 88% 16%, rgba(168, 85, 247, 0.09) 0%, transparent 40%),
-    radial-gradient(circle at 18% 44%, rgba(14, 165, 233, 0.08) 0%, transparent 42%),
-    radial-gradient(circle at 84% 64%, rgba(244, 114, 182, 0.10) 0%, transparent 42%),
-    radial-gradient(circle at 22% 88%, rgba(245, 158, 11, 0.09) 0%, transparent 42%),
-    radial-gradient(circle at 50% 50%, rgba(157, 23, 77, 0.075) 1.2px, transparent 1.2px),
-    linear-gradient(to right, rgba(168, 85, 247, 0.032) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(236, 72, 153, 0.032) 1px, transparent 1px),
+    /* Subtle Moonlight Halo Top Right */
+    radial-gradient(ellipse 52% 38% at 82% 8%, rgba(255, 255, 255, 0.85) 0%, rgba(228, 220, 244, 0.38) 48%, transparent 78%),
+    /* Ethereal Blush Breath Top Left */
+    radial-gradient(ellipse 48% 36% at 14% 16%, rgba(242, 215, 227, 0.55) 0%, transparent 72%),
+    /* Faint Midnight Mystery Shadow Edge */
+    radial-gradient(ellipse 46% 34% at 88% 42%, rgba(91, 66, 104, 0.065) 0%, transparent 74%),
+    /* Soft Lavender Silk Glow Lower Mid */
+    radial-gradient(ellipse 52% 38% at 16% 64%, rgba(228, 220, 244, 0.48) 0%, transparent 76%),
+    /* Warm Dusty Rose Whisper Near Contact / Footer */
+    radial-gradient(ellipse 56% 40% at 78% 88%, rgba(242, 215, 227, 0.52) 0%, rgba(36, 22, 48, 0.04) 70%, transparent 100%),
+    /* Ultra-fine Celestial Silk Linen Grid */
+    radial-gradient(circle at 50% 50%, rgba(91, 66, 104, 0.045) 1px, transparent 1px),
+    linear-gradient(to right, rgba(196, 132, 156, 0.028) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(91, 66, 104, 0.025) 1px, transparent 1px),
+    /* Continuous Seamless Pearl -> Powder Pink -> Soft Lavender -> Moonlight Flow */
     linear-gradient(
       180deg,
-      #FDF4F7 0%,
-      #FAF5FA 14%,
-      #F3F7FC 29%,
-      #F6F3FB 46%,
-      #FCF4F7 62%,
-      #F4F9F6 78%,
-      #FDF6EE 91%,
-      #FBF2F6 100%
+      #FBF8FA 0%,
+      #F9EEF3 14%,
+      #F3ECF8 29%,
+      #F8EFF4 46%,
+      #F1EBF6 62%,
+      #F7ECF2 78%,
+      #F4EEF7 91%,
+      #FBF6F9 100%
     );
-  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 28px 28px, 56px 56px, 56px 56px, 100% 100%;
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 34px 34px, 68px 68px, 68px 68px, 100% 100%;
   background-position: 0 0;
 }
 
@@ -109,58 +126,55 @@
   overflow: hidden;
 }
 
-/* Crisp, Clearly Visible Editorial Era Watermark Typography */
+/* Refined Engraved Editorial Era Watermark Typography */
 .watermark-era {
   font-family: var(--font-serif);
-  font-weight: 900;
-  letter-spacing: -0.04em;
+  font-weight: 800;
+  letter-spacing: -0.03em;
   user-select: none;
   pointer-events: none;
-  color: rgba(157, 23, 77, 0.085);
-  -webkit-text-stroke: 1.5px rgba(126, 34, 206, 0.18);
+  color: rgba(91, 66, 104, 0.055);
+  -webkit-text-stroke: 1.15px rgba(158, 93, 119, 0.20);
   line-height: 0.9;
 }
 
-/* Twinkle Star Keyframes */
+/* Delicate Twinkle Star Keyframes */
 @keyframes twinkleStar {
   0%, 100% {
-    opacity: 0.35;
-    transform: scale(0.85) translateY(0px) rotate(0deg);
+    opacity: 0.16;
+    transform: scale(0.85) rotate(0deg);
   }
   50% {
-    opacity: 1;
-    transform: scale(1.25) translateY(-6px) rotate(12deg);
+    opacity: 0.62;
+    transform: scale(1.12) rotate(8deg);
   }
 }
 
 .animate-twinkle {
-  animation: twinkleStar 3.8s ease-in-out infinite;
+  animation: twinkleStar var(--twinkle-speed, 5.5s) ease-in-out infinite;
 }
 
-/* Soft Floating Bokeh / Petals / Music Notes */
+/* Serene Ethereal Hover Drift */
 @keyframes floatDream {
   0%, 100% {
-    transform: translate3d(0, 0, 0) rotate(0deg);
+    transform: translate3d(0, 0, 0) rotate(-3deg);
   }
-  33% {
-    transform: translate3d(12px, -18px, 0) rotate(6deg);
-  }
-  66% {
-    transform: translate3d(-10px, -9px, 0) rotate(-5deg);
+  50% {
+    transform: translate3d(10px, -16px, 0) rotate(4deg);
   }
 }
 
 .animate-float-dream {
-  animation: floatDream 8s ease-in-out infinite;
+  animation: floatDream var(--float-speed, 14s) ease-in-out infinite;
 }
 
-/* Realistic Butterfly Wing Flapping Keyframes */
+/* Organic Graceful Butterfly Wing Flaps (Calm & Sophisticated) */
 @keyframes butterflyWingLeft {
   0%, 100% {
     transform: scaleX(1) skewY(0deg);
   }
   50% {
-    transform: scaleX(0.28) skewY(-8deg);
+    transform: scaleX(0.32) skewY(-6deg);
   }
 }
 
@@ -169,98 +183,119 @@
     transform: scaleX(1) skewY(0deg);
   }
   50% {
-    transform: scaleX(0.28) skewY(8deg);
+    transform: scaleX(0.32) skewY(6deg);
   }
 }
 
 .butterfly-wing-left {
   transform-box: fill-box;
   transform-origin: right center;
-  animation: butterflyWingLeft var(--flap-speed, 0.48s) ease-in-out infinite;
+  animation: butterflyWingLeft var(--flap-speed, 0.82s) cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
 }
 
 .butterfly-wing-right {
   transform-box: fill-box;
   transform-origin: left center;
-  animation: butterflyWingRight var(--flap-speed, 0.48s) ease-in-out infinite;
+  animation: butterflyWingRight var(--flap-speed, 0.82s) cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
 }
 
-/* Continuous Diagonal Butterfly Flight Across Screen (Left-to-Right) */
+/* Slow Organic Butterfly Drift Left-to-Right */
 @keyframes flyAcrossLTR {
   0% {
-    transform: translate3d(-12vw, 18vh, 0) rotate(16deg) scale(0.9);
+    transform: translate3d(-10vw, 14vh, 0) rotate(11deg) scale(0.92);
     opacity: 0;
   }
-  8% {
-    opacity: 0.92;
+  12% {
+    opacity: var(--bf-opacity, 0.44);
   }
-  25% {
-    transform: translate3d(20vw, 4vh, 0) rotate(8deg) scale(1);
+  35% {
+    transform: translate3d(26vw, 3vh, 0) rotate(5deg) scale(1);
   }
-  50% {
-    transform: translate3d(52vw, 15vh, 0) rotate(22deg) scale(1.06);
+  65% {
+    transform: translate3d(68vw, 11vh, 0) rotate(13deg) scale(0.96);
+    opacity: var(--bf-opacity, 0.44);
   }
-  75% {
-    transform: translate3d(84vw, -4vh, 0) rotate(10deg) scale(0.95);
-    opacity: 0.92;
-  }
-  95% {
-    opacity: 0.85;
+  90% {
+    opacity: 0.25;
   }
   100% {
-    transform: translate3d(112vw, -18vh, 0) rotate(18deg) scale(0.9);
+    transform: translate3d(108vw, -8vh, 0) rotate(9deg) scale(0.9);
     opacity: 0;
   }
 }
 
-/* Continuous Butterfly Flight Right-to-Left */
+/* Slow Organic Butterfly Drift Right-to-Left */
 @keyframes flyAcrossRTL {
   0% {
-    transform: translate3d(110vw, -8vh, 0) rotate(-16deg) scaleX(-1) scale(0.9);
+    transform: translate3d(108vw, -4vh, 0) rotate(-11deg) scaleX(-1) scale(0.92);
     opacity: 0;
   }
-  8% {
-    opacity: 0.88;
+  12% {
+    opacity: var(--bf-opacity, 0.42);
   }
-  30% {
-    transform: translate3d(76vw, 10vh, 0) rotate(-10deg) scaleX(-1) scale(1.04);
+  38% {
+    transform: translate3d(70vw, 9vh, 0) rotate(-6deg) scaleX(-1) scale(1);
   }
-  60% {
-    transform: translate3d(38vw, -5vh, 0) rotate(-20deg) scaleX(-1) scale(0.98);
+  72% {
+    transform: translate3d(28vw, -2vh, 0) rotate(-14deg) scaleX(-1) scale(0.96);
+    opacity: var(--bf-opacity, 0.42);
   }
-  88% {
-    opacity: 0.85;
+  90% {
+    opacity: 0.22;
   }
   100% {
-    transform: translate3d(-14vw, 14vh, 0) rotate(-12deg) scaleX(-1) scale(0.9);
+    transform: translate3d(-10vw, 10vh, 0) rotate(-9deg) scaleX(-1) scale(0.9);
     opacity: 0;
   }
 }
 
-/* Rising Graceful Figure-8 Flutter Along Margins */
+/* Whispered Peripheral Margin Orbit */
 @keyframes butterflyOrbitFloat {
   0%, 100% {
-    transform: translate3d(0, 0, 0) rotate(-8deg);
+    transform: translate3d(0, 0, 0) rotate(-5deg);
   }
-  25% {
-    transform: translate3d(26px, -32px, 0) rotate(12deg);
+  33% {
+    transform: translate3d(16px, -22px, 0) rotate(6deg);
+  }
+  66% {
+    transform: translate3d(-10px, -32px, 0) rotate(-7deg);
+  }
+}
+
+/* Subtle Translucent Floating Minimalist Hearts */
+@keyframes floatMinimalHeart {
+  0% {
+    transform: translate3d(0, 12vh, 0) scale(0.88) rotate(-4deg);
+    opacity: 0;
+  }
+  18% {
+    opacity: var(--heart-opacity, 0.26);
   }
   50% {
-    transform: translate3d(-12px, -54px, 0) rotate(-14deg);
+    transform: translate3d(12px, -20vh, 0) scale(1) rotate(5deg);
+    opacity: var(--heart-opacity, 0.26);
   }
-  75% {
-    transform: translate3d(-32px, -22px, 0) rotate(8deg);
+  84% {
+    opacity: 0.16;
+  }
+  100% {
+    transform: translate3d(-8px, -55vh, 0) scale(0.92) rotate(-6deg);
+    opacity: 0;
   }
 }
 
 .animate-fly-ltr {
-  animation: flyAcrossLTR var(--flight-duration, 24s) linear infinite;
+  animation: flyAcrossLTR var(--flight-duration, 40s) linear infinite;
 }
 
 .animate-fly-rtl {
-  animation: flyAcrossRTL var(--flight-duration, 28s) linear infinite;
+  animation: flyAcrossRTL var(--flight-duration, 44s) linear infinite;
 }
 
 .animate-butterfly-orbit {
-  animation: butterflyOrbitFloat var(--orbit-duration, 10s) ease-in-out infinite;
+  animation: butterflyOrbitFloat var(--orbit-duration, 15s) ease-in-out infinite;
+}
+
+.animate-float-heart {
+  animation: floatMinimalHeart var(--heart-duration, 26s) ease-in-out infinite;
 }

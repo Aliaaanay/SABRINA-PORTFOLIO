@@ -50,18 +50,18 @@ export const Navbar = () => {
       <div
         className={`max-w-7xl mx-auto rounded-full transition-all duration-300 px-4 sm:px-6 py-2 sm:py-2.5 flex items-center justify-between border ${
           isScrolled
-            ? 'bg-white/95 backdrop-blur-md border-[#E8E2D9] shadow-md shadow-[#241E2B]/5'
-            : 'bg-white/80 backdrop-blur-md border-[#E8E2D9]/80 shadow-xs'
+            ? 'bg-[#FBF8FA]/92 backdrop-blur-xl border-[#E6D4DF] shadow-md shadow-[#241630]/[0.05]'
+            : 'bg-[#FBF8FA]/80 backdrop-blur-xl border-[#E6D4DF]/80 shadow-xs'
         }`}
       >
         {/* Brand / Logo */}
         <a href="#hero" className="flex items-center gap-2 group shrink-0">
-          <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-[#1B1526] to-[#3B2D54] flex items-center justify-center text-white shadow-xs group-hover:scale-105 transition-transform duration-200">
-            <span className="font-serif italic font-semibold text-sm text-[#E9D5FF]">S</span>
+          <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-[#241630] to-[#5B4268] flex items-center justify-center text-white shadow-xs group-hover:scale-105 transition-transform duration-200">
+            <span className="font-serif italic font-semibold text-sm text-[#F2D7E3]">S</span>
           </div>
-          <span className="font-serif font-bold text-base sm:text-lg tracking-tight text-[#191424] group-hover:text-[#8B5CF6] transition-colors">
+          <span className="font-serif font-bold text-base sm:text-lg tracking-tight text-[#241630] group-hover:text-[#9E5D77] transition-colors">
             {personalInfo.shortName}
-            <span className="text-[#8B5CF6]">.</span>
+            <span className="text-[#C4849C]">.</span>
           </span>
         </a>
 
@@ -75,14 +75,14 @@ export const Navbar = () => {
                 href={link.href}
                 className={`px-3 py-1.5 rounded-full text-xs transition-all duration-200 flex items-center gap-1.5 ${
                   isActive
-                    ? 'text-[#7E42D6] bg-[#F5F0FF] font-semibold border border-[#E9D5FF]'
-                    : 'text-[#60576B] hover:text-[#191424] hover:bg-black/5 font-medium'
+                    ? 'text-[#5B4268] bg-[#F8E8EE]/90 font-semibold border border-[#DFC5D4]'
+                    : 'text-[#5A4963] hover:text-[#241630] hover:bg-[#EFEAF8]/55 font-medium'
                 }`}
               >
-                <span className="font-serif italic text-[11px] text-[#8B5CF6] opacity-80">
+                <span className="font-serif italic text-[11px] text-[#9E5D77] opacity-85">
                   {link.era}
                 </span>
-                <span className="text-[9px] text-[#A39CAE]">·</span>
+                <span className="text-[9px] text-[#B8A5BD]">·</span>
                 <span className="font-mono text-[10px] tracking-wider uppercase">
                   {link.label}
                 </span>
@@ -101,8 +101,8 @@ export const Navbar = () => {
                 href={link.href}
                 className={`px-2.5 py-1 rounded-full text-xs transition-all duration-200 font-mono tracking-wide ${
                   isActive
-                    ? 'text-[#7E42D6] bg-[#F5F0FF] font-semibold'
-                    : 'text-[#60576B] hover:text-[#191424]'
+                    ? 'text-[#5B4268] bg-[#F8E8EE]/90 font-semibold'
+                    : 'text-[#5A4963] hover:text-[#241630]'
                 }`}
               >
                 {link.label}
@@ -116,25 +116,25 @@ export const Navbar = () => {
           <button
             type="button"
             onClick={() => setConsoleOpen(true)}
-            className="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-[#161021] text-[#F472B6] hover:bg-[#251B38] border border-[#3B2A5A] text-[11px] font-mono font-semibold shadow-xs transition-all cursor-pointer"
+            className="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-[#241630] text-[#F2D7E3] hover:bg-[#362247] border border-[#5B4268]/70 text-[11px] font-mono font-semibold shadow-xs transition-all cursor-pointer"
             title="Buka Developer Console"
           >
-            <Terminal className="w-3.5 h-3.5 text-[#A855F7]" />
+            <Terminal className="w-3.5 h-3.5 text-[#C4849C]" />
             <span>Console</span>
           </button>
 
           <a
             href="#contact"
-            className="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2 rounded-full bg-[#191424] text-[#F3E8FF] hover:bg-[#281F3B] hover:text-white text-xs font-medium tracking-wide shadow-sm hover:shadow transition-all duration-200 group"
+            className="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2 rounded-full bg-[#241630] text-[#FBF8FA] hover:bg-[#5B4268] hover:text-white text-xs font-medium tracking-wide shadow-sm hover:shadow transition-all duration-200 group"
           >
             <span>Let&apos;s Talk</span>
-            <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 text-[#B58CFF]" />
+            <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 text-[#DFC5D4]" />
           </a>
 
           {/* Mobile Menu Toggle Button */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="lg:hidden p-2 rounded-full text-[#191424] hover:bg-black/5 transition-colors focus:outline-hidden"
+            className="lg:hidden p-2 rounded-full text-[#241630] hover:bg-[#EFEAF8]/60 transition-colors focus:outline-hidden"
             aria-label="Toggle Navigation Menu"
           >
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -144,9 +144,9 @@ export const Navbar = () => {
 
       {/* Mobile Menu Drawer */}
       {mobileMenuOpen && (
-        <div className="lg:hidden mt-2 max-w-7xl mx-auto bg-white/95 backdrop-blur-md rounded-2xl border border-[#EDE8E0] p-4 shadow-xl animate-in fade-in slide-in-from-top-2 duration-200">
-          <div className="flex items-center justify-between pb-3 mb-2 border-b border-[#F0ECE4]">
-            <span className="text-xs font-mono uppercase text-[#7E42D6] font-semibold">
+        <div className="lg:hidden mt-2 max-w-7xl mx-auto bg-[#FBF8FA]/95 backdrop-blur-xl rounded-2xl border border-[#E6D4DF] p-4 shadow-xl animate-in fade-in slide-in-from-top-2 duration-200">
+          <div className="flex items-center justify-between pb-3 mb-2 border-b border-[#EADBE3]">
+            <span className="text-xs font-mono uppercase text-[#5B4268] font-semibold">
               {personalInfo.badgeRole}
             </span>
             <span className="text-xs font-mono text-[#10B981] flex items-center gap-1">
@@ -161,23 +161,23 @@ export const Navbar = () => {
                 key={link.id}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="px-3 py-2.5 rounded-lg text-sm text-[#241E2B] hover:bg-[#F5F0FF] hover:text-[#7E42D6] font-medium transition-colors flex items-center justify-between"
+                className="px-3 py-2.5 rounded-lg text-sm text-[#241630] hover:bg-[#F8E8EE]/80 hover:text-[#5B4268] font-medium transition-colors flex items-center justify-between"
               >
                 <div className="flex items-center gap-2">
-                  <span className="font-serif italic text-xs text-[#8B5CF6]">{link.era}</span>
-                  <span className="text-xs text-[#9E94B2]">•</span>
+                  <span className="font-serif italic text-xs text-[#9E5D77]">{link.era}</span>
+                  <span className="text-xs text-[#A490AC]">•</span>
                   <span>{link.label}</span>
                 </div>
-                <ArrowUpRight className="w-3.5 h-3.5 text-[#8E8597]" />
+                <ArrowUpRight className="w-3.5 h-3.5 text-[#86728E]" />
               </a>
             ))}
           </nav>
 
-          <div className="mt-4 pt-3 border-t border-[#F0ECE4] flex items-center justify-between text-xs text-[#60576B]">
+          <div className="mt-4 pt-3 border-t border-[#EADBE3] flex items-center justify-between text-xs text-[#5A4963]">
             <span>{personalInfo.location}</span>
             <a
               href={`mailto:${personalInfo.email}`}
-              className="font-mono text-[#7E42D6] hover:underline"
+              className="font-mono text-[#9E5D77] hover:underline"
             >
               {personalInfo.email}
             </a>
@@ -189,9 +189,9 @@ export const Navbar = () => {
               setMobileMenuOpen(false);
               setConsoleOpen(true);
             }}
-            className="mt-3 w-full inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-[#161021] text-[#F472B6] border border-[#3B2A5A] text-xs font-mono font-semibold cursor-pointer"
+            className="mt-3 w-full inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-[#241630] text-[#F2D7E3] border border-[#5B4268]/70 text-xs font-mono font-semibold cursor-pointer"
           >
-            <Terminal className="w-3.5 h-3.5 text-[#A855F7]" />
+            <Terminal className="w-3.5 h-3.5 text-[#C4849C]" />
             <span>Buka Developer Console (&gt;_)</span>
           </button>
         </div>

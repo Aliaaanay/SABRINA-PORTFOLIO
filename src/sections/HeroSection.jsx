@@ -22,53 +22,53 @@ export const HeroSection = () => {
           <div className="lg:col-span-7 flex flex-col justify-center">
             {/* Academic & Era Badges */}
             <div className="flex flex-wrap items-center gap-2 mb-4">
-              <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-[11px] font-mono tracking-wide bg-white border border-[#E9D5FF] text-[#7E42D6] shadow-xs">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#A855F7] animate-pulse"></span>
+              <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-[11px] font-mono tracking-wide bg-[#FBF8FA]/90 border border-[#DFC5D4] text-[#5B4268] shadow-xs">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#C4849C] animate-pulse"></span>
                 <span>{personalInfo.academicPill}</span>
               </div>
-              <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-[11px] font-mono uppercase bg-[#FAF5FF] text-[#7E42D6] border border-[#DDD6FE]">
-                <Sparkles className="w-3 h-3 text-[#A855F7]" />
+              <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-[11px] font-mono uppercase bg-[#EFEAF8]/90 text-[#5B4268] border border-[#D4C6EA]">
+                <Sparkles className="w-3 h-3 text-[#9E5D77]" />
                 LOVER — HOME
               </span>
             </div>
 
-            <div className="inline-flex items-center px-3 py-1 rounded-full bg-white/80 backdrop-blur-sm border border-[#FBCFE8] text-[11px] font-mono tracking-widest uppercase text-[#9D174D] font-semibold shadow-2xs w-fit mb-3">
+            <div className="inline-flex items-center px-3 py-1 rounded-full bg-[#FBF8FA]/85 backdrop-blur-sm border border-[#DFC5D4]/80 text-[11px] font-mono tracking-widest uppercase text-[#9E5D77] font-semibold shadow-2xs w-fit mb-3">
               {personalInfo.subTag}
             </div>
 
             {/* Main Headline */}
-            <h1 className="font-serif text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-[#191424] leading-[1.1] mb-4">
+            <h1 className="font-serif text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-[#241630] leading-[1.1] mb-4">
               {personalInfo.name.split(' ').slice(0, 2).join(' ')} <br />
-              <span className="font-normal italic text-[#3F3552]">
+              <span className="font-normal italic text-[#5B4268]">
                 {personalInfo.name.split(' ').slice(2).join(' ')}
               </span>
             </h1>
 
             {/* Poetic & Architectural Subheading */}
             <div className="mb-5">
-              <p className="font-serif italic text-lg sm:text-xl text-[#9D174D] font-semibold leading-snug">
+              <p className="font-serif italic text-lg sm:text-xl text-[#9E5D77] font-semibold leading-snug">
                 {personalInfo.poeticQuote} —
               </p>
-              <p className="font-serif text-lg sm:text-xl text-[#191424] font-bold mt-0.5">
+              <p className="font-serif text-lg sm:text-xl text-[#241630] font-bold mt-0.5">
                 {personalInfo.tagline}
               </p>
             </div>
 
             {/* Bio paragraph */}
-            <p className="text-sm sm:text-base text-[#2D243B] font-medium leading-relaxed max-w-2xl mb-6 bg-white/80 backdrop-blur-xs rounded-2xl p-3.5 border border-[#FBCFE8] shadow-2xs">
+            <p className="text-sm sm:text-base text-[#362247] font-medium leading-relaxed max-w-2xl mb-6 bg-[#FBF8FA]/84 backdrop-blur-md rounded-2xl p-3.5 border border-[#DFC5D4]/75 shadow-2xs">
               {personalInfo.bio}
             </p>
 
             {/* Floating Tags Chips */}
             <div className="flex flex-wrap items-center gap-2 mb-7">
-              <span className="inline-flex items-center gap-1.5 text-xs font-mono font-medium text-[#4B2E83] bg-white/80 border border-[#B58CFF]/30 px-3.5 py-1.5 rounded-full backdrop-blur-xs shadow-2xs hover:border-[#8B5CF6] transition-colors">
-                <Lightbulb className="w-3.5 h-3.5 text-[#A855F7]" /> Strategi Produk
+              <span className="inline-flex items-center gap-1.5 text-xs font-mono font-medium text-[#5B4268] bg-[#FBF8FA]/85 border border-[#D4C6EA]/75 px-3.5 py-1.5 rounded-full backdrop-blur-xs shadow-2xs hover:border-[#C4849C] transition-colors">
+                <Lightbulb className="w-3.5 h-3.5 text-[#9E5D77]" /> Strategi Produk
               </span>
-              <span className="inline-flex items-center gap-1.5 text-xs font-mono font-medium text-[#4B2E83] bg-white/80 border border-[#B58CFF]/30 px-3.5 py-1.5 rounded-full backdrop-blur-xs shadow-2xs hover:border-[#8B5CF6] transition-colors">
-                <Layers className="w-3.5 h-3.5 text-[#A855F7]" /> Desain Antarmuka
+              <span className="inline-flex items-center gap-1.5 text-xs font-mono font-medium text-[#5B4268] bg-[#FBF8FA]/85 border border-[#D4C6EA]/75 px-3.5 py-1.5 rounded-full backdrop-blur-xs shadow-2xs hover:border-[#C4849C] transition-colors">
+                <Layers className="w-3.5 h-3.5 text-[#9E5D77]" /> Desain Antarmuka
               </span>
-              <span className="inline-flex items-center gap-1.5 text-xs font-mono font-medium text-[#4B2E83] bg-white/80 border border-[#B58CFF]/30 px-3.5 py-1.5 rounded-full backdrop-blur-xs shadow-2xs hover:border-[#8B5CF6] transition-colors">
-                <Rocket className="w-3.5 h-3.5 text-[#A855F7]" /> Siap Launch
+              <span className="inline-flex items-center gap-1.5 text-xs font-mono font-medium text-[#5B4268] bg-[#FBF8FA]/85 border border-[#D4C6EA]/75 px-3.5 py-1.5 rounded-full backdrop-blur-xs shadow-2xs hover:border-[#C4849C] transition-colors">
+                <Rocket className="w-3.5 h-3.5 text-[#9E5D77]" /> Siap Launch
               </span>
             </div>
 
@@ -77,15 +77,15 @@ export const HeroSection = () => {
               {heroMetrics.map((metric, idx) => (
                 <div
                   key={idx}
-                  className="bg-white rounded-2xl p-3.5 sm:p-4 border border-[#EDE8E0] shadow-xs hover:border-[#D8B4FE] hover:shadow-md transition-all duration-200"
+                  className="bg-[#FBF8FA]/90 backdrop-blur-md rounded-2xl p-3.5 sm:p-4 border border-[#E6D4DF] shadow-xs hover:border-[#C4849C]/65 hover:shadow-md transition-all duration-200"
                 >
-                  <div className="font-serif font-bold text-xl sm:text-2xl text-[#191424]">
+                  <div className="font-serif font-bold text-xl sm:text-2xl text-[#241630]">
                     {metric.value}
                   </div>
-                  <div className="text-[10px] font-mono uppercase tracking-wider text-[#7E42D6] mt-0.5 font-semibold">
+                  <div className="text-[10px] font-mono uppercase tracking-wider text-[#9E5D77] mt-0.5 font-semibold">
                     {metric.label}
                   </div>
-                  <div className="hidden sm:block text-[10px] text-[#4B3F5E] font-medium mt-1 leading-tight">
+                  <div className="hidden sm:block text-[10px] text-[#5A4963] font-medium mt-1 leading-tight">
                     {metric.description}
                   </div>
                 </div>
@@ -96,35 +96,35 @@ export const HeroSection = () => {
             <div className="flex flex-wrap items-center gap-3 sm:gap-4 mb-6">
               <a
                 href="#projects"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#191424] text-white hover:bg-[#2A1F3D] text-xs sm:text-sm font-medium tracking-wide shadow-md hover:shadow-lg transition-all duration-200 group"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#241630] text-white hover:bg-[#5B4268] text-xs sm:text-sm font-medium tracking-wide shadow-md shadow-[#241630]/15 hover:shadow-lg transition-all duration-200 group"
               >
                 <span>Lihat Karya & Proyek</span>
-                <span className="px-2 py-0.5 rounded-full text-[10px] font-mono bg-[#8B5CF6]/40 text-[#E9D5FF] border border-[#A855F7]/30">
+                <span className="px-2 py-0.5 rounded-full text-[10px] font-mono bg-[#5B4268]/70 text-[#F2D7E3] border border-[#C4849C]/35">
                   REPUTATION
                 </span>
               </a>
 
               <a
                 href="#contact"
-                className="inline-flex items-center gap-1.5 px-5 py-3 rounded-full bg-white text-[#191424] hover:bg-[#F5F0FF] hover:border-[#D8B4FE] border border-[#EDE8E0] text-xs sm:text-sm font-medium shadow-2xs transition-all duration-200 group"
+                className="inline-flex items-center gap-1.5 px-5 py-3 rounded-full bg-[#FBF8FA]/92 text-[#241630] hover:bg-[#F8E8EE] hover:border-[#C4849C] border border-[#E6D4DF] text-xs sm:text-sm font-medium shadow-2xs transition-all duration-200 group"
               >
                 <span>Mulai Kolaborasi</span>
-                <ArrowUpRight className="w-4 h-4 text-[#7E42D6] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                <ArrowUpRight className="w-4 h-4 text-[#9E5D77] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
             </div>
 
             {/* Email & Footnote info — Crisp Frosted Container for Maximum Readability */}
-            <div className="inline-flex flex-col gap-1.5 bg-white/85 backdrop-blur-md border border-[#FBCFE8] rounded-2xl px-4 py-3 shadow-sm max-w-xl">
+            <div className="inline-flex flex-col gap-1.5 bg-[#FBF8FA]/88 backdrop-blur-md border border-[#DFC5D4] rounded-2xl px-4 py-3 shadow-sm max-w-xl">
               <div className="flex items-center gap-2">
-                <Mail className="w-3.5 h-3.5 text-[#DB2777] shrink-0" />
+                <Mail className="w-3.5 h-3.5 text-[#9E5D77] shrink-0" />
                 <a
                   href={`mailto:${personalInfo.email}`}
-                  className="font-mono text-xs font-semibold text-[#191424] hover:text-[#DB2777] transition-colors"
+                  className="font-mono text-xs font-semibold text-[#241630] hover:text-[#9E5D77] transition-colors"
                 >
                   {personalInfo.email}
                 </a>
               </div>
-              <p className="font-mono text-[11px] text-[#3F3552] leading-snug">
+              <p className="font-mono text-[11px] text-[#5A4963] leading-snug">
                 *Fokus pada pengalaman pengguna yang halus, visual modern, dan eksekusi produksi siap pakai 2026.
               </p>
             </div>
@@ -136,16 +136,16 @@ export const HeroSection = () => {
             <ErasHeroPass />
 
             {/* Featured Publication / Proyek Unggulan Callout beneath pass */}
-            <div className="w-full max-w-[360px] mt-4 bg-gradient-to-r from-[#F5F0FF] to-[#FAF5FF] border border-[#E9D5FF] rounded-2xl p-3 flex items-center justify-between gap-3 shadow-xs hover:border-[#D8B4FE] transition-colors">
+            <div className="w-full max-w-[360px] mt-4 bg-gradient-to-r from-[#F8E8EE]/90 to-[#EFEAF8]/90 backdrop-blur-md border border-[#DFC5D4] rounded-2xl p-3 flex items-center justify-between gap-3 shadow-xs hover:border-[#C4849C] transition-colors">
               <div className="flex items-center gap-2.5">
-                <div className="w-7 h-7 rounded-full bg-[#8B5CF6] text-white flex items-center justify-center shrink-0 shadow-xs">
+                <div className="w-7 h-7 rounded-full bg-gradient-to-tr from-[#5B4268] to-[#9E5D77] text-white flex items-center justify-center shrink-0 shadow-xs">
                   <Rocket className="w-3.5 h-3.5" />
                 </div>
                 <div>
-                  <div className="text-[9px] font-mono uppercase text-[#7E42D6] font-semibold tracking-wider">
+                  <div className="text-[9px] font-mono uppercase text-[#9E5D77] font-semibold tracking-wider">
                     {featuredPublication.tag}
                   </div>
-                  <div className="text-xs font-semibold text-[#191424] line-clamp-1">
+                  <div className="text-xs font-semibold text-[#241630] line-clamp-1">
                     {featuredPublication.title}
                   </div>
                 </div>
@@ -153,7 +153,7 @@ export const HeroSection = () => {
 
               <a
                 href={featuredPublication.actionUrl}
-                className="shrink-0 inline-flex items-center gap-1 text-[11px] font-mono font-medium text-[#7E42D6] hover:text-[#9333EA] bg-white px-2.5 py-1 rounded-full border border-[#E9D5FF] shadow-2xs hover:shadow-xs transition-all"
+                className="shrink-0 inline-flex items-center gap-1 text-[11px] font-mono font-medium text-[#5B4268] hover:text-[#241630] bg-[#FBF8FA] px-2.5 py-1 rounded-full border border-[#DFC5D4] shadow-2xs hover:shadow-xs transition-all"
               >
                 <span>Lihat</span>
                 <ArrowUpRight className="w-3 h-3" />

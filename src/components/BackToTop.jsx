@@ -30,7 +30,7 @@ export const BackToTop = () => {
     <button
       onClick={scrollToTop}
       aria-label="Scroll back to top"
-      className="fixed bottom-6 right-6 z-40 p-3 rounded-full bg-[#191424] text-[#E9D5FF] hover:bg-[#8B5CF6] hover:text-white shadow-xl transition-all duration-300 hover:scale-110 active:scale-95 focus:outline-hidden"
+      className="fixed bottom-6 right-6 z-40 p-3 rounded-full bg-[#241630]/92 backdrop-blur-md border border-[#E4DCF4]/25 text-[#FBF8FA] hover:bg-[#5B4268] hover:text-white shadow-xl shadow-[#241630]/15 transition-all duration-300 hover:scale-110 active:scale-95 focus:outline-hidden"
     >
       <ArrowUp className="w-4 h-4" />
     </button>

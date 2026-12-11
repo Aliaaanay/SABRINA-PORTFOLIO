@@ -6,19 +6,19 @@ export const Badge = ({
 }) => {
   const variants = {
     default:
-      'bg-[#F5F0FF] text-[#7E42D6] border border-[#E9D5FF] hover:border-[#D8B4FE]',
+      'bg-[#F8E8EE]/90 text-[#5B4268] border border-[#DFC5D4] hover:border-[#C4849C]',
     lavender:
-      'bg-[#FAF5FF] text-[#8B5CF6] border border-[#DDD6FE]',
+      'bg-[#EFEAF8]/90 text-[#5B4268] border border-[#D4C6EA]',
     dark:
-      'bg-[#191424] text-[#F3E8FF] border border-[#2D243F]',
+      'bg-[#241630] text-[#FBF8FA] border border-[#3C284D]',
     outline:
-      'bg-transparent text-[#60576B] border border-[#E8E2D9]',
+      'bg-transparent text-[#5A4963] border border-[#E6D4DF]',
     success:
-      'bg-[#F0FDF4] text-[#16A34A] border border-[#BBF7D0]',
+      'bg-[#F0FDF4] text-[#15803D] border border-[#BBF7D0]',
     featured:
-      'bg-gradient-to-r from-[#8B5CF6] to-[#A855F7] text-white shadow-sm',
+      'bg-gradient-to-r from-[#5B4268] via-[#7A547B] to-[#9E5D77] text-white shadow-sm',
     editorial:
-      'bg-white/80 backdrop-blur-sm text-[#7E42D6] border border-[#E9D5FF]/80 shadow-xs',
+      'bg-[#FBF8FA]/85 backdrop-blur-sm text-[#5B4268] border border-[#DFC5D4]/80 shadow-xs',
   };
 
   return (

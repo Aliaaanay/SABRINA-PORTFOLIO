@@ -5,7 +5,7 @@ import { ErasFixedOverlay, ErasScrollBackdrop } from '../components/ErasAtmosphe
 
 export const MainLayout = ({ children }) => {
   return (
-    <div className="min-h-screen flex flex-col bg-canvas-pattern text-[#241E2B] font-sans selection:bg-[#B58CFF]/30 selection:text-[#191424] relative overflow-x-hidden">
+    <div className="min-h-screen flex flex-col bg-canvas-pattern text-[#241630] font-sans selection:bg-[#C4849C]/25 selection:text-[#241630] relative overflow-x-hidden">
       {/* Full-Document Scroll Watercolor Ribbons & Era Butterflies */}
       <ErasScrollBackdrop />
 
