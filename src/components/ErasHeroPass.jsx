@@ -13,6 +13,7 @@ import {
   ListMusic
 } from 'lucide-react';
 import sabrinaPhoto from '../assets/sabrina_art.jpg';
+import { SabrinaMonogram } from './SabrinaSignatureAssets';
 
 // 5 Curated Original Tracks Requested by Sabrina (Standard Web-Optimized MP3)
 const CURATED_PLAYLIST = [
@@ -380,9 +381,7 @@ export const ErasHeroPass = () => {
                 Fullstack Dev & Data Analyst
               </h3>
             </div>
-            <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-[#241630] to-[#5B4268] flex items-center justify-center text-[#F2D7E3] text-xs font-serif italic shadow-xs">
-              SL
-            </div>
+            <SabrinaMonogram size="xs" />
           </div>
 
           <div className="space-y-1 text-[11px] text-[#5A4963] font-mono">

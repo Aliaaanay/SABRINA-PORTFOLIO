@@ -1,6 +1,12 @@
 import { ArrowUp, Mail } from 'lucide-react';
-import { personalInfo } from '../data/portfolioData';
+import { personalInfo, universeIdentity } from '../data/portfolioData';
 import { GithubIcon, LinkedinIcon } from './SocialIcons';
+import {
+  SabrinaMonogram,
+  SabrinaButterfly,
+  SecretConstellation,
+  SignatureRibbon,
+} from './SabrinaSignatureAssets';
 
 export const Footer = () => {
   const scrollToTop = () => {
@@ -11,19 +17,39 @@ export const Footer = () => {
   };
 
   return (
-    <footer className="relative z-10 w-full bg-[#FBF8FA]/82 backdrop-blur-xl border-t border-[#DFC5D4] mt-20 pt-16 pb-12 px-4 sm:px-8">
-      <div className="max-w-7xl mx-auto">
+    <footer className="relative z-10 w-full bg-[#FBF8FA]/84 backdrop-blur-xl border-t border-[#DFC5D4] mt-20 pt-16 pb-12 px-4 sm:px-8 overflow-hidden">
+      {/* Subtle Signature Constellation Closure Backdrop */}
+      <div
+        className="hidden md:block absolute top-6 right-8 pointer-events-none select-none z-0"
+        aria-hidden="true"
+      >
+        <SecretConstellation width={210} opacity={0.44} />
+      </div>
+
+      <div className="max-w-7xl mx-auto relative z-10">
         {/* Main Footer Row */}
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-8 pb-12 border-b border-[#E6D4DF]">
-          {/* Left Brand & Mission */}
-          <div className="max-w-xl">
-            <div className="flex items-center gap-2.5 mb-3">
-              <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-[#241630] to-[#5B4268] flex items-center justify-center text-white shadow-xs">
-                <span className="font-serif italic font-semibold text-sm text-[#F2D7E3]">S</span>
+          {/* Left Brand & Secret Universe Identity Seal */}
+          <div className="max-w-2xl">
+            <div className="flex items-center gap-3.5 mb-3">
+              <SabrinaMonogram size="lg" />
+              <div>
+                <div className="flex items-center gap-2 mb-0.5">
+                  <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-[#9E5D77] font-semibold">
+                    {universeIdentity.brandName}
+                  </span>
+                  <SabrinaButterfly variant="rose" size={26} opacity={0.9} wingSpeed="0.95s" />
+                </div>
+                <span className="font-serif font-bold text-lg sm:text-xl text-[#241630]">
+                  {personalInfo.name}
+                </span>
               </div>
-              <span className="font-serif font-bold text-lg text-[#241630]">
-                {personalInfo.name}
-              </span>
+            </div>
+            <div className="flex items-center gap-2 mb-2">
+              <SignatureRibbon width={34} color="#C4849C" opacity={0.8} />
+              <p className="font-serif italic text-sm sm:text-base text-[#5B4268] font-semibold">
+                &ldquo;{universeIdentity.tagline}&rdquo;
+              </p>
             </div>
             <p className="text-sm text-[#5A4963] leading-relaxed">
               {personalInfo.tagline} {personalInfo.bio}

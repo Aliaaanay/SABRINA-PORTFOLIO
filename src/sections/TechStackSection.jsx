@@ -19,6 +19,10 @@ import { SectionHeader } from '../components/SectionHeader';
 import { Card } from '../components/Card';
 import { EraWatermark } from '../components/EraWatermark';
 import { techStackData } from '../data/portfolioData';
+import {
+  SabrinaButterfly,
+  SecretConstellation,
+} from '../components/SabrinaSignatureAssets';
 
 export const TechStackSection = () => {
   const [activeFilter, setActiveFilter] = useState('all');
@@ -87,11 +91,16 @@ export const TechStackSection = () => {
         />
 
         {/* Section Title & Description */}
-        <div className="text-center max-w-3xl mx-auto mb-8">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono uppercase bg-[#EFEAF8]/90 text-[#5B4268] border border-[#D4C6EA] mb-3">
-            <Sparkles className="w-3.5 h-3.5 text-[#9E5D77]" />
-            {techStackData.subtitle}
-          </span>
+        <div className="text-center max-w-3xl mx-auto mb-8 relative">
+          <div className="inline-flex items-center gap-2 mb-3">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono uppercase bg-[#EFEAF8]/90 text-[#5B4268] border border-[#D4C6EA]">
+              <Sparkles className="w-3.5 h-3.5 text-[#9E5D77]" />
+              {techStackData.subtitle}
+            </span>
+            <div className="hidden sm:block pointer-events-none select-none" aria-hidden="true">
+              <SabrinaButterfly variant="lavender" size={28} opacity={0.86} wingSpeed="0.96s" />
+            </div>
+          </div>
           <h2 className="font-serif font-bold text-3xl sm:text-4xl lg:text-5xl text-[#241630] mb-3">
             {techStackData.title}
           </h2>
@@ -170,8 +179,14 @@ export const TechStackSection = () => {
         <Card className="p-0 overflow-hidden border-[#3C284D] bg-[#241630] text-white shadow-xl shadow-[#241630]/15 mb-10">
           <div className="grid grid-cols-1 lg:grid-cols-12">
             {/* Left Info & Architecture Pillars */}
-            <div className="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-[#3C284D] bg-gradient-to-br from-[#2B1B3A] to-[#1D1228]">
-              <div>
+            <div className="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-[#3C284D] bg-gradient-to-br from-[#2B1B3A] to-[#1D1228] relative overflow-hidden">
+              <div
+                className="hidden sm:block absolute bottom-2 right-2 pointer-events-none select-none opacity-80"
+                aria-hidden="true"
+              >
+                <SecretConstellation variant="darkBg" width={150} opacity={0.34} />
+              </div>
+              <div className="relative z-10">
                 <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] font-mono uppercase bg-[#5B4268]/45 text-[#F2D7E3] border border-[#C4849C]/35 mb-4">
                   <Terminal className="w-3.5 h-3.5 text-[#DFC5D4]" />
                   <span>{techStackData.productionCodeShowcase.heading}</span>

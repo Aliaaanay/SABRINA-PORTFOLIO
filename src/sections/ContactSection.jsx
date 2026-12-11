@@ -13,6 +13,11 @@ import { SectionHeader } from '../components/SectionHeader';
 import { Card } from '../components/Card';
 import { EraWatermark } from '../components/EraWatermark';
 import { contactData } from '../data/portfolioData';
+import {
+  SabrinaButterfly,
+  SecretConstellation,
+  SignatureRibbon,
+} from '../components/SabrinaSignatureAssets';
 
 const QUICK_TOPICS = [
   'Rekrutmen / Lowongan IT',
@@ -144,10 +149,16 @@ export const ContactSection = () => {
 
         {/* Hero Banner for Contact */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono uppercase bg-[#F8E8EE]/90 text-[#5B4268] border border-[#DFC5D4] mb-3">
-            <Sparkles className="w-3.5 h-3.5 text-[#9E5D77]" />
-            {contactData.pillBadge}
-          </span>
+          <div className="inline-flex items-center gap-2 mb-3">
+            <SignatureRibbon width={28} color="#C4849C" opacity={0.82} />
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono uppercase bg-[#F8E8EE]/90 text-[#5B4268] border border-[#DFC5D4]">
+              <Sparkles className="w-3.5 h-3.5 text-[#9E5D77]" />
+              {contactData.pillBadge}
+            </span>
+            <div className="hidden sm:block pointer-events-none select-none" aria-hidden="true">
+              <SabrinaButterfly variant="rose" size={30} opacity={0.88} wingSpeed="0.92s" />
+            </div>
+          </div>
           <h2 className="font-serif font-bold text-3xl sm:text-4xl lg:text-5xl text-[#241630] mb-3">
             {contactData.title}
           </h2>
@@ -397,6 +408,13 @@ export const ContactSection = () => {
                   <CheckCircle className="w-3.5 h-3.5 text-[#10B981]" />
                   <span>Kerahasiaan ide & proyek terjamin</span>
                 </div>
+              </div>
+
+              <div className="hidden sm:flex items-center justify-between pt-2 pointer-events-none select-none" aria-hidden="true">
+                <span className="font-serif italic text-[11px] text-[#5B4268]/65">
+                  ✦ Sealed in Sabrina&apos;s Secret Universe
+                </span>
+                <SecretConstellation width={128} opacity={0.48} />
               </div>
             </div>
 

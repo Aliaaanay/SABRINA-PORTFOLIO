@@ -3,6 +3,7 @@ import { Terminal, Maximize2 } from 'lucide-react';
 import { SectionHeader } from '../components/SectionHeader';
 import { EraWatermark } from '../components/EraWatermark';
 import { DeveloperConsole, DeveloperConsoleModal } from '../components/DeveloperConsole';
+import { SabrinaButterfly } from '../components/SabrinaSignatureAssets';
 
 export const DeveloperConsoleSection = () => {
   const [modalOpen, setModalOpen] = useState(false);
@@ -33,14 +34,19 @@ export const DeveloperConsoleSection = () => {
               </p>
             </div>
 
-            <button
-              type="button"
-              onClick={() => setModalOpen(true)}
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#FBF8FA]/92 text-[#241630] hover:bg-[#F8E8EE] border border-[#E6D4DF] hover:border-[#C4849C] text-xs font-mono font-semibold shadow-2xs transition-colors shrink-0 cursor-pointer"
-            >
-              <Maximize2 className="w-3.5 h-3.5 text-[#9E5D77]" />
-              <span>Buka Mode Popup</span>
-            </button>
+            <div className="flex items-center gap-3 shrink-0">
+              <div className="hidden sm:block pointer-events-none select-none" aria-hidden="true">
+                <SabrinaButterfly variant="moonlight" size={30} opacity={0.88} wingSpeed="0.92s" />
+              </div>
+              <button
+                type="button"
+                onClick={() => setModalOpen(true)}
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#FBF8FA]/92 text-[#241630] hover:bg-[#F8E8EE] border border-[#E6D4DF] hover:border-[#C4849C] text-xs font-mono font-semibold shadow-2xs transition-colors shrink-0 cursor-pointer"
+              >
+                <Maximize2 className="w-3.5 h-3.5 text-[#9E5D77]" />
+                <span>Buka Mode Popup</span>
+              </button>
+            </div>
           </div>
 
           <DeveloperConsole />

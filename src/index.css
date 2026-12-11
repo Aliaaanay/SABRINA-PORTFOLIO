@@ -83,37 +83,33 @@
   background: #9E5D77;
 }
 
-/* ETHEREAL LOVER — ROMANTIC MYSTERY: Unified Silk Canvas From Top To Footer */
+/* ETHEREAL LOVER — SABRINA'S SECRET UNIVERSE CANVAS */
 .bg-canvas-pattern {
   background-color: #FBF8FA;
   background-image:
     /* Subtle Moonlight Halo Top Right */
-    radial-gradient(ellipse 52% 38% at 82% 8%, rgba(255, 255, 255, 0.85) 0%, rgba(228, 220, 244, 0.38) 48%, transparent 78%),
-    /* Ethereal Blush Breath Top Left */
-    radial-gradient(ellipse 48% 36% at 14% 16%, rgba(242, 215, 227, 0.55) 0%, transparent 72%),
-    /* Faint Midnight Mystery Shadow Edge */
-    radial-gradient(ellipse 46% 34% at 88% 42%, rgba(91, 66, 104, 0.065) 0%, transparent 74%),
-    /* Soft Lavender Silk Glow Lower Mid */
-    radial-gradient(ellipse 52% 38% at 16% 64%, rgba(228, 220, 244, 0.48) 0%, transparent 76%),
-    /* Warm Dusty Rose Whisper Near Contact / Footer */
-    radial-gradient(ellipse 56% 40% at 78% 88%, rgba(242, 215, 227, 0.52) 0%, rgba(36, 22, 48, 0.04) 70%, transparent 100%),
-    /* Ultra-fine Celestial Silk Linen Grid */
-    radial-gradient(circle at 50% 50%, rgba(91, 66, 104, 0.045) 1px, transparent 1px),
-    linear-gradient(to right, rgba(196, 132, 156, 0.028) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(91, 66, 104, 0.025) 1px, transparent 1px),
-    /* Continuous Seamless Pearl -> Powder Pink -> Soft Lavender -> Moonlight Flow */
+    radial-gradient(ellipse 55% 40% at 82% 7%, rgba(255, 255, 255, 0.88) 0%, rgba(228, 220, 244, 0.45) 48%, transparent 78%),
+    /* Dreamy Blush Breath Top Left */
+    radial-gradient(ellipse 50% 38% at 12% 14%, rgba(242, 215, 227, 0.62) 0%, transparent 72%),
+    /* Mysterious Midnight Plum Undertone Mid-Right */
+    radial-gradient(ellipse 46% 36% at 88% 42%, rgba(91, 66, 104, 0.075) 0%, transparent 74%),
+    /* Soft Lavender Silk Flow Lower Mid */
+    radial-gradient(ellipse 54% 40% at 16% 64%, rgba(228, 220, 244, 0.54) 0%, transparent 76%),
+    /* Romantic Dusty Rose Horizon Near Footer */
+    radial-gradient(ellipse 58% 42% at 78% 88%, rgba(242, 215, 227, 0.58) 0%, rgba(36, 22, 48, 0.05) 72%, transparent 100%),
+    /* Continuous Seamless Pearl -> Powder Pink -> Soft Lavender -> Dusk Blush Flow */
     linear-gradient(
       180deg,
       #FBF8FA 0%,
-      #F9EEF3 14%,
-      #F3ECF8 29%,
-      #F8EFF4 46%,
-      #F1EBF6 62%,
-      #F7ECF2 78%,
-      #F4EEF7 91%,
-      #FBF6F9 100%
+      #F9ECF2 14%,
+      #F2E9F7 29%,
+      #F8ECF3 46%,
+      #EFE8F6 62%,
+      #F7EAF1 78%,
+      #F3ECF7 91%,
+      #FAF3F7 100%
     );
-  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 34px 34px, 68px 68px, 68px 68px, 100% 100%;
+  background-size: 100% 100%;
   background-position: 0 0;
 }
 
@@ -134,24 +130,65 @@
   user-select: none;
   pointer-events: none;
   color: rgba(91, 66, 104, 0.055);
-  -webkit-text-stroke: 1.15px rgba(158, 93, 119, 0.20);
+  -webkit-text-stroke: 1.15px rgba(158, 93, 119, 0.22);
   line-height: 0.9;
 }
 
-/* Delicate Twinkle Star Keyframes */
+/* Visible But Elegant Twinkle Star Keyframes */
 @keyframes twinkleStar {
   0%, 100% {
-    opacity: 0.16;
-    transform: scale(0.85) rotate(0deg);
+    opacity: 0.45;
+    transform: scale(0.88) rotate(0deg);
   }
   50% {
-    opacity: 0.62;
-    transform: scale(1.12) rotate(8deg);
+    opacity: 0.98;
+    transform: scale(1.16) rotate(10deg);
   }
 }
 
 .animate-twinkle {
-  animation: twinkleStar var(--twinkle-speed, 5.5s) ease-in-out infinite;
+  animation: twinkleStar var(--twinkle-speed, 5.2s) ease-in-out infinite;
+}
+
+/* Traveling Starlight Beam along Secret Constellation Threads */
+@keyframes constellationFlow {
+  0% {
+    stroke-dasharray: 28 240;
+    stroke-dashoffset: 268;
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.95;
+  }
+  80% {
+    opacity: 0.85;
+  }
+  100% {
+    stroke-dasharray: 28 240;
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+
+.animate-constellation-flow {
+  stroke-dasharray: 28 240;
+  animation: constellationFlow 6.5s ease-in-out infinite;
+}
+
+/* Soft Pearl Luster Breathing */
+@keyframes pearlBreathe {
+  0%, 100% {
+    transform: scale(0.94);
+    opacity: 0.62;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 0.96;
+  }
+}
+
+.animate-pearl-breathe {
+  animation: pearlBreathe 4.8s ease-in-out infinite;
 }
 
 /* Serene Ethereal Hover Drift */
@@ -190,33 +227,33 @@
 .butterfly-wing-left {
   transform-box: fill-box;
   transform-origin: right center;
-  animation: butterflyWingLeft var(--flap-speed, 0.82s) cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+  animation: butterflyWingLeft var(--flap-speed, 0.85s) cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
 }
 
 .butterfly-wing-right {
   transform-box: fill-box;
   transform-origin: left center;
-  animation: butterflyWingRight var(--flap-speed, 0.82s) cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+  animation: butterflyWingRight var(--flap-speed, 0.85s) cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
 }
 
-/* Slow Organic Butterfly Drift Left-to-Right */
+/* Visible Slow Organic Butterfly Drift Left-to-Right */
 @keyframes flyAcrossLTR {
   0% {
-    transform: translate3d(-10vw, 14vh, 0) rotate(11deg) scale(0.92);
+    transform: translate3d(-10vw, 12vh, 0) rotate(11deg) scale(0.92);
     opacity: 0;
   }
-  12% {
-    opacity: var(--bf-opacity, 0.44);
+  10% {
+    opacity: var(--bf-opacity, 0.84);
   }
   35% {
-    transform: translate3d(26vw, 3vh, 0) rotate(5deg) scale(1);
+    transform: translate3d(26vw, -2vh, 0) rotate(5deg) scale(1);
   }
   65% {
-    transform: translate3d(68vw, 11vh, 0) rotate(13deg) scale(0.96);
-    opacity: var(--bf-opacity, 0.44);
+    transform: translate3d(68vw, 9vh, 0) rotate(13deg) scale(0.96);
+    opacity: var(--bf-opacity, 0.84);
   }
   90% {
-    opacity: 0.25;
+    opacity: 0.45;
   }
   100% {
     transform: translate3d(108vw, -8vh, 0) rotate(9deg) scale(0.9);
@@ -224,24 +261,24 @@
   }
 }
 
-/* Slow Organic Butterfly Drift Right-to-Left */
+/* Visible Slow Organic Butterfly Drift Right-to-Left */
 @keyframes flyAcrossRTL {
   0% {
     transform: translate3d(108vw, -4vh, 0) rotate(-11deg) scaleX(-1) scale(0.92);
     opacity: 0;
   }
-  12% {
-    opacity: var(--bf-opacity, 0.42);
+  10% {
+    opacity: var(--bf-opacity, 0.82);
   }
   38% {
     transform: translate3d(70vw, 9vh, 0) rotate(-6deg) scaleX(-1) scale(1);
   }
   72% {
-    transform: translate3d(28vw, -2vh, 0) rotate(-14deg) scaleX(-1) scale(0.96);
-    opacity: var(--bf-opacity, 0.42);
+    transform: translate3d(28vw, -3vh, 0) rotate(-14deg) scaleX(-1) scale(0.96);
+    opacity: var(--bf-opacity, 0.82);
   }
   90% {
-    opacity: 0.22;
+    opacity: 0.42;
   }
   100% {
     transform: translate3d(-10vw, 10vh, 0) rotate(-9deg) scaleX(-1) scale(0.9);
@@ -255,41 +292,41 @@
     transform: translate3d(0, 0, 0) rotate(-5deg);
   }
   33% {
-    transform: translate3d(16px, -22px, 0) rotate(6deg);
+    transform: translate3d(14px, -20px, 0) rotate(6deg);
   }
   66% {
-    transform: translate3d(-10px, -32px, 0) rotate(-7deg);
+    transform: translate3d(-9px, -28px, 0) rotate(-7deg);
   }
 }
 
-/* Subtle Translucent Floating Minimalist Hearts */
+/* Visible Floating Minimalist Hearts (Lover Element) */
 @keyframes floatMinimalHeart {
   0% {
-    transform: translate3d(0, 12vh, 0) scale(0.88) rotate(-4deg);
+    transform: translate3d(0, 10vh, 0) scale(0.9) rotate(-4deg);
     opacity: 0;
   }
-  18% {
-    opacity: var(--heart-opacity, 0.26);
+  16% {
+    opacity: var(--heart-opacity, 0.64);
   }
   50% {
-    transform: translate3d(12px, -20vh, 0) scale(1) rotate(5deg);
-    opacity: var(--heart-opacity, 0.26);
+    transform: translate3d(var(--heart-drift, 14px), -24vh, 0) scale(1.04) rotate(5deg);
+    opacity: var(--heart-opacity, 0.64);
   }
   84% {
-    opacity: 0.16;
+    opacity: 0.36;
   }
   100% {
-    transform: translate3d(-8px, -55vh, 0) scale(0.92) rotate(-6deg);
+    transform: translate3d(calc(var(--heart-drift, 14px) * -0.5), -58vh, 0) scale(0.94) rotate(-6deg);
     opacity: 0;
   }
 }
 
 .animate-fly-ltr {
-  animation: flyAcrossLTR var(--flight-duration, 40s) linear infinite;
+  animation: flyAcrossLTR var(--flight-duration, 38s) linear infinite;
 }
 
 .animate-fly-rtl {
-  animation: flyAcrossRTL var(--flight-duration, 44s) linear infinite;
+  animation: flyAcrossRTL var(--flight-duration, 42s) linear infinite;
 }
 
 .animate-butterfly-orbit {
@@ -297,5 +334,19 @@
 }
 
 .animate-float-heart {
-  animation: floatMinimalHeart var(--heart-duration, 26s) ease-in-out infinite;
+  animation: floatMinimalHeart var(--heart-duration, 24s) ease-in-out infinite;
+}
+
+/* Gentle Viewport Entrance Reveal */
+@media (prefers-reduced-motion: reduce) {
+  .animate-twinkle,
+  .animate-constellation-flow,
+  .animate-pearl-breathe,
+  .animate-float-dream,
+  .animate-fly-ltr,
+  .animate-fly-rtl,
+  .animate-butterfly-orbit,
+  .animate-float-heart {
+    animation: none !important;
+  }
 }

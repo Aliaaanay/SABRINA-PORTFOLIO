@@ -6,33 +6,48 @@ import { CertificationsSection } from '../sections/CertificationsSection';
 import { ProjectsSection } from '../sections/ProjectsSection';
 import { ErasTimelineSection } from '../sections/ErasTimelineSection';
 import { ContactSection } from '../sections/ContactSection';
+import { UniverseReveal } from '../components/UniverseReveal';
 
 export const HomePage = () => {
   return (
     <div className="w-full">
-      {/* 1. HOME */}
+      {/* 1. HOME (Immediate paint on initial viewport) */}
       <HeroSection />
 
       {/* 2. ABOUT */}
-      <AboutSection />
+      <UniverseReveal>
+        <AboutSection />
+      </UniverseReveal>
 
       {/* 3. TECH ARSENAL */}
-      <TechStackSection />
+      <UniverseReveal>
+        <TechStackSection />
+      </UniverseReveal>
 
       {/* 4. INTERACTIVE DEVELOPER CONSOLE */}
-      <DeveloperConsoleSection />
+      <UniverseReveal>
+        <DeveloperConsoleSection />
+      </UniverseReveal>
 
       {/* 5. CERTIFICATIONS & LICENSES */}
-      <CertificationsSection />
+      <UniverseReveal>
+        <CertificationsSection />
+      </UniverseReveal>
 
       {/* 6. PROJECTS */}
-      <ProjectsSection />
+      <UniverseReveal>
+        <ProjectsSection />
+      </UniverseReveal>
 
       {/* 7. JOURNEY */}
-      <ErasTimelineSection />
+      <UniverseReveal>
+        <ErasTimelineSection />
+      </UniverseReveal>
 
       {/* 8. CONTACT */}
-      <ContactSection />
+      <UniverseReveal>
+        <ContactSection />
+      </UniverseReveal>
     </div>
   );
 };

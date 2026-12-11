@@ -6,15 +6,28 @@ import {
   Lightbulb,
   Rocket
 } from 'lucide-react';
-import { personalInfo, heroMetrics, featuredPublication } from '../data/portfolioData';
+import { personalInfo, universeIdentity, heroMetrics, featuredPublication } from '../data/portfolioData';
 import { ErasHeroPass } from '../components/ErasHeroPass';
 import { EraWatermark } from '../components/EraWatermark';
+import {
+  SabrinaButterfly,
+  SecretConstellation,
+  SignatureRibbon,
+} from '../components/SabrinaSignatureAssets';
 
 export const HeroSection = () => {
   return (
     <section id="hero" className="relative pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-24 overflow-hidden">
       {/* Era Editorial Watermark Background Stamp */}
       <EraWatermark era="Lover" align="right" topClass="top-20 sm:top-24" />
+
+      {/* Hero Secret Constellation Motif Backdrop */}
+      <div
+        className="hidden lg:block absolute top-28 right-8 xl:right-16 pointer-events-none select-none z-[1]"
+        aria-hidden="true"
+      >
+        <SecretConstellation width={240} opacity={0.56} />
+      </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
@@ -32,8 +45,14 @@ export const HeroSection = () => {
               </span>
             </div>
 
-            <div className="inline-flex items-center px-3 py-1 rounded-full bg-[#FBF8FA]/85 backdrop-blur-sm border border-[#DFC5D4]/80 text-[11px] font-mono tracking-widest uppercase text-[#9E5D77] font-semibold shadow-2xs w-fit mb-3">
-              {personalInfo.subTag}
+            <div className="flex flex-wrap items-center gap-2.5 mb-3">
+              <div className="inline-flex items-center px-3 py-1 rounded-full bg-[#FBF8FA]/85 backdrop-blur-sm border border-[#DFC5D4]/80 text-[11px] font-mono tracking-widest uppercase text-[#9E5D77] font-semibold shadow-2xs w-fit">
+                {personalInfo.subTag}
+              </div>
+              <span className="inline-flex items-center gap-1.5 text-[11px] font-serif italic text-[#5B4268] bg-[#EFEAF8]/65 px-3 py-1 rounded-full border border-[#D4C6EA]/70">
+                <SignatureRibbon width={24} color="#C4849C" opacity={0.85} />
+                <span>{universeIdentity.brandName}</span>
+              </span>
             </div>
 
             {/* Main Headline */}
@@ -51,6 +70,10 @@ export const HeroSection = () => {
               </p>
               <p className="font-serif text-lg sm:text-xl text-[#241630] font-bold mt-0.5">
                 {personalInfo.tagline}
+              </p>
+              <p className="font-serif italic text-xs sm:text-sm text-[#5B4268]/85 mt-1.5 flex items-center gap-1.5">
+                <span className="text-[#C4849C]">✦</span>
+                <span>&ldquo;{universeIdentity.tagline}&rdquo;</span>
               </p>
             </div>
 
@@ -131,7 +154,27 @@ export const HeroSection = () => {
           </div>
 
           {/* Right Column: Creative Non-Basic Eras All-Access Pass & Music Player */}
-          <div className="lg:col-span-5 flex flex-col items-center justify-center">
+          <div className="lg:col-span-5 flex flex-col items-center justify-center relative">
+            {/* Focal Point Sabrina Signature Butterfly Flanking the Collector Pass */}
+            <div
+              className="hidden sm:block absolute -top-2 -left-4 xl:-left-8 pointer-events-none z-30 animate-float-dream"
+              style={{ '--float-speed': '11s' }}
+              aria-hidden="true"
+            >
+              <div style={{ transform: 'rotate(-16deg)' }}>
+                <SabrinaButterfly variant="rose" size={48} opacity={0.92} wingSpeed="0.88s" />
+              </div>
+            </div>
+            <div
+              className="hidden sm:block absolute bottom-20 -right-3 xl:-right-6 pointer-events-none z-30 animate-float-dream"
+              style={{ '--float-speed': '14s', animationDelay: '2.5s' }}
+              aria-hidden="true"
+            >
+              <div style={{ transform: 'rotate(18deg)' }}>
+                <SabrinaButterfly variant="lavender" size={34} opacity={0.86} wingSpeed="0.96s" />
+              </div>
+            </div>
+
             {/* The Eras VIP Pass with Floating Widgets */}
             <ErasHeroPass />
 

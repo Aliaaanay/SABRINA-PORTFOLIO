@@ -1,7 +1,8 @@
 import { useState, useEffect } from 'react';
 import { Menu, X, ArrowUpRight, Terminal } from 'lucide-react';
-import { personalInfo } from '../data/portfolioData';
+import { personalInfo, universeIdentity } from '../data/portfolioData';
 import { DeveloperConsoleModal } from './DeveloperConsole';
+import { SabrinaMonogram } from './SabrinaSignatureAssets';
 
 export const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -55,14 +56,21 @@ export const Navbar = () => {
         }`}
       >
         {/* Brand / Logo */}
-        <a href="#hero" className="flex items-center gap-2 group shrink-0">
-          <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-[#241630] to-[#5B4268] flex items-center justify-center text-white shadow-xs group-hover:scale-105 transition-transform duration-200">
-            <span className="font-serif italic font-semibold text-sm text-[#F2D7E3]">S</span>
+        <a
+          href="#hero"
+          className="flex items-center gap-2.5 group shrink-0"
+          title={universeIdentity.brandName}
+        >
+          <SabrinaMonogram size="sm" />
+          <div className="flex flex-col leading-none">
+            <span className="font-serif font-bold text-base sm:text-lg tracking-tight text-[#241630] group-hover:text-[#9E5D77] transition-colors">
+              {personalInfo.shortName}
+              <span className="text-[#C4849C]">.</span>
+            </span>
+            <span className="hidden sm:inline-block font-mono text-[8.5px] uppercase tracking-[0.22em] text-[#9E5D77]/80 mt-0.5">
+              Secret Universe ✦
+            </span>
           </div>
-          <span className="font-serif font-bold text-base sm:text-lg tracking-tight text-[#241630] group-hover:text-[#9E5D77] transition-colors">
-            {personalInfo.shortName}
-            <span className="text-[#C4849C]">.</span>
-          </span>
         </a>
 
         {/* Desktop Nav Links with Taylor Swift Eras */}

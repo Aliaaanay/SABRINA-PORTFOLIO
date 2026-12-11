@@ -13,6 +13,7 @@ import { SectionHeader } from '../components/SectionHeader';
 import { Card } from '../components/Card';
 import { EraWatermark } from '../components/EraWatermark';
 import { erasTimelineData, personalInfo } from '../data/portfolioData';
+import { SabrinaButterfly, SignatureRibbon } from '../components/SabrinaSignatureAssets';
 
 export const ErasTimelineSection = () => {
   const [activeCategory, setActiveCategory] = useState('all');
@@ -53,11 +54,17 @@ export const ErasTimelineSection = () => {
         />
 
         {/* Section Intro Title */}
-        <div className="max-w-3xl mx-auto text-center mb-10">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono uppercase bg-[#F8E8EE]/90 text-[#5B4268] border border-[#DFC5D4] mb-3">
-            <Sparkles className="w-3.5 h-3.5 text-[#9E5D77]" />
-            FOLKLORE — PENDIDIKAN & PENGALAMAN KERJA
-          </span>
+        <div className="max-w-3xl mx-auto text-center mb-10 relative">
+          <div className="inline-flex items-center gap-2 mb-3">
+            <SignatureRibbon width={28} color="#C4849C" opacity={0.82} />
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono uppercase bg-[#F8E8EE]/90 text-[#5B4268] border border-[#DFC5D4]">
+              <Sparkles className="w-3.5 h-3.5 text-[#9E5D77]" />
+              FOLKLORE — PENDIDIKAN & PENGALAMAN KERJA
+            </span>
+            <div className="hidden sm:block pointer-events-none select-none" aria-hidden="true">
+              <SabrinaButterfly variant="plum" size={30} opacity={0.86} wingSpeed="0.95s" />
+            </div>
+          </div>
           <h2 className="font-serif font-bold text-3xl sm:text-4xl lg:text-5xl text-[#241630] mb-3">
             {erasTimelineData.title}
           </h2>

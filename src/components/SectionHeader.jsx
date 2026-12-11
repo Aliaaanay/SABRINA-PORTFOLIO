@@ -27,8 +27,18 @@ export const SectionHeader = ({
         )}
       </div>
 
-      {/* Delicate Rose-Lavender-Midnight Mist Divider Line */}
-      <div className="h-[1.5px] w-full rounded-full bg-gradient-to-r from-[#C4849C]/50 via-[#9A86BA]/45 to-[#5B4268]/30 shadow-2xs" />
+      {/* Signature Universe Sparkle & Constellation Divider Line */}
+      <div className="relative flex items-center gap-3">
+        <div className="h-[1.5px] flex-1 rounded-full bg-gradient-to-r from-[#C4849C]/65 via-[#9A86BA]/50 to-[#DFC5D4]/30" />
+        <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#FBF8FA]/88 border border-[#DFC5D4]/75 text-[10px] font-serif text-[#9E5D77] shadow-2xs select-none" aria-hidden="true">
+          <span>✧</span>
+          <span className="text-[#5B4268]">✦</span>
+          <span className="text-[#C4849C]">♡</span>
+          <span className="text-[#5B4268]">✦</span>
+          <span>✧</span>
+        </div>
+        <div className="h-[1.5px] flex-1 rounded-full bg-gradient-to-r from-[#DFC5D4]/30 via-[#9A86BA]/50 to-[#5B4268]/45" />
+      </div>
     </div>
   );
 };

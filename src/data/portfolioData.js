@@ -22,6 +22,13 @@ import projectFlappyBird from '../assets/project_flappybird.png';
 import projectTutoWeb from '../assets/project_tutoweb.jpg';
 import ciscoBadge from '../assets/cisco_ccna_badge.png';
 
+export const universeIdentity = {
+  brandName: "Sabrina's Secret Universe",
+  tagline: 'Somewhere between imagination and innovation, a little universe begins.',
+  monogramOwner: 'Sabrina Luna Apsari Faizah',
+  constellationCode: 'LUNA-VII • SECRET CONSTELLATION',
+};
+
 export const personalInfo = {
   name: "Sabrina Luna Apsari Faizah",
   shortName: "Sabrina Luna",

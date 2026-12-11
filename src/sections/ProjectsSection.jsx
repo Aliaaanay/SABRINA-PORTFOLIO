@@ -14,6 +14,11 @@ import { GithubIcon } from '../components/SocialIcons';
 import { EraWatermark } from '../components/EraWatermark';
 import { projectsData } from '../data/portfolioData';
 import { ProjectModal } from '../components/ProjectModal';
+import {
+  SabrinaButterfly,
+  SabrinaMonogram,
+  SecretConstellation,
+} from '../components/SabrinaSignatureAssets';
 
 export const ProjectsSection = () => {
   const [activeModalProject, setActiveModalProject] = useState(null);
@@ -36,6 +41,14 @@ export const ProjectsSection = () => {
       {/* Era Editorial Watermark Background Stamp */}
       <EraWatermark era="Reputation" align="left" />
 
+      {/* Subtle Signature Constellation Motif */}
+      <div
+        className="hidden lg:block absolute top-14 right-8 pointer-events-none select-none z-[1]"
+        aria-hidden="true"
+      >
+        <SecretConstellation width={175} opacity={0.5} />
+      </div>
+
       <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
         <SectionHeader
           number="REPUTATION"
@@ -44,13 +57,22 @@ export const ProjectsSection = () => {
           actionHref="#projects"
         />
 
-        {/* Filter Tab Banner */}
-        <div className="flex justify-center mb-10">
-          <div className="inline-flex items-center gap-2 py-2 px-6 rounded-full font-mono text-xs sm:text-sm font-semibold bg-[#241630] text-white shadow-md shadow-[#241630]/15 border border-[#5B4268]/40">
+        {/* Filter Tab Banner with Flanking Signature Butterflies & Monogram */}
+        <div className="flex items-center justify-center gap-3 sm:gap-4 mb-10">
+          <div className="hidden sm:block pointer-events-none select-none" aria-hidden="true">
+            <SabrinaButterfly variant="rose" size={32} opacity={0.88} wingSpeed="0.9s" />
+          </div>
+          <div className="inline-flex items-center gap-2.5 py-2 px-5 rounded-full font-mono text-xs sm:text-sm font-semibold bg-[#241630] text-white shadow-md shadow-[#241630]/15 border border-[#5B4268]/40">
+            <SabrinaMonogram size="xs" />
             <span>● Semua Project</span>
             <span className="text-[10px] px-2 py-0.5 rounded-full bg-[#5B4268]/70 text-[#F2D7E3]">
               {projectsData.projects.length} Proyek Aktif
             </span>
+          </div>
+          <div className="hidden sm:block pointer-events-none select-none" aria-hidden="true">
+            <div style={{ transform: 'scaleX(-1)' }}>
+              <SabrinaButterfly variant="lavender" size={28} opacity={0.84} wingSpeed="0.98s" />
+            </div>
           </div>
         </div>
 
